@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Product owner session 4 of 10. Read behaviour by client account, find the first moment a new client gets something useful, and say honestly what twelve accounts can and cannot tell you.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Behaviour across modules - learn data product owner with phoebe">
+<meta property="og:description" content="Product owner session 4 of 10. Read behaviour by client account, find the first moment a new client gets something useful, and say honestly what twelve accounts can and cannot tell you.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/courses/b4-behaviour-across-modules.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Behaviour across modules - learn data product owner with phoebe">
+<meta name="twitter:description" content="Product owner session 4 of 10. Read behaviour by client account, find the first moment a new client gets something useful, and say honestly what twelve accounts can and cannot tell you.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Product owner session 4 · Behaviour across modules - learn data product owner with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-data-product-owner-with-phoebe</a> / Product owner session 4 of 10</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship It: Data Product Owner · Product owner session 4 of 10</div>
+    <h1>Behaviour <span class="accent">across modules</span></h1>
+    <p class="sub">One module's numbers can look healthy while a client is quietly giving up on the whole product. To see that, you read across the modules, one client at a time. You also have to be careful. A company that sells to other companies may have twelve clients, not twelve thousand, and twelve is a small number to reason from. You leave with a one-page readout that keeps facts and guesses apart.</p>
+    <div class="chip-row">
+      <span class="chip level">🟠 Advanced-practical</span>
+      <span class="chip audience">Product owners with several modules live</span>
+      <span class="chip audience">Analysts who report on usage</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Accounts, first value, limits</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: your behaviour readout</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">Session 3 looked at people who are not clients yet. Today you look at the clients you have. The example is the data platform at <strong>Lanternworks, a constructed software company</strong> with 12 modules and 12 clients. All usage numbers here are constructed. How to record what people do, and how to define an active user, belongs to <a href="https://phoebefu6.github.io/learn-product-analytics-with-phoebe/">Product Analytics</a>. Models that predict who will leave belong to <a href="https://phoebefu6.github.io/learn-customer-retention-with-phoebe/">Customer Retention</a>. Here you read behaviour across modules, for a decision.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A one-page behaviour readout with four lines: one fact you can count, one guess it suggests, one question that could prove the guess wrong, and one next step with a date. It is short enough to read aloud in a minute.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers the account as the unit</span>
+      <h2>Count clients first, then the people inside</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">In software for companies, one client signs one contract. That client is called an account. If 200 people at one account love the product and the account leaves, all 200 are gone on the same day. So read the account first.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Grid of 12 clients by module. All 12 use the five core modules. Energy firm, Insurer and Airline use 10 modules, the Bank 9, Grocer, Hotel chain, Manufacturer and Telecom 8, Clinic group 7, and Fashion retailer, Haulier and School network 6. The Haulier&#x27;s row is mint: five core modules and Smart alerts, with no BI.">
+        <defs>
+          <filter id="b4aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b4aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b4aA { font: 700 11px Inter, sans-serif; fill: #2C3178; }
+          .b4aB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .b4aH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b4aL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b4aN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .b4aS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b4aSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M30 44 L850 44" fill="none"/>
+          <rect x="156" y="54" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="54" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="322" y="54" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="398" y="54" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="474" y="54" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="550" y="54" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M654 63 L664 63" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 63 L740 63" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="78" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="78" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="322" y="78" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="398" y="78" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="474" y="78" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="550" y="78" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M654 87 L664 87" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 87 L740 87" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="102" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="102" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M350 111 L360 111" fill="none" stroke="#CDD0E3"/>
+          <rect x="398" y="102" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="474" y="102" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M578 111 L588 111" fill="none" stroke="#CDD0E3"/>
+          <rect x="626" y="102" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="702" y="102" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="156" y="126" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="126" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M350 135 L360 135" fill="none" stroke="#CDD0E3"/>
+          <rect x="398" y="126" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="474" y="126" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M578 135 L588 135" fill="none" stroke="#CDD0E3"/>
+          <rect x="626" y="126" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M730 135 L740 135" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="150" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="150" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="322" y="150" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="398" y="150" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M502 159 L512 159" fill="none" stroke="#CDD0E3"/>
+          <path d="M578 159 L588 159" fill="none" stroke="#CDD0E3"/>
+          <path d="M654 159 L664 159" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 159 L740 159" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="174" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="174" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="322" y="174" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="398" y="174" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M502 183 L512 183" fill="none" stroke="#CDD0E3"/>
+          <path d="M578 183 L588 183" fill="none" stroke="#CDD0E3"/>
+          <path d="M654 183 L664 183" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 183 L740 183" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="198" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="198" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="322" y="198" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="398" y="198" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M502 207 L512 207" fill="none" stroke="#CDD0E3"/>
+          <path d="M578 207 L588 207" fill="none" stroke="#CDD0E3"/>
+          <path d="M654 207 L664 207" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 207 L740 207" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="222" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="222" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M350 231 L360 231" fill="none" stroke="#CDD0E3"/>
+          <rect x="398" y="222" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M502 231 L512 231" fill="none" stroke="#CDD0E3"/>
+          <rect x="550" y="222" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M654 231 L664 231" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 231 L740 231" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="246" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="246" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="322" y="246" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M426 255 L436 255" fill="none" stroke="#CDD0E3"/>
+          <path d="M502 255 L512 255" fill="none" stroke="#CDD0E3"/>
+          <path d="M578 255 L588 255" fill="none" stroke="#CDD0E3"/>
+          <path d="M654 255 L664 255" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 255 L740 255" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="270" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="246" y="270" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M350 279 L360 279" fill="none" stroke="#CDD0E3"/>
+          <path d="M426 279 L436 279" fill="none" stroke="#CDD0E3"/>
+          <path d="M502 279 L512 279" fill="none" stroke="#CDD0E3"/>
+          <path d="M578 279 L588 279" fill="none" stroke="#CDD0E3"/>
+          <path d="M654 279 L664 279" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 279 L740 279" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="294" width="78" height="18" rx="6" fill="#8ED8C6"/>
+          <path d="M274 303 L284 303" fill="none" stroke="#CDD0E3"/>
+          <rect x="322" y="294" width="66" height="18" rx="6" fill="#8ED8C6"/>
+          <path d="M426 303 L436 303" fill="none" stroke="#CDD0E3"/>
+          <path d="M502 303 L512 303" fill="none" stroke="#CDD0E3"/>
+          <path d="M578 303 L588 303" fill="none" stroke="#CDD0E3"/>
+          <path d="M654 303 L664 303" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 303 L740 303" fill="none" stroke="#CDD0E3"/>
+          <rect x="156" y="318" width="78" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M274 327 L284 327" fill="none" stroke="#CDD0E3"/>
+          <rect x="322" y="318" width="66" height="18" rx="6" fill="#C9CCEE"/>
+          <path d="M426 327 L436 327" fill="none" stroke="#CDD0E3"/>
+          <path d="M502 327 L512 327" fill="none" stroke="#CDD0E3"/>
+          <path d="M578 327 L588 327" fill="none" stroke="#CDD0E3"/>
+          <path d="M654 327 L664 327" fill="none" stroke="#CDD0E3"/>
+          <path d="M730 327 L740 327" fill="none" stroke="#CDD0E3"/>
+        </g>
+        <text class="b4aA" x="30" y="34">ACCOUNT</text>
+        <text class="b4aS" x="195" y="34" text-anchor="middle">five core</text>
+        <text class="b4aA" x="850" y="34" text-anchor="end">modules</text>
+        <text class="b4aS" x="279" y="34" text-anchor="middle">BI</text>
+        <text class="b4aS" x="355" y="34" text-anchor="middle">Smart alerts</text>
+        <text class="b4aS" x="431" y="34" text-anchor="middle">Reporting</text>
+        <text class="b4aS" x="507" y="34" text-anchor="middle">ML studio</text>
+        <text class="b4aS" x="583" y="34" text-anchor="middle">Data app dev</text>
+        <text class="b4aS" x="659" y="34" text-anchor="middle">LLM models</text>
+        <text class="b4aS" x="735" y="34" text-anchor="middle">AI app dev</text>
+        <text class="b4aL" x="30" y="68">Airline</text>
+        <text class="b4aH" x="824" y="68" text-anchor="end">10</text>
+        <text class="b4aL" x="30" y="92">Energy firm</text>
+        <text class="b4aH" x="824" y="92" text-anchor="end">10</text>
+        <text class="b4aL" x="30" y="116">Insurer</text>
+        <text class="b4aH" x="824" y="116" text-anchor="end">10</text>
+        <text class="b4aL" x="30" y="140">Bank</text>
+        <text class="b4aH" x="824" y="140" text-anchor="end">9</text>
+        <text class="b4aL" x="30" y="164">Grocer</text>
+        <text class="b4aH" x="824" y="164" text-anchor="end">8</text>
+        <text class="b4aL" x="30" y="188">Hotel chain</text>
+        <text class="b4aH" x="824" y="188" text-anchor="end">8</text>
+        <text class="b4aL" x="30" y="212">Manufacturer</text>
+        <text class="b4aH" x="824" y="212" text-anchor="end">8</text>
+        <text class="b4aL" x="30" y="236">Telecom</text>
+        <text class="b4aH" x="824" y="236" text-anchor="end">8</text>
+        <text class="b4aL" x="30" y="260">Clinic group</text>
+        <text class="b4aH" x="824" y="260" text-anchor="end">7</text>
+        <text class="b4aL" x="30" y="284">Fashion retailer</text>
+        <text class="b4aH" x="824" y="284" text-anchor="end">6</text>
+        <text class="b4aB" x="30" y="308">Haulier</text>
+        <text class="b4aB" x="824" y="308" text-anchor="end">6</text>
+        <text class="b4aL" x="30" y="332">School network</text>
+        <text class="b4aH" x="824" y="332" text-anchor="end">6</text>
+        <text class="b4aN" x="30" y="364">Core: Data infra, Pipelines, Access control, Logs, Analytics. Everyone has these. Constructed clients.</text>
+        <text class="b4aN" x="30" y="386">The mint row: the Haulier gets alerts, and has no dashboard to open when one arrives.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - read across for one client, read down for one module</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Two ways to read the same grid<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p><strong>Down a column</strong> is the module owner's view. Smart alerts has 8 clients. BI has 10. Each owner can be pleased or worried about one column.</p><p><strong>Across a row</strong> is yours. The Haulier has alerts and no BI. When an alert says that deliveries are late, where do they look next? No module owner would ask that, because each of their columns looks normal.</p><p>Look for rows with an odd gap, and write down the question each gap raises. A gap is a reason to ask. Some gaps are fine: the client may have a dashboard from another company.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Then look inside the account<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>"Uses Smart alerts" can mean fourteen people or two. Open each row one level deeper.</p><table class="clean">
+          <thead><tr><th>In the last 30 days (constructed)</th><th>Grocer</th><th>Haulier</th></tr></thead>
+          <tbody>
+            <tr><td>People who could receive alerts</td><td>30</td><td>12</td></tr>
+            <tr><td>People who signed in</td><td>22</td><td>9</td></tr>
+            <tr><td>People who acted on an alert</td><td>14</td><td>2</td></tr>
+          </tbody>
+        </table><p>The grid shows a full cell for both. Inside, the Haulier depends on two people. If one of them changes jobs, half of the use goes with them.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Three averages that mislead<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <ul><li><strong>Average modules for each client.</strong> Five are core, so every client starts at five. Count only the modules they chose.</li><li><strong>Total users.</strong> One large client can grow while three small ones fade.</li><li><strong>Share of users who are active, all clients together.</strong> The largest account decides the result. Work it out for each account, then list all twelve. With twelve you can read the whole list, so you do not need an average.</li></ul>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Three good reports and one bad surprise.</strong> At constructed Lanternworks, the owners of Smart alerts, Pipelines and Logs each reported a normal month. In the same month the Haulier said it would not renew. Every report was correct. Each covered one column, and nobody had read the row. The product team now spends ten minutes a month reading twelve rows aloud.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers time to first value</span>
+      <h2>The day it works is not the day it helps</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">First value is the first time someone at a new client does something useful because of your product. It comes after go-live, sometimes long after. Until it happens, the client has only paid and worked.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 378" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two constructed clients on a twelve-week line. Both set up in week 1, connect their data in weeks 2 to 4 and go live at the end of week 4. The Manufacturer&#x27;s first useful moment, a shift manager acting on an alert, comes at week 5, marked in mint. For the Haulier, alerts arrive from week 4 but nobody is named to act on them, so the line is dashed and red until first value at week 11.">
+        <defs>
+          <filter id="b4bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b4bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b4bA { font: 700 11px Inter, sans-serif; fill: #2C3178; }
+          .b4bB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .b4bH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b4bL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b4bN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .b4bR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .b4bS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b4bSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M150 60 L850 60" fill="none"/>
+          <path d="M160 55 L160 65" fill="none"/>
+          <path d="M216 55 L216 65" fill="none"/>
+          <path d="M384 55 L384 65" fill="none"/>
+          <path d="M440 55 L440 65" fill="none"/>
+          <path d="M608 55 L608 65" fill="none"/>
+          <path d="M776 55 L776 65" fill="none"/>
+          <rect x="160" y="92" width="54" height="50" rx="10" fill="#F0F1FB"/>
+          <rect x="218" y="92" width="156" height="50" rx="10" fill="#F0F1FB"/>
+          <circle cx="386" cy="117" r="7" fill="#555CBE"/>
+          <path d="M397 117 L414 117" marker-end="url(#b4bAr)"/>
+          <g transform="translate(418 84) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#8ED8C6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#8ED8C6"/></g>
+          <rect x="160" y="202" width="54" height="50" rx="10" fill="#F0F1FB"/>
+          <rect x="218" y="202" width="156" height="50" rx="10" fill="#F0F1FB"/>
+          <circle cx="386" cy="227" r="7" fill="#555CBE"/>
+          <path d="M397 227 L746 227" fill="none" marker-end="url(#b4bAr)" stroke-dasharray="6 5" stroke="#991B1B"/>
+          <g transform="translate(458 166) scale(0.75)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#FEF2F2"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <g transform="translate(548 166) scale(0.75)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#FEF2F2"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <g transform="translate(638 166) scale(0.75)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#FEF2F2"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <g transform="translate(754 194) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#8ED8C6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#8ED8C6"/></g>
+          <circle cx="167" cy="306" r="7" fill="#555CBE"/>
+        </g>
+        <text class="b4bA" x="30" y="28">WEEKS AFTER SIGNING</text>
+        <text class="b4bA" x="160" y="48" text-anchor="middle">0</text>
+        <text class="b4bA" x="216" y="48" text-anchor="middle">1</text>
+        <text class="b4bA" x="384" y="48" text-anchor="middle">4</text>
+        <text class="b4bA" x="440" y="48" text-anchor="middle">5</text>
+        <text class="b4bA" x="608" y="48" text-anchor="middle">8</text>
+        <text class="b4bA" x="776" y="48" text-anchor="middle">11</text>
+        <text class="b4bH" x="30" y="122">Manufacturer</text>
+        <text class="b4bL" x="187.0" y="112.5" text-anchor="middle">set</text>
+        <text class="b4bL" x="187.0" y="128.5" text-anchor="middle">up</text>
+        <text class="b4bL" x="296.0" y="120.5" text-anchor="middle">connect their data</text>
+        <text class="b4bB" x="472" y="112">first value, week 5</text>
+        <text class="b4bS" x="472" y="129">a shift manager acts on an alert</text>
+        <text class="b4bH" x="30" y="232">Haulier</text>
+        <text class="b4bL" x="187.0" y="222.5" text-anchor="middle">set</text>
+        <text class="b4bL" x="187.0" y="238.5" text-anchor="middle">up</text>
+        <text class="b4bL" x="296.0" y="230.5" text-anchor="middle">connect their data</text>
+        <text class="b4bR" x="570" y="250" text-anchor="middle">alerts arrive, and nobody is named to act</text>
+        <text class="b4bB" x="776" y="280" text-anchor="middle">week 11</text>
+        <text class="b4bL" x="182" y="310">go-live, end of week 4</text>
+        <text class="b4bN" x="30" y="344">Constructed. Four weeks is the go-live time of the sorted design in module owner session 7.</text>
+        <text class="b4bN" x="30" y="364">The gap after go-live belongs to no module. That makes it yours.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - same go-live day, six weeks apart on the day it helped</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Draw the path, then mark the waiting<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Write the steps a new client takes from signing to first value. Next to each, write how long it took for your last three clients, and who was waiting for whom.</p><table class="clean">
+          <thead><tr><th>Step</th><th>Time</th><th>Where clients stall</th></tr></thead>
+          <tbody>
+            <tr><td>Set up sign-in and people</td><td>1 week</td><td>Nobody at the client owns the list of people</td></tr>
+            <tr><td>Connect their data</td><td>3 weeks</td><td>The system owner is busy</td></tr>
+            <tr><td>Go live</td><td>a day</td><td>Seldom here</td></tr>
+            <tr><td>First person acts</td><td>1 to 7 weeks</td><td>Nobody was named to act</td></tr>
+          </tbody>
+        </table><p>Teams often speed up the steps they own, because those are easy to see. The Haulier's longest wait came after go-live, when the team had already moved on.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Choose one moment and define it<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Write first value so that two people would mark the same day. "The client is happy" fails that test. "A shift manager marks an alert as acted on" passes.</p><p>Each module may have its own moment. For the product, use the first one that happens in any module the client chose. Then count the weeks from signing.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Small fixes before large ones<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The Haulier needed one name next to each alert. That is a question on a form, asked in week 1. A setup screen that clients can use alone is also in the idea pool, at 14 team-weeks. It may be worth it. But you cannot know whether it would shorten this wait until you have asked what the wait was.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The launch photo.</strong> At constructed Lanternworks, the team celebrated each go-live with a photo and moved on to the next client. The Haulier's photo was taken in week 4. The first useful alert was in week 11. Support had two messages in between, and both said the same thing: "Who is supposed to look at these?" The photo is now taken on the day of first value.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers what small numbers can say</span>
+      <h2>Eight of nine, one of three, and no proof</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Nine clients use seven or more modules, and eight of them renewed. Three use fewer, and one of them renewed. It is tempting to say that more modules make clients stay. These numbers cannot show that.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dot chart, one dot for each of the twelve accounts, by number of modules. Renewed: Fashion retailer at 6, Clinic group at 7, Grocer, Hotel chain and Manufacturer at 8, Bank at 9, Energy firm, Insurer and Airline at 10. Will not renew: Haulier and School network at 6, Telecom at 8. A dashed line separates fewer than seven from seven or more. At the right, the group of three is drawn again: 1 of 3 renewed, and if one account had decided differently, 2 of 3.">
+        <defs>
+          <filter id="b4cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b4cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b4cA { font: 700 11px Inter, sans-serif; fill: #2C3178; }
+          .b4cB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .b4cH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b4cI { font: 400 11px Inter, sans-serif; fill: #1A1D3A; }
+          .b4cL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b4cN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .b4cS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b4cSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M112 250 L606 250" fill="none"/>
+          <path d="M112 160 L606 160" fill="none" stroke="#CDD0E3"/>
+          <path d="M214 46 L214 262" fill="none" stroke-dasharray="6 5"/>
+          <circle cx="136" cy="72" r="9" fill="#C9CCEE"/>
+          <circle cx="232" cy="72" r="9" fill="#C9CCEE"/>
+          <circle cx="328" cy="72" r="9" fill="#C9CCEE"/>
+          <circle cx="328" cy="99" r="9" fill="#C9CCEE"/>
+          <circle cx="328" cy="126" r="9" fill="#C9CCEE"/>
+          <circle cx="424" cy="72" r="9" fill="#C9CCEE"/>
+          <circle cx="520" cy="72" r="9" fill="#C9CCEE"/>
+          <circle cx="520" cy="99" r="9" fill="#C9CCEE"/>
+          <circle cx="520" cy="126" r="9" fill="#C9CCEE"/>
+          <circle cx="136" cy="190" r="9" fill="#FEF2F2" stroke="#991B1B" stroke-width="3"/>
+          <circle cx="136" cy="217" r="9" fill="#FEF2F2" stroke="#991B1B" stroke-width="3"/>
+          <circle cx="328" cy="190" r="9" fill="#FEF2F2" stroke="#991B1B" stroke-width="3"/>
+          <path d="M632 44 L840 44 Q850 44 850 54 L850 280 Q850 290 840 290 L632 290 Q622 290 622 280 L622 54 Q622 44 632 44 Z" fill="#F0F1FB"/>
+          <circle cx="686" cy="100" r="11" fill="#C9CCEE"/>
+          <circle cx="736" cy="100" r="11" fill="#FEF2F2" stroke="#991B1B" stroke-width="3"/>
+          <circle cx="786" cy="100" r="11" fill="#FEF2F2" stroke="#991B1B" stroke-width="3"/>
+          <path d="M736 144 L736 174" marker-end="url(#b4cAr)"/>
+          <circle cx="686" cy="198" r="11" fill="#C9CCEE"/>
+          <circle cx="736" cy="198" r="11" fill="#8ED8C6"/>
+          <circle cx="786" cy="198" r="11" fill="#FEF2F2" stroke="#991B1B" stroke-width="3"/>
+        </g>
+        <text class="b4cH" x="30" y="30">EACH DOT IS ONE ACCOUNT</text>
+        <text class="b4cL" x="30" y="76">Renewed</text>
+        <text class="b4cL" x="30" y="194">Will not</text>
+        <text class="b4cL" x="30" y="211">renew</text>
+        <text class="b4cI" x="150" y="76">Fashion</text>
+        <text class="b4cI" x="246" y="76">Clinic</text>
+        <text class="b4cI" x="342" y="76">Grocer</text>
+        <text class="b4cI" x="342" y="103">Hotel</text>
+        <text class="b4cI" x="342" y="130">Manufacturer</text>
+        <text class="b4cI" x="438" y="76">Bank</text>
+        <text class="b4cI" x="534" y="76">Energy</text>
+        <text class="b4cI" x="534" y="103">Insurer</text>
+        <text class="b4cI" x="534" y="130">Airline</text>
+        <text class="b4cI" x="150" y="194">Haulier</text>
+        <text class="b4cI" x="150" y="221">School</text>
+        <text class="b4cI" x="342" y="194">Telecom</text>
+        <text class="b4cA" x="136" y="270" text-anchor="middle">6</text>
+        <text class="b4cA" x="232" y="270" text-anchor="middle">7</text>
+        <text class="b4cA" x="328" y="270" text-anchor="middle">8</text>
+        <text class="b4cA" x="424" y="270" text-anchor="middle">9</text>
+        <text class="b4cA" x="520" y="270" text-anchor="middle">10</text>
+        <text class="b4cA" x="360" y="290" text-anchor="middle">modules used</text>
+        <text class="b4cH" x="736" y="70" text-anchor="middle">FEWER THAN SEVEN</text>
+        <text class="b4cL" x="736" y="134" text-anchor="middle">1 of 3 renewed</text>
+        <text class="b4cS" x="752" y="164">one changes</text>
+        <text class="b4cB" x="736" y="232" text-anchor="middle">2 of 3 renewed</text>
+        <text class="b4cS" x="736" y="260" text-anchor="middle">same product, new headline</text>
+        <text class="b4cN" x="30" y="328">Seven or more: 8 of 9 renewed. Fewer than seven: 1 of 3. Constructed accounts.</text>
+        <text class="b4cN" x="30" y="350">The three who will not renew still have running contracts, so all twelve are clients today.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - twelve dots, and one of them can change the story</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Three reasons this is not proof<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <ul><li><strong>The direction may be reversed.</strong> A satisfied client may buy more modules. Then staying explains the modules, and not the other way round.</li><li><strong>Something else may cause both.</strong> A large client may have more people, more budget and more modules, and may also find it harder to leave.</li><li><strong>The groups are tiny.</strong> If the School network had renewed, 1 of 3 would be 2 of 3. One phone call could have changed your headline.</li></ul><p>You can say: "Clients with fewer modules renewed less often, and we do not know why." That is honest, and it still earns attention.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>What to do instead: ask, then try<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p><strong>Talk to four accounts.</strong> The Haulier, the School network and the Telecom will not renew. The Fashion retailer has only six modules and did renew. The last one matters most, because it breaks the pattern. Ask each: "Tell me about the week you decided."</p><p><strong>Then test one change.</strong> Suppose three of them say that nobody knew who should act on alerts. Ask the next two new clients to name a person in week 1. Compare their weeks to first value with the earlier clients. Two clients will not prove it either. They will show you quickly if the idea is wrong.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>How often would luck do this?<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Try a check from your data background. Three of the twelve accounts said no. Suppose modules have nothing to do with it, and the three answers fall on any accounts by chance. There are 220 ways to place them. In 28 of those, two or three land in the group with fewer than seven modules. That is about one in eight.</p><p>So chance alone makes a pattern like this fairly often. The check also does not cover the first two reasons above. With more clients, luck becomes less of a problem. The other two reasons stay.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Five is enough for some questions.</strong> In March 2000 Jakob Nielsen wrote that "the best results come from testing no more than 5 users and running as many small tests as you can afford". It rests on an average: each user found 31% of the problems in a design. People still argue about it, because an average is not a law. It is about finding problems on a screen. It does not say that five accounts can tell you why clients stay. Use small numbers to find problems, and be slow to use them for causes.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Write your behaviour readout</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Use your own clients, or the departments that use your product. If you have no numbers with you, use the Lanternworks grid above. Four lines are enough. The skill is in keeping each one in its own place.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The readout as four drawn objects in two rows. Fact: a solid bolted block, something anyone can count again. Guess: a page with a dashed frame, what the fact might mean. Question: a person speaking, what would prove the guess wrong. Next step: an open door in mint, one action with a name and a date. Arrows run from fact to guess to question to next step.">
+        <defs>
+          <filter id="b4dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="13" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b4dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b4dH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b4dI { font: 400 11px Inter, sans-serif; fill: #1A1D3A; }
+          .b4dN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .b4dS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b4dSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="44" y="62" width="76" height="48" rx="3" fill="#C9CCEE"/><circle cx="52" cy="70" r="2"/><circle cx="52" cy="102" r="2"/><circle cx="112" cy="70" r="2"/><circle cx="112" cy="102" r="2"/>
+          <rect x="146" y="44" width="250" height="84" rx="10" fill="#F0F1FB"/>
+          <path d="M402 86 L470 86" marker-end="url(#b4dAr)"/>
+          <path d="M474 38 L568 38 L568 134 L474 134 Z" fill="none" stroke-dasharray="6 5"/>
+          <path d="M490 46 L536 46 L552 62 L552 124 L490 124 Z" fill="#FFFFFF"/><path d="M536 46 L536 62 L552 62"/><path d="M502 76 L540 76" stroke="#565A7A" stroke-width="1.4"/><path d="M502 89 L526 89" stroke="#565A7A" stroke-width="1.4"/><path d="M502 102 L540 102" stroke="#565A7A" stroke-width="1.4"/>
+          <rect x="594" y="44" width="256" height="84" rx="10" fill="#F0F1FB"/>
+          <path d="M722 134 L722 160 L82 160 L82 184" fill="none" marker-end="url(#b4dAr)"/>
+          <g transform="translate(60 192) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <rect x="146" y="188" width="250" height="84" rx="10" fill="#F0F1FB"/>
+          <path d="M402 230 L482 230" marker-end="url(#b4dAr)"/>
+          <g transform="translate(494 188) scale(1.0)"><rect x="8" y="6" width="38" height="68"/><path d="M8 6 L28 14 L28 82 L8 74 Z" fill="#8ED8C6"/><path d="M0 74 L54 74"/></g>
+          <rect x="594" y="188" width="256" height="84" rx="10" fill="#8ED8C6"/>
+        </g>
+        <text class="b4dH" x="158" y="74.5">1 · One fact</text>
+        <text class="b4dS" x="158" y="90.5">Anyone who counts again gets the same</text>
+        <text class="b4dS" x="158" y="105.5">number.</text>
+        <text class="b4dH" x="606" y="74.5">2 · One guess</text>
+        <text class="b4dS" x="606" y="90.5">What the fact might mean. It starts with</text>
+        <text class="b4dS" x="606" y="105.5">"perhaps".</text>
+        <text class="b4dH" x="158" y="226.0">3 · One question</text>
+        <text class="b4dS" x="158" y="242.0">The answer could prove the guess wrong.</text>
+        <text class="b4dH" x="606" y="226.0">4 · One next step</text>
+        <text class="b4dI" x="606" y="242.0">Small, with a name and a date.</text>
+        <text class="b4dN" x="30" y="314">If you cannot think of an answer that would prove line 2 wrong, rewrite line 2.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - each line has its own job, and the fact never borrows from the guess</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Draw the grid and find one fact.</strong> Seven minutes. Accounts go down the side and modules go across the top. Read every row aloud. Choose the gap that surprises you, and write it with numbers only.</p>
+        <div class="prompt-box good"><span class="label">★ Lanternworks, line 1</span>1 Fact      8 of our 12 clients have Smart alerts.
+            Two of those 8 have no BI: the Haulier and the
+            School network. Neither will renew.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write one guess.</strong> Four minutes. Begin with "perhaps". Then write one other explanation for the same fact. If you cannot find a second one, ask your partner.</p>
+        <div class="prompt-box good"><span class="label">★ Lanternworks, line 2</span>2 Guess     Perhaps an alert without a dashboard leaves people
+            stuck: they hear about a problem and cannot look.
+  Or else   These are our two smallest clients. Perhaps
+            they had no time for a new product at all.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write the question that could prove you wrong.</strong> Five minutes. Ask about something that happened. Write which answer would end your guess.</p>
+        <div class="prompt-box good"><span class="label">★ Lanternworks, line 3</span>3 Question  "Tell me about the last alert you received.
+            What did you do in the next ten minutes?"
+  Ends it   "We opened our own dashboard and fixed it."</div>
+      </div>
+      <div class="step">
+        <p><strong>Choose one next step, then read all four lines aloud.</strong> Six minutes. Your partner raises a hand when a guess sounds like a fact. Change that line.</p>
+        <div class="prompt-box good"><span class="label">★ Lanternworks, line 4</span>4 Next      The product owner calls four accounts by Friday:
+            Haulier, School network, Telecom, Fashion retailer.
+            No change to the roadmap before those calls.</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A readout that claims too much</span>Clients with 7+ modules renew at 89%, others at only 33%.
+Every client should be moved to at least 7 modules this year.</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 5</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Fill the grid for all your clients or departments. Show it to two module owners and ask which row they did not expect.</li>
+      <li>Write the day of first value for your last three clients. Use one definition for all three.</li>
+      <li>Call one client that has left or uses very little. Ask about the week they decided. Listen more than you speak.</li>
+      <li>Find one sentence in a recent report that says one thing caused another. Rewrite it so that it says only what was counted.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and Product owner session 4 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">1 · Eight of nine clients with seven or more modules renewed. One of three with fewer did. What can you tell the leadership team?</p>
+      <button class="qopt" type="button">A · Adding modules raises renewal, so we should sell more modules</button>
+      <button class="qopt" type="button">B · The numbers are too small to mention, so we leave them out</button>
+      <button class="qopt" type="button">C · Clients with fewer modules renewed less often, we do not know why, and we are calling four of them</button>
+      <button class="qopt" type="button">D · Renewal is 89% for strong clients, which is a good result</button>
+      <p class="qwhy">Report the count, say what you do not know, and say what you are doing about it. Hiding the pattern loses a useful clue. Calling it a cause sends people to sell modules that may not help.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">2 · A new client went live in week 4 as planned. In week 9 nobody has acted on an alert. Where do you look first?</p>
+      <button class="qopt" type="button">A · At what happens between an alert arriving and a person acting</button>
+      <button class="qopt" type="button">B · At how to shorten the go-live from four weeks to three</button>
+      <button class="qopt" type="button">C · At whether the client should buy BI as well</button>
+      <button class="qopt" type="button">D · At the number of alerts the module sends each day</button>
+      <p class="qwhy">The product works and nobody has been helped yet. The wait is after go-live, so a faster go-live would only start the same wait earlier. BI may be the answer, but that is a guess until you have looked.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">3 · You want to learn why clients leave. You have time for one call today. Which account teaches you the most about your pattern?</p>
+      <button class="qopt" type="button">A · The Energy firm, with ten modules, because it is a strong client</button>
+      <button class="qopt" type="button">B · The Bank, because it is worth the most</button>
+      <button class="qopt" type="button">C · Any account, because all twelve count the same</button>
+      <button class="qopt" type="button">D · The Fashion retailer, which has six modules and renewed anyway</button>
+      <p class="qwhy">An account that breaks the pattern tests your guess. The Fashion retailer may show that six well-chosen modules are enough, or that something else keeps clients. The Energy firm would only repeat what you already believe.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Five users, and the average behind it</span><span class="note">Nielsen, NN/g, March 2000, read at source. The rule is debated, and this page says so</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Module use, renewal counts and the 28 of 220 check</span><span class="note">Counted and calculated from the constructed list on this page</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Lanternworks, its accounts, people and weeks</span><span class="note">Constructed for teaching</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">First value, and the four-line readout</span><span class="note">Working practice, not an industry standard</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Product owner session 4 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Account first</b><span>One contract, one decision to stay. Then look at the people inside.</span></div>
+      <div class="cheat-item"><b>Rows and columns</b><span>Down is one module. Across is one client, and it is yours.</span></div>
+      <div class="cheat-item"><b>First value</b><span>The first useful act by a person. It comes after go-live.</span></div>
+      <div class="cheat-item"><b>Find the wait</b><span>Ask who was waiting for whom at each step.</span></div>
+      <div class="cheat-item"><b>Small numbers</b><span>One account turns 1 of 3 into 2 of 3. Good for clues, not causes.</span></div>
+      <div class="cheat-item"><b>Fact, guess, question, step</b><span>Four lines. Never mix the first two.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>Your readout adds evidence, and evidence brings new ideas. Session 5 puts them in one pool with everything clients have asked for, and ranks twelve of them with reasons a client could read.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Product owner session 4 of 10 · learn-data-product-owner-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="b3-research-a-new-market.html">← Prev: Research a new market</a> &nbsp;·&nbsp; <a href="b5-the-product-idea-pool.html">Next: The product idea pool →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

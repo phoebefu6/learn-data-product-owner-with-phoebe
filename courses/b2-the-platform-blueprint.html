@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Product owner session 2 of 10. The five shared parts under every module: keeping clients apart, sign-in, access, logs and usage. One page that says what you have and what comes first.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="The platform blueprint - learn data product owner with phoebe">
+<meta property="og:description" content="Product owner session 2 of 10. The five shared parts under every module: keeping clients apart, sign-in, access, logs and usage. One page that says what you have and what comes first.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/courses/b2-the-platform-blueprint.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The platform blueprint - learn data product owner with phoebe">
+<meta name="twitter:description" content="Product owner session 2 of 10. The five shared parts under every module: keeping clients apart, sign-in, access, logs and usage. One page that says what you have and what comes first.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Product owner session 2 · The platform blueprint - learn data product owner with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-data-product-owner-with-phoebe</a> / Product owner session 2 of 10</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship It: Data Product Owner · Product owner session 2 of 10</div>
+    <h1>The platform <span class="accent">blueprint</span></h1>
+    <p class="sub">Some parts of a product never appear in a demo. They keep one client's data away from another, decide who may open what, and count what each client uses. When they are missing, every module builds its own small version. You do not need to design these parts yourself. You need to know what they must do, who owns them, and what to ask for first.</p>
+    <div class="chip-row">
+      <span class="chip level">🟠 Advanced-practical</span>
+      <span class="chip audience">Product owners with a dependency map</span>
+      <span class="chip audience">Module owners who rely on shared parts</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Walls, doors, meters</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: your platform blueprint</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">Session 1 showed which modules everyone stands on. This session looks at five parts they all share. Two of them, access and logs, are modules in their own right. The example is the data platform at <strong>Lanternworks, a constructed software company</strong> with 12 modules and 12 clients. How to build these parts belongs to other courses: <a href="https://phoebefu6.github.io/learn-system-design-with-phoebe/">System Design</a> for choosing a structure, and <a href="https://phoebefu6.github.io/learn-aws-foundation-with-phoebe/">AWS Foundation</a> for cloud set-up. This page is not security or legal advice. Bring in your security colleagues early, and let them approve the real design.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A one-page platform blueprint: five shared parts, and for each one what you have today, what is needed, who owns it and the first step. An engineer and a security colleague can check it with you in fifteen minutes.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers keeping clients apart</span>
+      <h2>Who shares a building, and who has a house</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Your clients all use the same product. Each one expects that nobody else will ever see their data. There are three basic ways to arrange that, and each has a price.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 388" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three ways to house clients. Dedicated: three separate houses, each with one client and their own data drum. Highest cost, strongest separation, slowest start. Shared: one building with three rooms and one drum of data below, with dashed walls. Lowest cost, separation depends on software, fastest start. Mixed: 11 clients share a building and a drum, two of them drawn, and the Bank has its own house and drum, marked in mint. Cost and separation are in between.">
+        <defs>
+          <filter id="b2aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b2aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b2aB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .b2aH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b2aI { font: 400 11px Inter, sans-serif; fill: #1A1D3A; }
+          .b2aL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b2aN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b2aSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M30 76 L70.0 46 L110 76 L110 212 L30 212 Z" fill="#FFFFFF"/>
+          <path d="M121 76 L161.0 46 L201 76 L201 212 L121 212 Z" fill="#FFFFFF"/>
+          <path d="M212 76 L252.0 46 L292 76 L292 212 L212 212 Z" fill="#FFFFFF"/>
+          <g transform="translate(56 84) scale(0.65)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(147 84) scale(0.65)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(238 84) scale(0.65)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M48 155 L48 187 C48 199 92 199 92 187 L92 155 Z" fill="#C9CCEE"/><ellipse cx="70.0" cy="155" rx="22.0" ry="9" fill="#FFFFFF"/>
+          <path d="M139 155 L139 187 C139 199 183 199 183 187 L183 155 Z" fill="#C9CCEE"/><ellipse cx="161.0" cy="155" rx="22.0" ry="9" fill="#FFFFFF"/>
+          <path d="M230 155 L230 187 C230 199 274 199 274 187 L274 155 Z" fill="#C9CCEE"/><ellipse cx="252.0" cy="155" rx="22.0" ry="9" fill="#FFFFFF"/>
+          <path d="M309 76 L440.0 46 L571 76 L571 212 L309 212 Z" fill="#FFFFFF"/>
+          <path d="M309 138 L571 138" fill="none"/>
+          <path d="M396 80 L396 134" fill="none" stroke-dasharray="6 5"/>
+          <path d="M484 80 L484 134" fill="none" stroke-dasharray="6 5"/>
+          <g transform="translate(338 84) scale(0.65)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(426 84) scale(0.65)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(514 84) scale(0.65)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M375 157 L375 189 C375 201 505 201 505 189 L505 157 Z" fill="#C9CCEE"/><ellipse cx="440.0" cy="157" rx="65.0" ry="9" fill="#FFFFFF"/>
+          <path d="M588 76 L671.0 46 L754 76 L754 212 L588 212 Z" fill="#FFFFFF"/>
+          <path d="M588 138 L754 138" fill="none"/>
+          <path d="M671 80 L671 134" fill="none" stroke-dasharray="6 5"/>
+          <g transform="translate(615 84) scale(0.65)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(698 84) scale(0.65)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M621 157 L621 189 C621 201 721 201 721 189 L721 157 Z" fill="#C9CCEE"/><ellipse cx="671.0" cy="157" rx="50.0" ry="9" fill="#FFFFFF"/>
+          <path d="M770 76 L810.0 46 L850 76 L850 212 L770 212 Z" fill="#E6F7F3"/>
+          <g transform="translate(796 84) scale(0.65)"><circle cx="22" cy="14" r="12" fill="#8ED8C6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#8ED8C6"/></g>
+          <path d="M788 155 L788 187 C788 199 832 199 832 187 L832 155 Z" fill="#8ED8C6"/><ellipse cx="810.0" cy="155" rx="22.0" ry="9" fill="#FFFFFF"/>
+          <rect x="30" y="246" width="262" height="84" rx="10" fill="#FFFFFF"/>
+          <rect x="309" y="246" width="262" height="84" rx="10" fill="#FFFFFF"/>
+          <rect x="588" y="246" width="262" height="84" rx="10" fill="#E6F7F3"/>
+        </g>
+        <text class="b2aH" x="30" y="28">DEDICATED</text>
+        <text class="b2aH" x="309" y="28">SHARED</text>
+        <text class="b2aB" x="588" y="28">MIXED</text>
+        <text class="b2aB" x="810" y="232" text-anchor="middle">the Bank</text>
+        <text class="b2aL" x="671" y="232" text-anchor="middle">the other 11</text>
+        <text class="b2aL" x="440" y="232" text-anchor="middle">one set of data, locked rooms</text>
+        <text class="b2aL" x="161" y="232" text-anchor="middle">each with their own</text>
+        <text class="b2aI" x="42" y="277.0">Cost: highest, paid for each client</text>
+        <text class="b2aI" x="42" y="292.0">Separation: strongest</text>
+        <text class="b2aI" x="42" y="307.0">New client: slowest to start</text>
+        <text class="b2aI" x="321" y="277.0">Cost: lowest for each client</text>
+        <text class="b2aI" x="321" y="292.0">Separation: depends on your software</text>
+        <text class="b2aI" x="321" y="307.0">New client: fastest to start</text>
+        <text class="b2aI" x="600" y="277.0">Cost: in between</text>
+        <text class="b2aI" x="600" y="292.0">Separation: strong where it matters</text>
+        <text class="b2aI" x="600" y="307.0">New client: fast for most</text>
+        <text class="b2aN" x="30" y="360">Constructed choice: 11 clients share, and the Bank has its own storage. All 12 run the same version of the product.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the more you share, the more your software must keep people apart</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Three names you will hear<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Engineers have short names for these. Amazon's guidance calls dedicated a silo, where "tenants are provided dedicated resources", and shared a pool, where "tenants share resources". A mix of the two is a bridge. A tenant is one client of your product.</p><table class="clean">
+          <thead><tr><th>Question to ask</th><th>It points towards</th></tr></thead>
+          <tbody>
+            <tr><td>Does the client's contract or regulator ask for separate storage?</td><td>Dedicated, at least for the data</td></tr>
+            <tr><td>Do we expect many small clients?</td><td>Shared</td></tr>
+            <tr><td>Does one heavy client slow down the others?</td><td>Dedicated for the heavy part</td></tr>
+            <tr><td>Is it one client with a strong need, among many without?</td><td>Mixed</td></tr>
+          </tbody>
+        </table><p>The choice can differ for each part. Storage can be dedicated while the screens are shared.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Separate data, same product<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Microsoft's guidance says: "Instead of viewing isolation as a discrete property, consider it a spectrum". So you can move one client along the line without moving all of them.</p><p>It also warns you to "avoid creating permanent product forks" for this. The Bank can have its own storage. It should still run the same version of every module, on the same release day. If it does not, you have two products.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>What to ask for as a product owner<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Leave the method to the engineers. Ask for proof. "Show me the test that tries to read client B's data while signed in as client A. How often does it run?" A good answer is that it runs before every release and fails loudly. If the answer is that nobody has needed such a test, you have found your first step.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Signed in is not the same as kept apart.</strong> An Amazon paper on software that serves many clients, now marked as a historical reference, describes the trap: "a user could be authenticated and authorized, and still access the resources of another tenant". Authenticated means we know who you are. Authorized means you may use this feature. Neither one says which client's data you will see. That needs its own check.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers who may do what</span>
+      <h2>One sign-in, a role, and a written record</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Three questions come up at every door. Who are you? What may you do here? What did you do? A shared platform answers each of them once, for all twelve modules.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 432" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three people pass through one shared sign-in, marked in mint. Each then has a role, and each role opens some doors. The shift manager is a Viewer: can read alerts, cannot change rules or add people. The regional manager is an Editor: can read alerts and change rules, cannot add people. The client&#x27;s admin is an Admin: can read alerts and add people, cannot change rules. A page at the bottom records every try at a door.">
+        <defs>
+          <filter id="b2bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b2bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b2bB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .b2bH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b2bI { font: 400 11px Inter, sans-serif; fill: #1A1D3A; }
+          .b2bL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b2bN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .b2bS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b2bSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="183" y="44" width="90" height="276" rx="10" fill="#8ED8C6"/>
+          <g transform="translate(62 46) scale(0.85)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M106 76 L178 76" marker-end="url(#b2bAr)"/>
+          <path d="M278 76 L320 76" marker-end="url(#b2bAr)"/>
+          <rect x="325" y="48" width="130" height="56" rx="10" fill="#F0F1FB"/>
+          <path d="M460 76 L518 76" marker-end="url(#b2bAr)"/>
+          <g transform="translate(538 46) scale(0.8)"><rect x="8" y="6" width="38" height="68"/><path d="M8 6 L28 14 L28 82 L8 74 Z" fill="#F0F1FB"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(658 46) scale(0.8)"><rect x="8" y="6" width="38" height="68" fill="#FFFFFF"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(778 46) scale(0.8)"><rect x="8" y="6" width="38" height="68" fill="#FFFFFF"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(62 140) scale(0.85)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M106 170 L178 170" marker-end="url(#b2bAr)"/>
+          <path d="M278 170 L320 170" marker-end="url(#b2bAr)"/>
+          <rect x="325" y="142" width="130" height="56" rx="10" fill="#F0F1FB"/>
+          <path d="M460 170 L518 170" marker-end="url(#b2bAr)"/>
+          <g transform="translate(538 140) scale(0.8)"><rect x="8" y="6" width="38" height="68"/><path d="M8 6 L28 14 L28 82 L8 74 Z" fill="#F0F1FB"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(658 140) scale(0.8)"><rect x="8" y="6" width="38" height="68"/><path d="M8 6 L28 14 L28 82 L8 74 Z" fill="#F0F1FB"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(778 140) scale(0.8)"><rect x="8" y="6" width="38" height="68" fill="#FFFFFF"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(62 234) scale(0.85)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M106 264 L178 264" marker-end="url(#b2bAr)"/>
+          <path d="M278 264 L320 264" marker-end="url(#b2bAr)"/>
+          <rect x="325" y="236" width="130" height="56" rx="10" fill="#F0F1FB"/>
+          <path d="M460 264 L518 264" marker-end="url(#b2bAr)"/>
+          <g transform="translate(538 234) scale(0.8)"><rect x="8" y="6" width="38" height="68"/><path d="M8 6 L28 14 L28 82 L8 74 Z" fill="#F0F1FB"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(658 234) scale(0.8)"><rect x="8" y="6" width="38" height="68" fill="#FFFFFF"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(778 234) scale(0.8)"><rect x="8" y="6" width="38" height="68"/><path d="M8 6 L28 14 L28 82 L8 74 Z" fill="#F0F1FB"/><path d="M0 74 L54 74"/></g>
+          <path d="M40 338 L78 338 L94 354 L94 400 L40 400 Z" fill="#FFFFFF"/><path d="M78 338 L78 354 L94 354"/><path d="M52 368 L82 368" stroke="#565A7A" stroke-width="1.4"/><path d="M52 381 L68 381" stroke="#565A7A" stroke-width="1.4"/>
+          <rect x="110" y="342" width="740" height="52" rx="10" fill="#F0F1FB"/>
+        </g>
+        <text class="b2bB" x="228" y="28" text-anchor="middle">SIGN-IN</text>
+        <text class="b2bH" x="390" y="28" text-anchor="middle">ROLE</text>
+        <text class="b2bL" x="560" y="28" text-anchor="middle">read alerts</text>
+        <text class="b2bL" x="680" y="28" text-anchor="middle">change rules</text>
+        <text class="b2bL" x="800" y="28" text-anchor="middle">add people</text>
+        <text class="b2bH" x="228.0" y="155.0" text-anchor="middle">One</text>
+        <text class="b2bH" x="228.0" y="171.0" text-anchor="middle">sign-in</text>
+        <text class="b2bI" x="228.0" y="187.0" text-anchor="middle">for all</text>
+        <text class="b2bI" x="228.0" y="202.0" text-anchor="middle">twelve</text>
+        <text class="b2bI" x="228.0" y="217.0" text-anchor="middle">modules</text>
+        <text class="b2bL" x="81" y="118" text-anchor="middle">shift manager</text>
+        <text class="b2bH" x="390.0" y="72.0" text-anchor="middle">Viewer</text>
+        <text class="b2bS" x="390.0" y="88.0" text-anchor="middle">looks</text>
+        <text class="b2bL" x="81" y="212" text-anchor="middle">regional manager</text>
+        <text class="b2bH" x="390.0" y="166.0" text-anchor="middle">Editor</text>
+        <text class="b2bS" x="390.0" y="182.0" text-anchor="middle">sets the rules</text>
+        <text class="b2bL" x="81" y="306" text-anchor="middle">client's admin</text>
+        <text class="b2bH" x="390.0" y="260.0" text-anchor="middle">Admin</text>
+        <text class="b2bS" x="390.0" y="276.0" text-anchor="middle">manages people</text>
+        <text class="b2bH" x="122" y="364.0">The record of every try</text>
+        <text class="b2bS" x="122" y="380.0">who, which client, which door, when, and whether it opened</text>
+        <text class="b2bN" x="30" y="420">Constructed roles. An open door means allowed. The admin cannot change rules, because that is not their task.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - one sign-in, then the role decides which doors open</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Give roles, not personal permissions<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>A role is a named set of permissions. The US standards institute NIST describes the idea this way: "Each user is assigned one or more roles, and each role is assigned one or more privileges". When someone changes jobs, you change one role and forget nothing.</p><p>Keep each role small. Least privilege means giving people "the minimum necessary to accomplish assigned tasks", in NIST's words. Two habits help: new people start as Viewer, and every role is reviewed twice a year with the client.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>What one sign-in saves<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>When each module has its own sign-in, a person who leaves the client must be removed twelve times. Somebody will miss one. With one sign-in, the client removes them once.</p><p>It also gives you one place to support each client's own sign-in system. At Lanternworks, the Bank and the Insurer ask about this before they ask about features.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Logs that answer a real question<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>A log is a record of what happened. Many logs help engineers find faults, and few help a client answer "who changed this rule on Friday?" Ask for five things in each line: who, which client, what they did, when, and whether it was allowed.</p><p>Then ask who can read the logs, and how long they are kept. A log can hold personal details, so your security and legal colleagues need to agree both answers.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The Friday question.</strong> At constructed Lanternworks, an alert rule at the Airline changed on a Friday, and 40 alerts went to the wrong team. The Airline asked who had changed it. The log said "rule updated" and gave a time, with no name. It took two days of calls to find out that it was one of their own staff. The log now has a name in every line, and a client can download its own record.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers measuring use and cost</span>
+      <h2>Count what each client uses, before you need it</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">You know what each client pays. Do you know what each client costs? Without a count for each client, nobody can say. A usage meter is a small shared part that writes down who used what.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: three clients send requests through a meter, drawn as a dial in mint, to the shared platform, drawn as a drum. The meter writes a page: which client, which module, how much, when. Right: what the meter makes visible, in thousands a year. School network pays 30 and costs 27. Manufacturer pays 80 and costs 24. Airline pays 100 and costs 38. The School network&#x27;s cost is in red because it almost reaches the price.">
+        <defs>
+          <filter id="b2cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b2cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b2cB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .b2cH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b2cI { font: 400 11px Inter, sans-serif; fill: #1A1D3A; }
+          .b2cL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b2cN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .b2cR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .b2cS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b2cSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(40 46) scale(0.8)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(40 116) scale(0.8)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(40 186) scale(0.8)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M84 76 L158 116" marker-end="url(#b2cAr)"/>
+          <path d="M84 142 L154 142" marker-end="url(#b2cAr)"/>
+          <path d="M84 212 L158 170" marker-end="url(#b2cAr)"/>
+          <g transform="translate(162 96) scale(1.3)"><circle cx="35" cy="35" r="23" fill="#8ED8C6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M258 142 L318 142" marker-end="url(#b2cAr)"/>
+          <path d="M324 103 L324 181 C324 193 424 193 424 181 L424 103 Z" fill="#C9CCEE"/><ellipse cx="374.0" cy="103" rx="50.0" ry="9" fill="#FFFFFF"/>
+          <path d="M207 218 L207 246" marker-end="url(#b2cAr)"/>
+          <path d="M180 252 L218 252 L234 268 L234 318 L180 318 Z" fill="#FFFFFF"/><path d="M218 252 L218 268 L234 268"/><path d="M192 282 L222 282" stroke="#565A7A" stroke-width="1.4"/><path d="M192 295 L208 295" stroke="#565A7A" stroke-width="1.4"/><path d="M192 308 L222 308" stroke="#565A7A" stroke-width="1.4"/>
+          <path d="M470 40 L470 318" fill="none" stroke-dasharray="6 5"/>
+          <rect x="600" y="58" width="57.0" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="600" y="80" width="51.3" height="18" rx="6" fill="#FEF2F2"/>
+          <rect x="600" y="128" width="152.0" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="600" y="150" width="45.599999999999994" height="18" rx="6" fill="#8ED8C6"/>
+          <rect x="600" y="198" width="190.0" height="18" rx="6" fill="#C9CCEE"/>
+          <rect x="600" y="220" width="72.2" height="18" rx="6" fill="#8ED8C6"/>
+        </g>
+        <text class="b2cH" x="30" y="28">THE METER SITS IN THE MIDDLE</text>
+        <text class="b2cL" x="57" y="258" text-anchor="middle">clients</text>
+        <text class="b2cB" x="207" y="208" text-anchor="middle">the meter</text>
+        <text class="b2cL" x="374" y="214" text-anchor="middle">shared platform</text>
+        <text class="b2cS" x="248" y="276">client, module,</text>
+        <text class="b2cS" x="248" y="292">how much, when</text>
+        <text class="b2cH" x="500" y="28">WHAT IT SHOWS, PER YEAR</text>
+        <text class="b2cL" x="500" y="83">School</text>
+        <text class="b2cS" x="665.0" y="72">pays 30k</text>
+        <text class="b2cR" x="659.3" y="94">costs 27k</text>
+        <text class="b2cL" x="500" y="153">Manufacturer</text>
+        <text class="b2cS" x="760.0" y="142">pays 80k</text>
+        <text class="b2cB" x="653.6" y="164">costs 24k</text>
+        <text class="b2cL" x="500" y="223">Airline</text>
+        <text class="b2cS" x="798.0" y="212">pays 100k</text>
+        <text class="b2cB" x="680.2" y="234">costs 38k</text>
+        <text class="b2cI" x="500" y="276">The School network's cost is close to its price.</text>
+        <text class="b2cI" x="500" y="294">Nobody knew before the count.</text>
+        <text class="b2cN" x="30" y="350">Prices are from the constructed client list. The three costs are constructed for this figure.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the price was always known, the cost appears when you start to count</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Why counting must come before charging<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Suppose sales wants a plan where clients pay for what they use. You cannot launch it next month if nobody measures it today. Three things have to exist first:</p><ul><li>a count for each client and each module that you trust</li><li>a few months of history, so you can see what a normal bill would be</li><li>a page where the client sees the same count as you do</li></ul><p>In the idea pool of <a href="b5-the-product-idea-pool.html">session 5</a>, usage metering looks average on its own. In <a href="b6-the-roadmap.html">session 6</a> you will see that it makes two other items possible: the pay-by-use plan and spend limits for language models.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>What to count first<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Count the things that cost you money and that a client would understand. Good first choices are data stored, hours of computing, alerts sent, and questions asked to a language model. Four are enough to begin.</p><p>Microsoft's guidance is direct: "You need to measure the actual cost to serve each tenant". A shared platform hides this number, because one bill arrives for everybody.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>A costly client is not a bad client<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The number starts a conversation. A high cost can come from a poor default, such as a report that runs every five minutes when the client reads it once a day. Fix your own side first. Then look at the plan they are on. Raising the price comes last, and it belongs to <a href="b7-package-price-and-launch.html">session 7</a>.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>One setting, half the cost.</strong> At constructed Lanternworks, the first month of counting showed a small client, the School network, using more computing than expected. The cause was an alert rule that checked the data every minute, all night, with nobody in the building. The default was changed to check during school hours. The client noticed nothing, and the computing for that rule fell by half.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Write your platform blueprint</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Use your own product, or the twelve Lanternworks modules. You will fill five rows. You do not need technical words. You need honest ones, above all in the "today" column.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The blueprint drawn as a building. On top, a row of twelve blocks stands for the modules. Below them lie five long layers, the shared parts, each with what exists today and the first step: client separation, sign-in, access, logs, and usage. Usage is marked in mint because cost per client is not measured today. At the side, an engineer and a security colleague check the page.">
+        <defs>
+          <filter id="b2dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b2dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b2dA { font: 700 11px Inter, sans-serif; fill: #2C3178; }
+          .b2dH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b2dI { font: 400 11px Inter, sans-serif; fill: #1A1D3A; }
+          .b2dL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b2dN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b2dSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="38" cy="46" r="2"/><circle cx="38" cy="58" r="2"/><circle cx="63" cy="46" r="2"/><circle cx="63" cy="58" r="2"/>
+          <rect x="81" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="89" cy="46" r="2"/><circle cx="89" cy="58" r="2"/><circle cx="114" cy="46" r="2"/><circle cx="114" cy="58" r="2"/>
+          <rect x="132" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="140" cy="46" r="2"/><circle cx="140" cy="58" r="2"/><circle cx="165" cy="46" r="2"/><circle cx="165" cy="58" r="2"/>
+          <rect x="183" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="191" cy="46" r="2"/><circle cx="191" cy="58" r="2"/><circle cx="216" cy="46" r="2"/><circle cx="216" cy="58" r="2"/>
+          <rect x="234" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="242" cy="46" r="2"/><circle cx="242" cy="58" r="2"/><circle cx="267" cy="46" r="2"/><circle cx="267" cy="58" r="2"/>
+          <rect x="285" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="293" cy="46" r="2"/><circle cx="293" cy="58" r="2"/><circle cx="318" cy="46" r="2"/><circle cx="318" cy="58" r="2"/>
+          <rect x="336" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="344" cy="46" r="2"/><circle cx="344" cy="58" r="2"/><circle cx="369" cy="46" r="2"/><circle cx="369" cy="58" r="2"/>
+          <rect x="387" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="395" cy="46" r="2"/><circle cx="395" cy="58" r="2"/><circle cx="420" cy="46" r="2"/><circle cx="420" cy="58" r="2"/>
+          <rect x="438" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="446" cy="46" r="2"/><circle cx="446" cy="58" r="2"/><circle cx="471" cy="46" r="2"/><circle cx="471" cy="58" r="2"/>
+          <rect x="489" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="497" cy="46" r="2"/><circle cx="497" cy="58" r="2"/><circle cx="522" cy="46" r="2"/><circle cx="522" cy="58" r="2"/>
+          <rect x="540" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="548" cy="46" r="2"/><circle cx="548" cy="58" r="2"/><circle cx="573" cy="46" r="2"/><circle cx="573" cy="58" r="2"/>
+          <rect x="591" y="38" width="41" height="28" rx="3" fill="#C9CCEE"/><circle cx="599" cy="46" r="2"/><circle cx="599" cy="58" r="2"/><circle cx="624" cy="46" r="2"/><circle cx="624" cy="58" r="2"/>
+          <rect x="30" y="102" width="602" height="38" rx="3" fill="#F0F1FB"/><circle cx="38" cy="110" r="2"/><circle cx="38" cy="132" r="2"/><circle cx="624" cy="110" r="2"/><circle cx="624" cy="132" r="2"/>
+          <rect x="30" y="148" width="602" height="38" rx="3" fill="#F0F1FB"/><circle cx="38" cy="156" r="2"/><circle cx="38" cy="178" r="2"/><circle cx="624" cy="156" r="2"/><circle cx="624" cy="178" r="2"/>
+          <rect x="30" y="194" width="602" height="38" rx="3" fill="#F0F1FB"/><circle cx="38" cy="202" r="2"/><circle cx="38" cy="224" r="2"/><circle cx="624" cy="202" r="2"/><circle cx="624" cy="224" r="2"/>
+          <rect x="30" y="240" width="602" height="38" rx="3" fill="#F0F1FB"/><circle cx="38" cy="248" r="2"/><circle cx="38" cy="270" r="2"/><circle cx="624" cy="248" r="2"/><circle cx="624" cy="270" r="2"/>
+          <rect x="30" y="286" width="602" height="38" rx="3" fill="#8ED8C6"/><circle cx="38" cy="294" r="2"/><circle cx="38" cy="316" r="2"/><circle cx="624" cy="294" r="2"/><circle cx="624" cy="316" r="2"/>
+          <g transform="translate(660 108) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M726 92 L840 92 Q850 92 850 102 L850 148 Q850 158 840 158 L754 158 L736 172 L738 158 L726 158 Q716 158 716 148 L716 102 Q716 92 726 92 Z" fill="#FFFFFF"/>
+          <g transform="translate(660 228) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M726 212 L840 212 Q850 212 850 222 L850 268 Q850 278 840 278 L754 278 L736 292 L738 278 L726 278 Q716 278 716 268 L716 222 Q716 212 726 212 Z" fill="#FFFFFF"/>
+        </g>
+        <text class="b2dH" x="30" y="28">TWELVE MODULES</text>
+        <text class="b2dA" x="42" y="92">SHARED PART</text>
+        <text class="b2dA" x="190" y="92">TODAY</text>
+        <text class="b2dA" x="420" y="92">FIRST STEP</text>
+        <text class="b2dH" x="48" y="125">Client separation</text>
+        <text class="b2dI" x="190" y="125">11 share, 1 has its own</text>
+        <text class="b2dI" x="420" y="125">test it before each release</text>
+        <text class="b2dH" x="48" y="171">Sign-in</text>
+        <text class="b2dI" x="190" y="171">3 different sign-ins</text>
+        <text class="b2dI" x="420" y="171">move Reporting to the main one</text>
+        <text class="b2dH" x="48" y="217">Access</text>
+        <text class="b2dI" x="190" y="217">the same 3 roles for all</text>
+        <text class="b2dI" x="420" y="217">list roles two clients need</text>
+        <text class="b2dH" x="48" y="263">Logs</text>
+        <text class="b2dI" x="190" y="263">a name in every line</text>
+        <text class="b2dI" x="420" y="263">let clients download theirs</text>
+        <text class="b2dH" x="48" y="309">Usage</text>
+        <text class="b2dI" x="190" y="309">no cost per client</text>
+        <text class="b2dI" x="420" y="309">count alerts sent, per client</text>
+        <text class="b2dI" x="728" y="121.5">Can you build the</text>
+        <text class="b2dI" x="728" y="136.5">first step?</text>
+        <text class="b2dL" x="660" y="192">an engineer</text>
+        <text class="b2dI" x="728" y="241.5">What could go wrong</text>
+        <text class="b2dI" x="728" y="256.5">here?</text>
+        <text class="b2dL" x="660" y="312">a security colleague</text>
+        <text class="b2dN" x="30" y="356">Constructed answers. The full page also names an owner and what is needed for each part.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - twelve modules on five shared layers, checked by two people</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Fill the "today" column.</strong> Six minutes. One short fact for each part. "We do not know" is a useful answer, so write it down.</p>
+        <div class="prompt-box good"><span class="label">★ Lanternworks, today</span>Client separation   11 clients share storage. The Bank has its own.
+Sign-in             3 different sign-ins across 12 modules.
+Access              The same 3 roles for every client.
+Logs                A name in every line. Clients cannot download.
+Usage               Cost per client is not measured.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write what is needed, and for whom.</strong> Six minutes. Name a client or a module that needs it. If you cannot name one, it can wait.</p>
+        <div class="prompt-box good"><span class="label">★ Lanternworks, needed</span>Client separation   Proof, before each release.      All 12 clients
+Sign-in             One sign-in for all modules.     Hotel chain
+Access              Roles a client can define.       Bank, Insurer
+Logs                Clients download their record.   Airline
+Usage               Count per client and module.     Pay-by-use plan</div>
+      </div>
+      <div class="step">
+        <p><strong>Add one owner and one first step.</strong> Five minutes. The first step should fit into two weeks. If it is larger, cut it.</p>
+        <div class="prompt-box good"><span class="label">★ Lanternworks, two rows finished</span>Client separation   Owner: the Data infra module owner
+                    First step: a test that signs in as client A
+                    and tries to read client B.
+Usage               Owner: the Logs module owner
+                    First step: count alerts sent, for each client.</div>
+      </div>
+      <div class="step">
+        <p><strong>Check it with two people.</strong> Five minutes. One partner plays the engineer and asks, "What exactly must be true when this is done?" The other plays the security colleague and asks, "What is the worst thing that could happen here?" Change one line for each. Then repeat this with the real people at work.</p>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A blueprint nobody can check</span>The platform is secure, scalable and enterprise-ready.
+All clients are fully isolated. Details with the tech team.</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 3</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Show the page to a real engineer and a real security colleague. Ask each of them: "Which line would worry you?" Write down the answer.</li>
+      <li>Ask for the last result of a test that tries to read one client's data as another client. If there is no such test, make it your first step.</li>
+      <li>Count the sign-ins one person needs to use your whole product. Write down who could remove one.</li>
+      <li>Choose three clients. Write what each pays and what you think each costs to serve. Mark the costs as guesses, and note who could replace them with a count.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and Product owner session 2 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">1 · A large client says: "Our data must sit in separate storage." Your other 11 clients are happy to share. What is a sensible first direction?</p>
+      <button class="qopt" type="button">A · Move all 12 clients to separate storage, to be fair</button>
+      <button class="qopt" type="button">B · Tell the client that sharing is safe and leave it there</button>
+      <button class="qopt" type="button">C · Give that client separate storage and keep one version of the product for all</button>
+      <button class="qopt" type="button">D · Build a special edition of the product for that client</button>
+      <p class="qwhy">Separation can differ for each client and each part. Moving everyone adds cost that 11 clients did not ask for. A special edition is a second product to look after. Let your security colleagues confirm what the client really needs.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">2 · An engineer says: "Clients are safe, everyone has to sign in." What do you ask next?</p>
+      <button class="qopt" type="button">A · "Which test shows that client A, signed in, cannot read client B's data?"</button>
+      <button class="qopt" type="button">B · "Can we make the passwords longer?"</button>
+      <button class="qopt" type="button">C · "How many people signed in last month?"</button>
+      <button class="qopt" type="button">D · "Can we add a second sign-in for important modules?"</button>
+      <p class="qwhy">Signing in tells you who someone is. It does not prove that they see only their own company's data. The test in the first answer checks exactly that, and you can ask for its result.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">3 · Sales wants to launch a pay-by-use plan next quarter. Nobody measures use per client for billing today. What do you say?</p>
+      <button class="qopt" type="button">A · Yes, we can estimate each client's use from their size</button>
+      <button class="qopt" type="button">B · Counting comes first, and clients should see their count before they are charged for it</button>
+      <button class="qopt" type="button">C · No, pay-by-use does not work for data products</button>
+      <button class="qopt" type="button">D · Yes, start charging now and correct the bills later</button>
+      <p class="qwhy">A bill needs a count that both sides trust. Start counting now, show it to clients, and use the history to set a fair price. Estimated bills lead to arguments you cannot settle.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Dedicated, shared and mixed</span><span class="note">AWS Well-Architected SaaS Lens, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Signed in, and still able to reach another client's data</span><span class="note">AWS SaaS Architecture Fundamentals, marked as a historical reference, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Separation as a spectrum, and no permanent forks</span><span class="note">Microsoft Azure Architecture Center, updated November 2026, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Measuring the cost to serve each client</span><span class="note">Microsoft Azure, measure consumption, updated October 2026, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Roles, and the minimum necessary</span><span class="note">NIST RBAC project (archived) and NIST glossary, read at source</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Lanternworks, its roles, costs and choices</span><span class="note">Constructed for teaching. Your security colleagues approve the real design</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Product owner session 2 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Three ways to house clients</b><span>Dedicated, shared, mixed. It can differ for each part.</span></div>
+      <div class="cheat-item"><b>Signed in is not separated</b><span>Ask for the test that tries to cross from client A to client B.</span></div>
+      <div class="cheat-item"><b>Roles</b><span>Named sets of permissions, each as small as the task allows.</span></div>
+      <div class="cheat-item"><b>One sign-in</b><span>When someone leaves, the client removes them once.</span></div>
+      <div class="cheat-item"><b>Useful logs</b><span>Who, which client, what, when, and whether it was allowed.</span></div>
+      <div class="cheat-item"><b>Meter first</b><span>Count, show the client, then charge.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>Your blueprint says what the platform can promise today. Session 3 takes that promise to a new market, and asks whether to enter, wait or decline.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Product owner session 2 of 10 · learn-data-product-owner-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="b1-twelve-modules-one-product.html">← Prev: Twelve modules, one product</a> &nbsp;·&nbsp; <a href="b3-research-a-new-market.html">Next: Research a new market →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

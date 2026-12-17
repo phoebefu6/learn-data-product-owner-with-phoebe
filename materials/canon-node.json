@@ -1,0 +1,430 @@
+{
+ "r0": {
+  "known": 0,
+  "next": 0,
+  "worth": 0,
+  "branches": 0,
+  "missing": {
+   "Grocer": [
+    "login",
+    "logic"
+   ],
+   "Bank": [
+    "source",
+    "roles",
+    "approval",
+    "retention",
+    "branding",
+    "logic"
+   ],
+   "Clinic group": [
+    "source",
+    "channel",
+    "retention"
+   ],
+   "Haulier": [
+    "login",
+    "source",
+    "channel",
+    "retention"
+   ],
+   "Hotel chain": [
+    "region",
+    "channel",
+    "logic"
+   ],
+   "Fashion retailer": [
+    "login",
+    "region",
+    "logic"
+   ],
+   "Energy firm": [
+    "region",
+    "source",
+    "channel",
+    "logic"
+   ],
+   "Insurer": [
+    "region",
+    "source",
+    "channel",
+    "roles",
+    "retention",
+    "logic"
+   ],
+   "Telecom": [
+    "language",
+    "source",
+    "channel",
+    "retention",
+    "logic"
+   ],
+   "School network": [
+    "login",
+    "region",
+    "source",
+    "channel"
+   ],
+   "Airline": [
+    "region",
+    "retention",
+    "logic"
+   ],
+   "Manufacturer": [
+    "region",
+    "source"
+   ],
+   "Pharmacy chain": [
+    "logic"
+   ],
+   "Property firm": [
+    "login",
+    "source",
+    "channel",
+    "retention"
+   ],
+   "Port operator": [
+    "region",
+    "source",
+    "logic"
+   ],
+   "Food delivery": [
+    "region",
+    "source",
+    "channel",
+    "retention",
+    "logic"
+   ],
+   "University": [
+    "region",
+    "source",
+    "channel"
+   ],
+   "Public agency": [
+    "login",
+    "source",
+    "channel",
+    "roles",
+    "approval",
+    "retention"
+   ]
+  },
+  "build": 16,
+  "upkeep": 4.5,
+  "combos": 1,
+  "nights": 1,
+  "live": null,
+  "fits": false
+ },
+ "r0+same": {
+  "known": 12,
+  "next": 6,
+  "worth": 1040,
+  "branches": 0,
+  "missing": {},
+  "build": 16,
+  "upkeep": 4.5,
+  "combos": 1,
+  "nights": 1,
+  "live": 1,
+  "fits": true
+ },
+ "r1": {
+  "known": 0,
+  "next": 0,
+  "worth": 0,
+  "branches": 45,
+  "missing": {
+   "Grocer": [
+    "login",
+    "logic"
+   ],
+   "Bank": [
+    "source",
+    "roles",
+    "approval",
+    "retention",
+    "branding",
+    "logic"
+   ],
+   "Clinic group": [
+    "source",
+    "channel",
+    "retention"
+   ],
+   "Haulier": [
+    "login",
+    "source",
+    "channel",
+    "retention"
+   ],
+   "Hotel chain": [
+    "region",
+    "channel",
+    "logic"
+   ],
+   "Fashion retailer": [
+    "login",
+    "region",
+    "logic"
+   ],
+   "Energy firm": [
+    "region",
+    "source",
+    "channel",
+    "logic"
+   ],
+   "Insurer": [
+    "region",
+    "source",
+    "channel",
+    "roles",
+    "retention",
+    "logic"
+   ],
+   "Telecom": [
+    "language",
+    "source",
+    "channel",
+    "retention",
+    "logic"
+   ],
+   "School network": [
+    "login",
+    "region",
+    "source",
+    "channel"
+   ],
+   "Airline": [
+    "region",
+    "retention",
+    "logic"
+   ],
+   "Manufacturer": [
+    "region",
+    "source"
+   ],
+   "Pharmacy chain": [
+    "logic"
+   ],
+   "Property firm": [
+    "login",
+    "source",
+    "channel",
+    "retention"
+   ],
+   "Port operator": [
+    "region",
+    "source",
+    "logic"
+   ],
+   "Food delivery": [
+    "region",
+    "source",
+    "channel",
+    "retention",
+    "logic"
+   ],
+   "University": [
+    "region",
+    "source",
+    "channel"
+   ],
+   "Public agency": [
+    "login",
+    "source",
+    "channel",
+    "roles",
+    "approval",
+    "retention"
+   ]
+  },
+  "build": 151,
+  "upkeep": 94.5,
+  "combos": 1,
+  "nights": 1,
+  "live": 15,
+  "fits": false
+ },
+ "r1+same": {
+  "known": 12,
+  "next": 6,
+  "worth": 1040,
+  "branches": 0,
+  "missing": {},
+  "build": 16,
+  "upkeep": 4.5,
+  "combos": 1,
+  "nights": 1,
+  "live": 1,
+  "fits": true
+ },
+ "r2": {
+  "known": 12,
+  "next": 2,
+  "worth": 1040,
+  "branches": 0,
+  "missing": {
+   "Property firm": [
+    "source"
+   ],
+   "Port operator": [
+    "source"
+   ],
+   "Food delivery": [
+    "channel"
+   ],
+   "Public agency": [
+    "login",
+    "source"
+   ]
+  },
+  "build": 39.25,
+  "upkeep": 9.75,
+  "combos": 82944,
+  "nights": 70,
+  "live": 1,
+  "fits": false
+ },
+ "r2+same": {
+  "known": 12,
+  "next": 6,
+  "worth": 1040,
+  "branches": 0,
+  "missing": {},
+  "build": 23.5,
+  "upkeep": 4.5,
+  "combos": 1,
+  "nights": 1,
+  "live": 1,
+  "fits": true
+ },
+ "r3": {
+  "known": 12,
+  "next": 6,
+  "worth": 1040,
+  "branches": 0,
+  "missing": {},
+  "build": 56,
+  "upkeep": 17,
+  "combos": 1,
+  "nights": 1,
+  "live": 26.5,
+  "fits": false
+ },
+ "r3+same": {
+  "known": 12,
+  "next": 6,
+  "worth": 1040,
+  "branches": 0,
+  "missing": {},
+  "build": 56,
+  "upkeep": 17,
+  "combos": 1,
+  "nights": 1,
+  "live": 31,
+  "fits": false
+ },
+ "r4": {
+  "known": 8,
+  "next": 4,
+  "worth": 540,
+  "branches": 0,
+  "missing": {
+   "Bank": [
+    "roles",
+    "branding"
+   ],
+   "Fashion retailer": [
+    "branding"
+   ],
+   "Insurer": [
+    "roles"
+   ],
+   "Telecom": [
+    "language"
+   ],
+   "Food delivery": [
+    "channel"
+   ],
+   "Public agency": [
+    "login",
+    "roles"
+   ]
+  },
+  "build": 33.25,
+  "upkeep": 8.75,
+  "combos": 1152,
+  "nights": 1,
+  "live": 4,
+  "fits": true
+ },
+ "r4+same": {
+  "known": 0,
+  "next": 0,
+  "worth": 0,
+  "branches": 0,
+  "missing": {
+   "Grocer": [
+    "branding"
+   ],
+   "Bank": [
+    "branding"
+   ],
+   "Clinic group": [
+    "branding"
+   ],
+   "Haulier": [
+    "branding"
+   ],
+   "Hotel chain": [
+    "branding"
+   ],
+   "Fashion retailer": [
+    "branding"
+   ],
+   "Energy firm": [
+    "branding"
+   ],
+   "Insurer": [
+    "branding"
+   ],
+   "Telecom": [
+    "branding"
+   ],
+   "School network": [
+    "branding"
+   ],
+   "Airline": [
+    "branding"
+   ],
+   "Manufacturer": [
+    "branding"
+   ],
+   "Pharmacy chain": [
+    "branding"
+   ],
+   "Property firm": [
+    "branding"
+   ],
+   "Port operator": [
+    "branding"
+   ],
+   "Food delivery": [
+    "branding"
+   ],
+   "University": [
+    "branding"
+   ],
+   "Public agency": [
+    "branding"
+   ]
+  },
+  "build": 23.5,
+  "upkeep": 5.5,
+  "combos": 1,
+  "nights": 1,
+  "live": null,
+  "fits": false
+ }
+}

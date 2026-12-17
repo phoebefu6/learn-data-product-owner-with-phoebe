@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Module owner session 4 of 10. Turn one problem into eight stories for several people, mark the first slice that works from end to end, and say exactly when a story is done.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Stories and acceptance criteria - learn data product owner with phoebe">
+<meta property="og:description" content="Module owner session 4 of 10. Turn one problem into eight stories for several people, mark the first slice that works from end to end, and say exactly when a story is done.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/courses/a4-stories-and-acceptance.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stories and acceptance criteria - learn data product owner with phoebe">
+<meta name="twitter:description" content="Module owner session 4 of 10. Turn one problem into eight stories for several people, mark the first slice that works from end to end, and say exactly when a story is done.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Module owner session 4 · Stories and acceptance criteria - learn data product owner with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-data-product-owner-with-phoebe</a> / Module owner session 4 of 10</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship It: Data Product Owner · Module owner session 4 of 10</div>
+    <h1>Stories and <span class="accent">acceptance criteria</span></h1>
+    <p class="sub">A builder can start from a problem, but they cannot finish without knowing what finished looks like. Stories divide the work into small pieces, each about one person. A map shows how the pieces join. Acceptance criteria say when a piece is done, including on the days when things go wrong. You leave with a map of eight stories and clear criteria for two of them.</p>
+    <div class="chip-row">
+      <span class="chip level">🟡 Intermediate</span>
+      <span class="chip audience">Module owners with a problem statement</span>
+      <span class="chip audience">Analysts who write requests for builders</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Stories, map, done</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: your story map</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">Session 3 ended with one paragraph about a problem. Today you turn it into work that a team can build. The example is the redesign of Smart alerts at <strong>Lanternworks, a constructed software company</strong>. Its statement says that shift managers open alerts and do not know what to do next. Bring your own statement. You will need paper cards or sticky notes, or an empty slide.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A story map of eight stories with a line under the first slice. Two of the stories carry acceptance criteria: a short checklist that a builder, a tester and you would all read the same way. It covers the unhappy cases as well as the good day.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers from problem to stories</span>
+      <h2>One problem, several people</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A user story is one small need, told from the side of one person. The problem belongs to the shift manager. But the alert only reaches them because someone else set a rule, and a third person gave that someone access.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 366" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One problem page at the top with arrows to three people. The shift manager holds a bell and needs to know the first step. The regional manager has a dial and needs to set the rule. The client administrator stands by a door and needs to control who may change rules. The shift manager, who feels the problem, is in mint.">
+        <defs>
+          <filter id="a4aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4aH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a4aN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .a4aS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#a4aSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M405 16 L459 16 L475 32 L475 100 L405 100 Z" fill="#FFFFFF"/><path d="M459 16 L459 32 L475 32"/><path d="M417 46 L463 46" stroke="#565A7A" stroke-width="1.4"/><path d="M417 59 L449 59" stroke="#565A7A" stroke-width="1.4"/><path d="M417 72 L463 72" stroke="#565A7A" stroke-width="1.4"/><path d="M417 85 L449 85" stroke="#565A7A" stroke-width="1.4"/>
+          <path d="M396 70 L190 128" marker-end="url(#a4aAr)"/>
+          <path d="M440 106 L440 134" marker-end="url(#a4aAr)"/>
+          <path d="M484 92 L690 132" marker-end="url(#a4aAr)"/>
+          <g transform="translate(92 144) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#8ED8C6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#8ED8C6"/></g>
+          <g transform="translate(150 150) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#8ED8C6"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <g transform="translate(376 144) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(432 142) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#FFFFFF"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(676 144) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(738 136) scale(1.0)"><rect x="8" y="6" width="38" height="68" fill="#FFFFFF"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <rect x="30" y="230" width="260" height="88" rx="10" fill="#E6F7F3"/>
+          <rect x="310" y="230" width="260" height="88" rx="10" fill="#FFFFFF"/>
+          <rect x="590" y="230" width="260" height="88" rx="10" fill="#FFFFFF"/>
+        </g>
+        <text class="a4aH" x="490" y="52">One problem</text>
+        <text class="a4aS" x="490" y="70">from session 3</text>
+        <text class="a4aH" x="42" y="262.5">Shift manager</text>
+        <text class="a4aS" x="42" y="278.5">gets the alert</text>
+        <text class="a4aS" x="42" y="293.5">I need to know what to do first.</text>
+        <text class="a4aH" x="322" y="262.5">Regional manager</text>
+        <text class="a4aS" x="322" y="278.5">sets the rules</text>
+        <text class="a4aS" x="322" y="293.5">I need to choose what counts as unusual.</text>
+        <text class="a4aH" x="602" y="262.5">Client administrator</text>
+        <text class="a4aS" x="602" y="278.5">controls access</text>
+        <text class="a4aS" x="602" y="293.5">I need to choose who may change rules.</text>
+        <text class="a4aN" x="30" y="346">Constructed roles. If you write stories only for the first person, the other two become a surprise.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - one person feels the problem, two others must do their part first</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>The shape of a story<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The GOV.UK Service Manual, a public guide for teams who build government services, uses three parts.</p><table class="clean">
+          <thead><tr><th>Part</th><th>It says</th><th>Smart alerts</th></tr></thead>
+          <tbody>
+            <tr><td>As a</td><td>Who</td><td>As a shift manager</td></tr>
+            <tr><td>I need to</td><td>What they must be able to do</td><td>I need to see the first thing to do</td></tr>
+            <tr><td>So that</td><td>Why it matters to them</td><td>so that I can begin before the problem grows</td></tr>
+          </tbody>
+        </table><p>The third part does the most work. If "so that" only repeats the need, you have not found the reason yet. Ask the person once more.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Find the missing people<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Begin with the person in your problem statement. Then ask three questions about them.</p><ul><li>Who must do something <strong>before</strong> this can happen?</li><li>Who <strong>controls</strong> what they may see or change?</li><li>Who reads the result <strong>afterwards</strong>?</li></ul><p>For Smart alerts the answers were the regional manager, the client administrator, and the regional manager again. One person can have several roles. Write "as a user" nowhere, because it hides all of them.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>How big is one story?<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>A good size is something the team can finish and show you within a few days. If a story contains "and", try to cut it there. "Set a limit and have it approved" is two stories, with two different people.</p><p>Cut by what a person can do, not by technical layer. "Build the database table" gives nobody anything to try. "Set one limit for one store" touches the table, the rule and the screen, and someone can use it.</p><p>Writing stories and specifications well is a craft of its own. <a href="https://phoebefu6.github.io/learn-requirements-specs-with-phoebe/">Requirements and Specs</a> owns it. This session keeps to one module and the map that joins its stories.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The person nobody wrote for.</strong> At constructed Lanternworks, the first version of Smart alerts had stories for shift managers only. On the first morning at one client, nobody could create a rule, because nobody had been given permission. The administrator learned about the module from an angry phone call. One extra story would have prevented that call: "As a client administrator, I need to choose who may set rules."</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers the story map and the first slice</span>
+      <h2>Put the stories on a map, then draw a line</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A list of stories has no shape. A map puts the steps along the top, in the order they happen. The stories hang below the step they belong to. Now you can see a gap, and you can choose a thin first version that still works.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 358" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Story map with five steps along the top: give access, set a rule, get the alert, decide, close it. The role for each step is drawn above it: administrator, regional manager, then shift manager three times. The first row has one mint story under every step and sits above a line: the first slice. Below the line are three later stories: second person signs off, mute until a date, see which alerts helped.">
+        <defs>
+          <filter id="a4bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4bA { font: 700 11px Inter, sans-serif; fill: #2C3178; }
+          .a4bB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .a4bH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a4bL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a4bN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#a4bSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(34 18) scale(0.62)"><circle cx="22" cy="14" r="12" fill="#FFFFFF"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FFFFFF"/></g>
+          <rect x="30" y="68" width="146" height="42" rx="10" fill="#C9CCEE"/>
+          <rect x="30" y="132" width="146" height="56" rx="10" fill="#8ED8C6"/>
+          <path d="M180 89 L195 89" marker-end="url(#a4bAr)"/>
+          <g transform="translate(203 18) scale(0.62)"><circle cx="22" cy="14" r="12" fill="#C9CCEE"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#C9CCEE"/></g>
+          <rect x="199" y="68" width="146" height="42" rx="10" fill="#C9CCEE"/>
+          <rect x="199" y="132" width="146" height="56" rx="10" fill="#8ED8C6"/>
+          <path d="M349 89 L363 89" marker-end="url(#a4bAr)"/>
+          <g transform="translate(371 18) scale(0.62)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <rect x="367" y="68" width="146" height="42" rx="10" fill="#C9CCEE"/>
+          <rect x="367" y="132" width="146" height="56" rx="10" fill="#8ED8C6"/>
+          <path d="M517 89 L532 89" marker-end="url(#a4bAr)"/>
+          <g transform="translate(540 18) scale(0.62)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <rect x="536" y="68" width="146" height="42" rx="10" fill="#C9CCEE"/>
+          <rect x="536" y="132" width="146" height="56" rx="10" fill="#8ED8C6"/>
+          <path d="M686 89 L700 89" marker-end="url(#a4bAr)"/>
+          <g transform="translate(708 18) scale(0.62)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <rect x="704" y="68" width="146" height="42" rx="10" fill="#C9CCEE"/>
+          <rect x="704" y="132" width="146" height="56" rx="10" fill="#8ED8C6"/>
+          <path d="M30 206 L850 206" fill="none" stroke-dasharray="6 5" stroke="#12594A"/>
+          <rect x="199" y="246" width="146" height="56" rx="10" fill="#FFFFFF"/>
+          <rect x="367" y="246" width="146" height="56" rx="10" fill="#FFFFFF"/>
+          <rect x="704" y="246" width="146" height="56" rx="10" fill="#FFFFFF"/>
+        </g>
+        <text class="a4bA" x="70" y="46">Administrator</text>
+        <text class="a4bH" x="103.0" y="92.5" text-anchor="middle">Give access</text>
+        <text class="a4bL" x="103.0" y="155.5" text-anchor="middle">Choose who may set</text>
+        <text class="a4bL" x="103.0" y="171.5" text-anchor="middle">rules</text>
+        <text class="a4bA" x="239" y="46">Regional mgr</text>
+        <text class="a4bH" x="272.0" y="92.5" text-anchor="middle">Set a rule</text>
+        <text class="a4bL" x="272.0" y="155.5" text-anchor="middle">Set one limit for a</text>
+        <text class="a4bL" x="272.0" y="171.5" text-anchor="middle">store</text>
+        <text class="a4bA" x="407" y="46">Shift manager</text>
+        <text class="a4bH" x="440.0" y="92.5" text-anchor="middle">Get the alert</text>
+        <text class="a4bL" x="440.0" y="155.5" text-anchor="middle">Get repeats as one</text>
+        <text class="a4bL" x="440.0" y="171.5" text-anchor="middle">alert</text>
+        <text class="a4bA" x="576" y="46">Shift manager</text>
+        <text class="a4bH" x="609.0" y="92.5" text-anchor="middle">Decide</text>
+        <text class="a4bL" x="609.0" y="155.5" text-anchor="middle">See what to do</text>
+        <text class="a4bL" x="609.0" y="171.5" text-anchor="middle">first</text>
+        <text class="a4bA" x="744" y="46">Shift manager</text>
+        <text class="a4bH" x="777.0" y="92.5" text-anchor="middle">Close it</text>
+        <text class="a4bL" x="777.0" y="163.5" text-anchor="middle">Mark it as handled</text>
+        <text class="a4bB" x="30" y="228">ABOVE THE LINE: THE FIRST SLICE</text>
+        <text class="a4bA" x="850" y="228" text-anchor="end">BELOW: LATER SLICES</text>
+        <text class="a4bL" x="272.0" y="269.5" text-anchor="middle">A second person</text>
+        <text class="a4bL" x="272.0" y="285.5" text-anchor="middle">signs off</text>
+        <text class="a4bL" x="440.0" y="277.5" text-anchor="middle">Mute until a date</text>
+        <text class="a4bL" x="777.0" y="269.5" text-anchor="middle">See which alerts</text>
+        <text class="a4bL" x="777.0" y="285.5" text-anchor="middle">helped</text>
+        <text class="a4bN" x="30" y="336">Constructed example. Read left to right for the order in time, and top to bottom for the order of building.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the first slice has one story under every step, so it works from end to end</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Draw the line in three moves<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <ol><li><strong>Choose one story under each step.</strong> Take the simplest one that lets the next step happen.</li><li><strong>Tell it aloud as one day.</strong> "The administrator gives access. The regional manager sets one limit. The shift manager gets one alert, sees the first step, and marks it as handled." If you get stuck, a story is missing.</li><li><strong>Move everything else below.</strong> Below means later. It does not mean never.</li></ol><p>Take care with a slice that is wide in one step and empty in another. Five ways to set a rule and no way to receive an alert is a lot of work that nobody can use.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>The score and the map can disagree<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>"Mute until a date" scored 400 in session 2, the second highest. It still sits below the line, because the day works without it. It goes at the front of the second slice.</p><p>Sign-off is below the line too, although some clients need it. So the first slice goes to clients who do not, and those who do are told the order. The score says what is worth doing. The map says what must exist for anything to work.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Use the map to find what is missing<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Read the top row to somebody who does the job. Ask, "What happens between these two?" For Smart alerts, a shift manager said, "I check if my colleague is already on it." That became a ninth card, below the line. It had been in nobody's notes.</p><p>Keep the map where people can see it. When a new request arrives, ask where it hangs. A request that fits under no step may belong to another module, so check the edge in your charter.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Where the map comes from.</strong> Story mapping was made popular by Jeff Patton in 2008, according to the Open Practice Library, a public collection of team practices. Teams lay the stories out as a journey, then cut the backlog into releases across it. The backlog is the list of work not done yet. Teams had lists before, and a list can be sorted by importance. A list does not show you that step three is empty.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers when a story is done</span>
+      <h2>It's done when</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">"Show the next step" sounds clear until two people build it. Acceptance criteria are the checks that decide whether a story is finished. Most of them should be about the days when something is missing, late or wrong.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 322" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five phone screens for one story. It works: a mint bell and a button. No data: a chart line that stops. Late data: a clock. No permission: a closed door. Wrong person: a red figure. Under each is one line that says what the alert must do in that case. Only one of the five is the good day.">
+        <defs>
+          <filter id="a4cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4cH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a4cN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .a4cS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#a4cSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="66" y="40" width="84" height="124" rx="11" fill="#FFFFFF"/><path d="M99.0 155 L117.0 155"/>
+          <rect x="32" y="180" width="152" height="92" rx="10" fill="#E6F7F3"/>
+          <rect x="232" y="40" width="84" height="124" rx="11" fill="#FFFFFF"/><path d="M265.0 155 L283.0 155"/>
+          <rect x="198" y="180" width="152" height="92" rx="10" fill="#FFFFFF"/>
+          <rect x="398" y="40" width="84" height="124" rx="11" fill="#FFFFFF"/><path d="M431.0 155 L449.0 155"/>
+          <rect x="364" y="180" width="152" height="92" rx="10" fill="#FFFFFF"/>
+          <rect x="564" y="40" width="84" height="124" rx="11" fill="#FFFFFF"/><path d="M597.0 155 L615.0 155"/>
+          <rect x="530" y="180" width="152" height="92" rx="10" fill="#FFFFFF"/>
+          <rect x="730" y="40" width="84" height="124" rx="11" fill="#FFFFFF"/><path d="M763.0 155 L781.0 155"/>
+          <rect x="696" y="180" width="152" height="92" rx="10" fill="#FFFFFF"/>
+          <g transform="translate(88 62) scale(0.85)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#8ED8C6"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <rect x="84" y="124" width="48" height="16" rx="6" fill="#8ED8C6"/>
+          <path d="M248 122 L256 100 L264 112 L272 90" fill="none"/>
+          <path d="M276 90 L300 90" fill="none" stroke-dasharray="6 5" stroke="#565A7A"/>
+          <circle cx="440" cy="98" r="23" fill="#F0F1FB"/>
+          <path d="M440 98 L440 82 M440 98 L452 104" fill="none"/>
+          <g transform="translate(582 62) scale(0.88)"><rect x="8" y="6" width="38" height="68" fill="#F0F1FB"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(753 64) scale(0.88)"><circle cx="22" cy="14" r="12" fill="#FEF2F2"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FEF2F2"/></g>
+        </g>
+        <text class="a4cH" x="44" y="214.5">It works</text>
+        <text class="a4cS" x="44" y="230.5">Says what happened and</text>
+        <text class="a4cS" x="44" y="245.5">what to do first.</text>
+        <text class="a4cH" x="210" y="207.0">No data</text>
+        <text class="a4cS" x="210" y="223.0">Says that nothing was</text>
+        <text class="a4cS" x="210" y="238.0">checked, and since</text>
+        <text class="a4cS" x="210" y="253.0">when.</text>
+        <text class="a4cH" x="376" y="214.5">Late data</text>
+        <text class="a4cS" x="376" y="230.5">Shows the age of the</text>
+        <text class="a4cS" x="376" y="245.5">data.</text>
+        <text class="a4cH" x="542" y="214.5">No permission</text>
+        <text class="a4cS" x="542" y="230.5">Shows no data, and says</text>
+        <text class="a4cS" x="542" y="245.5">who can give access.</text>
+        <text class="a4cH" x="708" y="214.5">Wrong person</text>
+        <text class="a4cS" x="708" y="230.5">Lets them pass it on to</text>
+        <text class="a4cS" x="708" y="245.5">the right one.</text>
+        <text class="a4cN" x="30" y="302">Constructed example for one story: see what to do first. Each line can be tested by someone who did not build it.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - one good day, and four others that will also happen</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Write checks, not wishes<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>GOV.UK describes acceptance criteria as "a list of outcomes that you use as a checklist", and begins them with "it's done when". Each line should have a clear yes or no.</p><table class="clean">
+          <thead><tr><th>A wish</th><th>A check</th></tr></thead>
+          <tbody>
+            <tr><td>The alert is easy to understand</td><td>The first line names the store and what is wrong</td></tr>
+            <tr><td>The next step is helpful</td><td>One action is shown, taken from the rule that fired</td></tr>
+            <tr><td>It is fast</td><td>The alert arrives within 5 minutes of the data</td></tr>
+            <tr><td>It handles errors</td><td>If the rule has no action, the alert says who to ask</td></tr>
+          </tbody>
+        </table><p>Describe what a person sees. Leave the method to the data engineer, who may know a better one. The 5 minutes is a constructed limit: agree yours with them.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Four unhappy cases to ask about every time<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <ul><li><strong>No data.</strong> Silence looks like good news. Say that nothing was checked.</li><li><strong>Late data.</strong> An alert about this morning can be wrong by now. Show the time.</li><li><strong>No permission.</strong> Show nothing private, and name the person who can help.</li><li><strong>Wrong person.</strong> They changed stores or they are on leave. Give them a way to pass it on.</li></ul><p>Ask about all four even when they seem unlikely, because your module depends on data and access that other people own. You will design the screens for them in session 8.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>How many criteria are enough?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Four to seven for most stories. With two, you have probably described only the good day. With fifteen, you probably have two stories in one, so return to the map and cut.</p><p>Write them with the people who build and test. Ask the tester, "How would you break this?" and write down the answer. New criteria that appear during building are normal. Add them in the open, and say what moves to a later slice to make room.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The case that must never happen.</strong> Amazon's guidance for software that serves many companies warns that "a user could be authenticated and authorized, and still access the resources of another tenant". A tenant is one client company inside a shared system. So signing in correctly is not enough. The constructed Lanternworks team put a line on every story that shows data: "It's done when a person at one client can never see another client's alert, even with a copied link."</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Build your map and two checklists</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Use cards or an empty slide. Start from your problem statement and finish with eight stories, one line, and two stories that a builder could start tomorrow.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 334" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A problem page leads to a large map in the centre: five steps along the top, five mint cards above a dashed line and three white cards below it. Two of the mint cards lead to two checklists with ticks on the right.">
+        <defs>
+          <filter id="a4dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4dB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .a4dH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a4dN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .a4dS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#a4dSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 96 L108 96 L124 112 L124 200 L40 200 Z" fill="#F0F1FB"/><path d="M108 96 L108 112 L124 112"/><path d="M52 126 L112 126" stroke="#565A7A" stroke-width="1.4"/><path d="M52 139 L98 139" stroke="#565A7A" stroke-width="1.4"/><path d="M52 152 L112 152" stroke="#565A7A" stroke-width="1.4"/><path d="M52 165 L98 165" stroke="#565A7A" stroke-width="1.4"/><path d="M52 178 L112 178" stroke="#565A7A" stroke-width="1.4"/>
+          <path d="M134 148 L190 148" marker-end="url(#a4dAr)"/>
+          <rect x="200" y="36" width="420" height="224" rx="14" fill="#FFFFFF"/>
+          <rect x="218" y="54" width="70" height="22" rx="6" fill="#C9CCEE"/>
+          <rect x="296" y="54" width="70" height="22" rx="6" fill="#C9CCEE"/>
+          <rect x="374" y="54" width="70" height="22" rx="6" fill="#C9CCEE"/>
+          <rect x="452" y="54" width="70" height="22" rx="6" fill="#C9CCEE"/>
+          <rect x="530" y="54" width="70" height="22" rx="6" fill="#C9CCEE"/>
+          <rect x="218" y="94" width="70" height="50" rx="6" fill="#8ED8C6"/>
+          <rect x="296" y="94" width="70" height="50" rx="6" fill="#8ED8C6"/>
+          <rect x="374" y="94" width="70" height="50" rx="6" fill="#8ED8C6"/>
+          <rect x="452" y="94" width="70" height="50" rx="6" fill="#8ED8C6"/>
+          <rect x="530" y="94" width="70" height="50" rx="6" fill="#8ED8C6"/>
+          <path d="M212 164 L608 164" fill="none" stroke-dasharray="6 5" stroke="#12594A"/>
+          <rect x="296" y="184" width="70" height="50" rx="6" fill="#FFFFFF"/>
+          <rect x="374" y="184" width="70" height="50" rx="6" fill="#FFFFFF"/>
+          <rect x="530" y="184" width="70" height="50" rx="6" fill="#FFFFFF"/>
+          <path d="M625 112 L692 84" fill="none" marker-end="url(#a4dAr)"/>
+          <path d="M625 136 L692 180" fill="none" marker-end="url(#a4dAr)"/>
+          <path d="M700 32 L768 32 L784 48 L784 128 L700 128 Z" fill="#8ED8C6"/><path d="M768 32 L768 48 L784 48"/>
+          <path d="M700 148 L768 148 L784 164 L784 244 L700 244 Z" fill="#8ED8C6"/><path d="M768 148 L768 164 L784 164"/>
+          <path d="M712 60 L717 66 L726 55 M734 60 L768 60" fill="none"/>
+          <path d="M712 80 L717 86 L726 75 M734 80 L768 80" fill="none"/>
+          <path d="M712 100 L717 106 L726 95 M734 100 L768 100" fill="none"/>
+          <path d="M712 176 L717 182 L726 171 M734 176 L768 176" fill="none"/>
+          <path d="M712 196 L717 202 L726 191 M734 196 L768 196" fill="none"/>
+          <path d="M712 216 L717 222 L726 211 M734 216 L768 216" fill="none"/>
+        </g>
+        <text class="a4dH" x="82" y="228" text-anchor="middle">Your problem</text>
+        <text class="a4dS" x="82" y="246" text-anchor="middle">one paragraph</text>
+        <text class="a4dH" x="410" y="284" text-anchor="middle">Your map: five steps, eight stories, one line</text>
+        <text class="a4dB" x="742" y="284" text-anchor="middle">Two checklists</text>
+        <text class="a4dS" x="742" y="302" text-anchor="middle">it's done when</text>
+        <text class="a4dN" x="30" y="320">Write the good day first, then the four unhappy cases.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - one problem, eight cards, one line, two checklists</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Write the steps and the people.</strong> Five minutes. Four to six steps along the top, in order of time. Write the role above each step. If one role has every step, look again for the people who come before and after.</p>
+        <div class="prompt-box good"><span class="label">★ Smart alerts, the top row</span>Give access      Client administrator
+Set a rule       Regional manager
+Get the alert    Shift manager
+Decide           Shift manager
+Close it         Shift manager</div>
+      </div>
+      <div class="step">
+        <p><strong>Write eight stories and hang them.</strong> Seven minutes. Use "As a, I need to, so that". Short titles go on the cards. Write at least three in full.</p>
+        <div class="prompt-box good"><span class="label">★ Smart alerts, three of the eight</span>As a client administrator, I need to choose who may set rules,
+  so that nobody changes alerts for a store they do not run.
+As a regional manager, I need to set one limit for a store,
+  so that its manager hears only about what matters there.
+As a shift manager, I need to see what to do first,
+  so that I can begin before the problem grows.</div>
+      </div>
+      <div class="step">
+        <p><strong>Draw the line.</strong> Three minutes. One story under every step stays above it. Tell the day aloud to your partner. They stop you when a step is missing.</p>
+        <div class="prompt-box good"><span class="label">★ Smart alerts, the slice</span>Above   Choose who may set rules. Set one limit. Get repeats as
+        one alert. See what to do first. Mark it as handled.
+Below   Mute until a date. A second person signs off.
+        See which alerts helped.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write criteria for two stories.</strong> Seven minutes. Two lines for the good day, then one for each unhappy case that fits. Swap, and let your partner look for a line they could argue about.</p>
+        <div class="prompt-box good"><span class="label">★ Smart alerts, see what to do first</span>It's done when:
+- the first line names the store and what is wrong
+- one action is shown, taken from the rule that fired
+- if the data is missing, the regional manager is told that
+  nothing was checked, and since when
+- if the data is over 2 hours old, the alert shows its age
+- a person without access sees no data, and sees who to ask
+- the wrong person can pass it on, and the record shows both</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A story that nobody can finish</span>As a user, I need a better alerting experience so that alerts are
+better. Done when: it works and the client is happy.</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 5</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Read your map to one person from each role. Ask what happens between the steps. Add what is missing.</li>
+      <li>Give your two checklists to the person who will build them. Ask which line they could read in two ways. Rewrite it.</li>
+      <li>Ask a tester, or a careful colleague, how they would break the first slice. Turn one answer into a new line.</li>
+      <li>Mark every step where the person leaves your module and uses another one. Bring the marks to session 5.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and Module owner session 4 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">1 · A team plans a first slice with four ways to set a rule and no way to mark an alert as handled. What is wrong with it?</p>
+      <button class="qopt" type="button">A · It has too few stories to be worth a release</button>
+      <button class="qopt" type="button">B · It should begin with the shift manager</button>
+      <button class="qopt" type="button">C · Setting a rule is always a later story</button>
+      <button class="qopt" type="button">D · It is deep in one step and empty in another</button>
+      <p class="qwhy">A first slice should pass through every step, even if each step is very simple. Four ways to set a rule do not help anyone when the day stops before its end.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">2 · Which line is the strongest acceptance criterion?</p>
+      <button class="qopt" type="button">A · The alert is clear and useful for every shift manager</button>
+      <button class="qopt" type="button">B · If the data is over 2 hours old, the alert shows its age</button>
+      <button class="qopt" type="button">C · The service reads the time from the pipeline table</button>
+      <button class="qopt" type="button">D · The team has tested all of the important cases</button>
+      <p class="qwhy">Anyone can check it and answer yes or no, and it covers a bad day. The first is a wish, the third tells the engineer how to build, and the last describes the team's work instead of what a person sees.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">3 · "Mute until a date" has the second highest score but is not needed for the day to work. Where does it go?</p>
+      <button class="qopt" type="button">A · In the first slice, because the score decides</button>
+      <button class="qopt" type="button">B · Out of the map, because it did not fit</button>
+      <button class="qopt" type="button">C · Below the line, at the front of the next slice</button>
+      <button class="qopt" type="button">D · Above the line, in place of marking as handled</button>
+      <p class="qwhy">The map decides what must exist first, and the score helps to order what follows. Putting it in place of "mark it as handled" would leave the last step empty.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">As a, I need to, so that; it's done when</span><span class="note">GOV.UK Service Manual, Writing user stories, 2016, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Story mapping and slicing into releases</span><span class="note">Open Practice Library, 2017, read at source. It credits Jeff Patton, 2008</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Signed in and still able to reach another client's data</span><span class="note">AWS SaaS Architecture Fundamentals, marked by AWS as a historical reference, read at source</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Lanternworks, its roles, stories and criteria</span><span class="note">Constructed for teaching</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">The four unhappy cases and the number of criteria</span><span class="note">Working practice, not an industry standard</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Module owner session 4 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Story</b><span>As a (who), I need to (what), so that (why).</span></div>
+      <div class="cheat-item"><b>Missing people</b><span>Who acts before, who controls access, who reads it after?</span></div>
+      <div class="cheat-item"><b>The map</b><span>Steps along the top in order of time. Stories below.</span></div>
+      <div class="cheat-item"><b>First slice</b><span>One simple story under every step. Tell it as one day.</span></div>
+      <div class="cheat-item"><b>It's done when</b><span>Checks with a yes or no, about what a person sees.</span></div>
+      <div class="cheat-item"><b>Unhappy cases</b><span>No data, late data, no permission, wrong person.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>Your map stops at the edge of your module, and the shift manager's day does not. Session 5 follows them across the other modules and looks for the places where they get lost.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Module owner session 4 of 10 · learn-data-product-owner-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a3-users-and-evidence.html">← Prev: Users and evidence</a> &nbsp;·&nbsp; <a href="a5-the-journey-across-modules.html">Next: The journey across modules →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

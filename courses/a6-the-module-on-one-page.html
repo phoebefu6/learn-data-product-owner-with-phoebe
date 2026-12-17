@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Module owner session 6 of 10. Draw your module on one page, write a contract for what comes in and goes out, and decide what people see when something fails.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="The module on one page - learn data product owner with phoebe">
+<meta property="og:description" content="Module owner session 6 of 10. Draw your module on one page, write a contract for what comes in and goes out, and decide what people see when something fails.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/courses/a6-the-module-on-one-page.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The module on one page - learn data product owner with phoebe">
+<meta name="twitter:description" content="Module owner session 6 of 10. Draw your module on one page, write a contract for what comes in and goes out, and decide what people see when something fails.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Module owner session 6 · The module on one page - learn data product owner with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-data-product-owner-with-phoebe</a> / Module owner session 6 of 10</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship It: Data Product Owner · Module owner session 6 of 10</div>
+    <h1>The module on <span class="accent">one page</span></h1>
+    <p class="sub">You do not need to code to explain how your module works. You need to say what comes in, what happens to it, what goes out, and where things are kept. Then you write down what your module promises its neighbours, and what people see when a promise is broken. You leave with one page that a data engineer can correct and a client can follow.</p>
+    <div class="chip-row">
+      <span class="chip level">🟠 Advanced-practical</span>
+      <span class="chip audience">Module owners with a journey map</span>
+      <span class="chip audience">Analysts who work with data engineers</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · The edge, the contract, the failures</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: your page and contract</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">Session 5 showed trouble at the handovers between modules. Here you draw your module and turn two of those handovers into written promises. The example is Smart alerts at <strong>Lanternworks, a constructed software company</strong>; its times, checks and messages are constructed too. This session describes a module. Choosing between different technical designs is a separate skill, taught in <a href="https://phoebefu6.github.io/learn-system-design-with-phoebe/">System Design</a>.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A one-page architecture of your module, a contract for one input and one output, and failure lines that say what the user sees when something goes wrong. A data engineer has read it and corrected at least one thing.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers the edge, drawn for someone who does not code</span>
+      <h2>Draw what comes in, what happens, what goes out</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Architecture means the parts of a system and how they connect. For a module owner, four questions are enough: what comes in, what does it do, what goes out, and where are things kept?</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 358" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Smart alerts as a drawn system. A data drum from Analytics holding crates fit to sell feeds the rules, drawn as a dial, inside the module&#x27;s edge. The rules feed a bell, which is delivery. Access control, drawn as a person, tells the bell who may hear. The bell sends an alert to a phone held by the shift manager. What they did comes back to a record drum inside the edge, and a copy goes to Logs.">
+        <defs>
+          <filter id="a6aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6aA { font: 700 11px Inter, sans-serif; fill: #2C3178; }
+          .a6aH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a6aL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a6aN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .a6aS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#a6aSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="240" y="38" width="370" height="272" rx="18" fill="#E6F7F3"/>
+          <path d="M40 101 L40 147 C40 159 124 159 124 147 L124 101 Z" fill="#C9CCEE"/><ellipse cx="82.0" cy="101" rx="42.0" ry="9" fill="#FFFFFF"/>
+          <g transform="translate(60 204) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <g transform="translate(285 90) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#8ED8C6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(424 97) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#8ED8C6"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <path d="M128 125 L279 125" marker-end="url(#a6aAr)"/>
+          <path d="M360 125 L420 125" marker-end="url(#a6aAr)"/>
+          <path d="M474 125 L644 125" marker-end="url(#a6aAr)"/>
+          <path d="M108 236 L448 236 L448 158" fill="none" marker-end="url(#a6aAr)"/>
+          <path d="M506 205 L506 249 C506 261 586 261 586 249 L586 205 Z" fill="#8ED8C6"/><ellipse cx="546.0" cy="205" rx="40.0" ry="9" fill="#FFFFFF"/>
+          <rect x="650" y="66" width="56" height="100" rx="11" fill="#FFFFFF"/><path d="M669.0 157 L687.0 157"/>
+          <g transform="translate(744 84) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#C9CCEE"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#C9CCEE"/></g>
+          <path d="M678 170 L678 212 L592 212" fill="none" marker-end="url(#a6aAr)"/>
+          <path d="M590 244 L764 244" marker-end="url(#a6aAr)"/>
+          <path d="M770 225 L770 267 C770 279 846 279 846 267 L846 225 Z" fill="#C9CCEE"/><ellipse cx="808.0" cy="225" rx="38.0" ry="9" fill="#FFFFFF"/>
+        </g>
+        <text class="a6aA" x="30" y="24">COMES IN</text>
+        <text class="a6aA" x="240" y="24">SMART ALERTS DOES THE WORK</text>
+        <text class="a6aA" x="650" y="24">GOES OUT</text>
+        <text class="a6aL" x="82" y="176" text-anchor="middle">Analytics</text>
+        <text class="a6aS" x="82" y="191" text-anchor="middle">crates fit to sell</text>
+        <text class="a6aL" x="82" y="288" text-anchor="middle">Access control</text>
+        <text class="a6aS" x="82" y="303" text-anchor="middle">who may hear</text>
+        <text class="a6aH" x="320" y="64" text-anchor="middle">1 · Rules</text>
+        <text class="a6aS" x="320" y="79" text-anchor="middle">is this unusual?</text>
+        <text class="a6aH" x="448" y="64" text-anchor="middle">2 · Delivery</text>
+        <text class="a6aS" x="448" y="79" text-anchor="middle">who hears, and where</text>
+        <text class="a6aH" x="546" y="280" text-anchor="middle">3 · Record</text>
+        <text class="a6aS" x="546" y="295" text-anchor="middle">who did what</text>
+        <text class="a6aL" x="766" y="170" text-anchor="middle">shift manager</text>
+        <text class="a6aS" x="690" y="206">what they did</text>
+        <text class="a6aL" x="808" y="296" text-anchor="middle">Logs</text>
+        <text class="a6aS" x="808" y="311" text-anchor="middle">keeps a copy</text>
+        <text class="a6aN" x="30" y="342">Smart alerts also reads events from Logs. One page may leave a detail out, as long as it says so.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - follow one milk alert from the data drum to the phone, and back to the record</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Follow one thing through the drawing<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Do not explain the boxes. Pick one real item and follow it. Here is one milk alert.</p><table class="clean">
+          <thead><tr><th>Time</th><th>What happens</th><th>Where it is kept</th></tr></thead>
+          <tbody>
+            <tr><td>5:30</td><td>Analytics finishes the count: 12 crates fit to sell</td><td>Analytics</td></tr>
+            <tr><td>6:08</td><td>The rule compares 12 with the usual level for that hour</td><td>The rule and its level: Smart alerts</td></tr>
+            <tr><td>6:10</td><td>Delivery finds who is on shift and sends one alert</td><td>Names and roles: Access control</td></tr>
+            <tr><td>6:57</td><td>In the new design, the manager marks it "ordered"</td><td>The record: Smart alerts, with a copy in Logs</td></tr>
+          </tbody>
+        </table><p>If you cannot say what happens at one of the steps, you have found your first question for the data engineer.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Where things are kept is a decision<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Copying the list of shift managers into Smart alerts would make the module faster to build. It would also make two lists. When someone leaves, one list is updated and the other still sends them alerts.</p><p>For each thing you use, name the one place that holds the true version. Your module asks that place, or keeps a copy with a date on it.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Words a data engineer will use<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Word</th><th>Plain meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Source</td><td>Where the data comes from</td></tr>
+            <tr><td>Batch</td><td>Data moved in groups, for example every morning at 5:00</td></tr>
+            <tr><td>Streaming</td><td>Data moved as it happens, one event at a time</td></tr>
+            <tr><td>API</td><td>A fixed way for one program to ask another for something</td></tr>
+            <tr><td>Queue</td><td>A waiting line, so that nothing is lost when one part is busy</td></tr>
+            <tr><td>Schema</td><td>The list of columns, with the type of each one</td></tr>
+          </tbody>
+        </table><p>You do not have to choose between these. You have to say what the person needs. "The manager must know by 6:15" helps the engineer choose. "We need streaming" skips the reason.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The question that a drawing found.</strong> At constructed Lanternworks, the module owner drew this page in ten minutes and followed one alert along it. At the bell they stopped: who hears if the shift manager is on holiday? Nobody in the room knew. The answer was that the alert went to an empty phone. It took one drawing to see it, and it had been true since the first version.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers the promise between modules</span>
+      <h2>A contract says what both sides can count on</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A data contract is a written promise about data that passes from one module to another. It says what the data means, when it arrives, how good it is, who to call, and what happens before it changes.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 376" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Analytics on the left, with its owner and a data drum, is wired to a wall socket. Smart alerts on the right, with its owner and a bell, is wired to a plug. In the gap between socket and plug a dashed line leads down to the contract, a page with six promises: name, meaning, freshness, quality, who to call, and change.">
+        <defs>
+          <filter id="a6bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6bA { font: 700 11px Inter, sans-serif; fill: #2C3178; }
+          .a6bB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .a6bH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a6bL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a6bN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .a6bS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#a6bSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(80 44) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M200 59 L200 111 C200 123 284 123 284 111 L284 59 Z" fill="#C9CCEE"/><ellipse cx="242.0" cy="59" rx="42.0" ry="9" fill="#FFFFFF"/>
+          <path d="M288 85 L345 85" fill="none"/>
+          <g transform="translate(345 32) scale(1.8)"><rect x="1" y="4" width="46" height="52" rx="8" fill="#8ED8C6"/><path d="M30 22 L40 22 M30 38 L40 38" stroke-width="3"/><path d="M60 22 L72 22 M60 38 L72 38" stroke-width="3"/><path d="M72 14 L92 14 C100 14 102 22 102 30 C102 38 100 46 92 46 L72 46 Z" fill="#8ED8C6"/><path d="M102 30 C112 30 114 44 128 40"/></g>
+          <g transform="translate(584 68) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#C9CCEE"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <g transform="translate(756 44) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+          <path d="M640 92 L746 92" fill="none" stroke-dasharray="6 5"/>
+          <path d="M148 92 L194 92" fill="none" stroke-dasharray="6 5"/>
+          <path d="M440 34 L440 160" fill="none" marker-end="url(#a6bAr)" stroke-dasharray="6 5"/>
+          <rect x="30" y="166" width="820" height="162" rx="14" fill="#E6F7F3"/>
+          <rect x="46" y="198" width="252" height="54" rx="10" fill="#FFFFFF"/>
+          <rect x="314" y="198" width="252" height="54" rx="10" fill="#FFFFFF"/>
+          <rect x="582" y="198" width="252" height="54" rx="10" fill="#FFFFFF"/>
+          <rect x="46" y="264" width="252" height="54" rx="10" fill="#FFFFFF"/>
+          <rect x="314" y="264" width="252" height="54" rx="10" fill="#FFFFFF"/>
+          <rect x="582" y="264" width="252" height="54" rx="10" fill="#FFFFFF"/>
+        </g>
+        <text class="a6bA" x="102" y="28" text-anchor="middle">GIVES</text>
+        <text class="a6bA" x="778" y="28" text-anchor="middle">USES</text>
+        <text class="a6bL" x="102" y="128" text-anchor="middle">Analytics owner</text>
+        <text class="a6bL" x="778" y="128" text-anchor="middle">Smart alerts owner</text>
+        <text class="a6bB" x="46" y="187">THE CONTRACT: WHAT SITS IN THE GAP</text>
+        <text class="a6bH" x="58" y="221.0">Name</text>
+        <text class="a6bS" x="58" y="237.0">crates_fit_to_sell, per store</text>
+        <text class="a6bH" x="326" y="221.0">Meaning</text>
+        <text class="a6bS" x="326" y="237.0">not past date, not damaged</text>
+        <text class="a6bH" x="594" y="221.0">Freshness</text>
+        <text class="a6bS" x="594" y="237.0">ready by 5:30 every day</text>
+        <text class="a6bH" x="58" y="287.0">Quality</text>
+        <text class="a6bS" x="58" y="303.0">every store, no negative counts</text>
+        <text class="a6bH" x="326" y="287.0">Who to call</text>
+        <text class="a6bS" x="326" y="303.0">the Analytics channel, from 5:00</text>
+        <text class="a6bH" x="594" y="287.0">Change</text>
+        <text class="a6bS" x="594" y="303.0">notice first, then a new version</text>
+        <text class="a6bN" x="30" y="354">Constructed contract. Each line answers a question that used to be asked at 6:20 in the morning.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the plug fits because both sides agreed on six lines</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Six lines, and the trouble each one prevents<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Line</th><th>The promise</th><th>Without it</th></tr></thead>
+          <tbody>
+            <tr><td>Name</td><td>One name for the table and each column</td><td>Two teams use "stock" for different things</td></tr>
+            <tr><td>Meaning</td><td>Crates not past date and not damaged</td><td>12 on one screen, 31 on the other</td></tr>
+            <tr><td>Freshness</td><td>Ready by 5:30 every day</td><td>An alert about yesterday</td></tr>
+            <tr><td>Quality</td><td>Every store present, no count below zero</td><td>A store with no data looks like a store with no problem</td></tr>
+            <tr><td>Who to call</td><td>A channel and a time to reply</td><td>Someone searches for a name at 6:20</td></tr>
+            <tr><td>Change</td><td>Notice before anything breaks</td><td>A column disappears on a Monday</td></tr>
+          </tbody>
+        </table><p>A promise needs a check. If nobody measures whether the table is ready by 5:30, the line is a hope.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Three sizes of change<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Software teams number their versions with three parts, such as 2.1.0. The public rules are at semver.org. They were written for software, and many of the same ideas help with data.</p><table class="clean">
+          <thead><tr><th>Size</th><th>The rule says</th><th>For our table</th></tr></thead>
+          <tbody>
+            <tr><td>Major: 2.1.0 to 3.0.0</td><td>"when you make incompatible API changes"</td><td>"Fit to sell" now leaves out reserved crates</td></tr>
+            <tr><td>Minor: 2.1.0 to 2.2.0</td><td>new features "in a backward compatible manner"</td><td>A new column, delivery date, is added</td></tr>
+            <tr><td>Patch: 2.1.0 to 2.1.1</td><td>"backward compatible bug fixes"</td><td>One store's count was wrong and is corrected</td></tr>
+          </tbody>
+        </table><p>A change of meaning is a major change even when every column keeps its name. No error appears, and every alert is slightly wrong.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Is there a standard form?<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Yes. The Open Data Contract Standard is a public template, looked after by a project called Bitol. Its sections include Schema, Data Quality, Support &amp; Communication Channels, Pricing, Team, Roles, and Service-Level Agreement (a promise about times and levels of service).</p><p>Our six lines are a short version for a first conversation. Name and meaning belong to Schema. Freshness belongs to Service-Level Agreement. If your company already uses the full standard, use it. How to write change notices that people read is covered in <a href="https://phoebefu6.github.io/learn-api-docs-changelogs-with-phoebe/">API Docs and Changelogs</a>.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Warn first, remove later.</strong> The rules at semver.org say what to do before you take something away: "there should be at least one minor release that contains the deprecation". Deprecation means marking a thing as "still works, will be removed". For a module owner this becomes a simple habit. Your neighbours should hear about a removal while the old version is still working.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers what the user sees when something breaks</span>
+      <h2>Decide what people see when it fails</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Every module fails at some point. You cannot prevent all of it, and you can decide what the person sees. The worst choice is to show nothing, because silence looks the same as "all is well".</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four failures and what the user sees for each. Late data, a drum with a dashed empty one beside it: the alert says the count is from last night and asks to check the shelf. Missing data, a page with few lines: no count for your store today, the data team knows. Wrong person, a person at a closed door: this alert is for another store, no details shown. Module down, a grey bell on its own with no waves: an email says alerts are off since 5:40, use the stock list. Below, a red panel: showing nothing looks like good news.">
+        <defs>
+          <filter id="a6cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="13" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6cH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a6cI { font: 400 11px Inter, sans-serif; fill: #1A1D3A; }
+          .a6cL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a6cR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a6cS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#a6cSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M62 43 L62 81 C62 93 124 93 124 81 L124 43 Z" fill="#C9CCEE"/><ellipse cx="93.0" cy="43" rx="31.0" ry="9" fill="#FFFFFF"/>
+          <path d="M134 43 L134 81 C134 93 190 93 190 81 L190 43 C190 31 134 31 134 43 Z" fill="none" stroke-dasharray="6 5"/>
+          <path d="M300 24 L344 24 L360 40 L360 98 L300 98 Z" fill="#C9CCEE"/><path d="M344 24 L344 40 L360 40"/><path d="M312 54 L348 54" stroke="#565A7A" stroke-width="1.4"/>
+          <g transform="translate(482 30) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#C9CCEE"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#C9CCEE"/></g>
+          <g transform="translate(552 24) scale(1.0)"><rect x="8" y="6" width="38" height="68" fill="#FFFFFF"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <g transform="translate(731 34) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#FFFFFF"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <path d="M722 94 L790 34" fill="none" stroke="#991B1B" stroke-width="3"/>
+          <path d="M125 132 L125 154" marker-end="url(#a6cAr)"/>
+          <rect x="30" y="160" width="190" height="132" rx="8" fill="#E6F7F3"/><path d="M30 178 L220 178"/><circle cx="41" cy="169" r="2"/><circle cx="50" cy="169" r="2"/>
+          <path d="M335 132 L335 154" marker-end="url(#a6cAr)"/>
+          <rect x="240" y="160" width="190" height="132" rx="8" fill="#E6F7F3"/><path d="M240 178 L430 178"/><circle cx="251" cy="169" r="2"/><circle cx="260" cy="169" r="2"/>
+          <path d="M545 132 L545 154" marker-end="url(#a6cAr)"/>
+          <rect x="450" y="160" width="190" height="132" rx="8" fill="#E6F7F3"/><path d="M450 178 L640 178"/><circle cx="461" cy="169" r="2"/><circle cx="470" cy="169" r="2"/>
+          <path d="M755 132 L755 154" marker-end="url(#a6cAr)"/>
+          <rect x="660" y="160" width="190" height="132" rx="8" fill="#E6F7F3"/><path d="M660 178 L850 178"/><circle cx="671" cy="169" r="2"/><circle cx="680" cy="169" r="2"/>
+          <rect x="30" y="310" width="820" height="48" rx="10" fill="#FEF2F2" stroke="#991B1B"/>
+        </g>
+        <text class="a6cH" x="125" y="124" text-anchor="middle">Late data</text>
+        <text class="a6cH" x="335" y="124" text-anchor="middle">Missing data</text>
+        <text class="a6cH" x="545" y="124" text-anchor="middle">Wrong person</text>
+        <text class="a6cH" x="755" y="124" text-anchor="middle">Module down</text>
+        <text class="a6cL" x="42" y="198">Milk is low</text>
+        <text class="a6cI" x="42" y="233.0">This count is from last night.</text>
+        <text class="a6cI" x="42" y="248.0">Check the shelf before you</text>
+        <text class="a6cI" x="42" y="263.0">order.</text>
+        <text class="a6cL" x="252" y="198">No count today</text>
+        <text class="a6cI" x="252" y="233.0">Your store's data did not</text>
+        <text class="a6cI" x="252" y="248.0">arrive. The data team knows.</text>
+        <text class="a6cI" x="252" y="263.0">Next news at 7:00.</text>
+        <text class="a6cL" x="462" y="198">Not your store</text>
+        <text class="a6cI" x="462" y="233.0">This alert is for another</text>
+        <text class="a6cI" x="462" y="248.0">team. Ask your manager if you</text>
+        <text class="a6cI" x="462" y="263.0">need access.</text>
+        <text class="a6cL" x="672" y="198">Email: alerts are off</text>
+        <text class="a6cI" x="672" y="240.5">Off since 5:40. Use the stock</text>
+        <text class="a6cI" x="672" y="255.5">list until we write again.</text>
+        <text class="a6cR" x="42" y="330.0">The wrong way: show nothing</text>
+        <text class="a6cS" x="42" y="346.0">The manager thinks: no alert, so no problem. They find the empty shelf at 9:00.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - four failures, four messages, and no silence</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>One line for each failure<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>What fails</th><th>What the module does</th><th>Who is told</th></tr></thead>
+          <tbody>
+            <tr><td>Data is late</td><td>Sends the alert with the older count and its time</td><td>Analytics, at 5:45</td></tr>
+            <tr><td>Data is missing</td><td>Sends no guess. Says that the count is missing</td><td>Analytics and Pipelines</td></tr>
+            <tr><td>Wrong person</td><td>Shows no store details. Records the attempt</td><td>Access control</td></tr>
+            <tr><td>Module is down</td><td>A separate check sends an email</td><td>The data engineer on duty</td></tr>
+          </tbody>
+        </table><p>Each message follows the same order: what happened, what it means for you, what to do now. Leave out error codes and the names of internal systems.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>A module cannot report its own death<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>If Smart alerts stops, it cannot send an alert to say so. Something outside it must notice. At Lanternworks, the module writes a short "I am running" line to Logs every five minutes. When two lines are missing, a separate job sends an email.</p><p>Ask your data engineer: "If this stopped at 5:40, who would know, and how?" A common first answer is "a user would tell us".</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Old number or no number?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>When data is late you can show the last value or show nothing. Both can be right. For milk, last night's count with a clear time still helps. For a medicine dose or a payment, an old number could do harm, so the safe answer is to show none and say why.</p><p>Ask what happens if the person acts on the old number and it is wrong. Then write your answer in the failure line, so the next owner knows it was chosen.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Signed in, and still the wrong person.</strong> Amazon's guidance on software that serves many clients (which it marks as a historical reference) describes a trap: "a user could be authenticated and authorized, and still access the resources of another tenant". A tenant is one client company. Checking who someone is does not check whose data they see. That is why "wrong person" has its own failure line and its own test.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Write your module on one page</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Take your charter from session 1 and your handovers from session 5. Draw with a pen. Then sit with a data engineer, or a partner who plays one, and ask them to find what is wrong.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 312" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three sheets of paper lead to a conversation. Sheet one is the drawing, sheet two is the contract for one input and one output, sheet three is the failure lines. An arrow leads to two people: the data engineer asks what happens at 6:10 if the load is late, and the module owner answers by pointing to the failure lines.">
+        <defs>
+          <filter id="a6dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="14" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6dH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a6dI { font: 400 11px Inter, sans-serif; fill: #1A1D3A; }
+          .a6dL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .a6dN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .a6dS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#a6dSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 50 L142 50 L158 66 L158 196 L40 196 Z" fill="#F0F1FB"/><path d="M142 50 L142 66 L158 66"/>
+          <path d="M56 97 L56 113 C56 125 88 125 88 113 L88 97 Z" fill="#C9CCEE"/><ellipse cx="72.0" cy="97" rx="16.0" ry="9" fill="#FFFFFF"/>
+          <path d="M93 106 L108 106" marker-end="url(#a6dAr)"/>
+          <g transform="translate(112 88) scale(0.7)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#C9CCEE"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <path d="M56 150 L142 150" fill="none" stroke="#CDD0E3"/>
+          <path d="M56 168 L124 168" fill="none" stroke="#CDD0E3"/>
+          <path d="M188 50 L290 50 L306 66 L306 196 L188 196 Z" fill="#F0F1FB"/><path d="M290 50 L290 66 L306 66"/>
+          <g transform="translate(202 84) scale(0.68)"><rect x="1" y="4" width="46" height="52" rx="8" fill="#C9CCEE"/><path d="M30 22 L40 22 M30 38 L40 38" stroke-width="3"/><path d="M60 22 L72 22 M60 38 L72 38" stroke-width="3"/><path d="M72 14 L92 14 C100 14 102 22 102 30 C102 38 100 46 92 46 L72 46 Z" fill="#C9CCEE"/><path d="M102 30 C112 30 114 44 128 40"/></g>
+          <path d="M204 146 L290 146" fill="none" stroke="#CDD0E3"/>
+          <path d="M204 160 L290 160" fill="none" stroke="#CDD0E3"/>
+          <path d="M204 174 L270 174" fill="none" stroke="#CDD0E3"/>
+          <path d="M336 50 L438 50 L454 66 L454 196 L336 196 Z" fill="#F0F1FB"/><path d="M438 50 L438 66 L454 66"/>
+          <g transform="translate(350 84) scale(0.7)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#FFFFFF"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <path d="M394 102 L438 102" fill="none" stroke="#CDD0E3"/>
+          <g transform="translate(352 134) scale(0.6)"><rect x="8" y="6" width="38" height="68" fill="#FFFFFF"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <path d="M394 158 L438 158" fill="none" stroke="#CDD0E3"/>
+          <path d="M462 123 L510 123" marker-end="url(#a6dAr)"/>
+          <path d="M540 34 L690 34 Q700 34 700 44 L700 100 Q700 110 690 110 L568 110 L550 124 L552 110 L540 110 Q530 110 530 100 L530 44 Q530 34 540 34 Z" fill="#8ED8C6"/>
+          <g transform="translate(530 134) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#8ED8C6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#8ED8C6"/></g>
+          <path d="M726 34 L840 34 Q850 34 850 44 L850 100 Q850 110 840 110 L754 110 L736 124 L738 110 L726 110 Q716 110 716 100 L716 44 Q716 34 726 34 Z" fill="#FFFFFF"/>
+          <g transform="translate(716 134) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#F0F1FB"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#F0F1FB"/></g>
+        </g>
+        <text class="a6dH" x="99" y="220" text-anchor="middle">1 · The drawing</text>
+        <text class="a6dS" x="99" y="236" text-anchor="middle">in, work, out, kept</text>
+        <text class="a6dH" x="247" y="220" text-anchor="middle">2 · The contract</text>
+        <text class="a6dS" x="247" y="236" text-anchor="middle">one input, one output</text>
+        <text class="a6dH" x="395" y="220" text-anchor="middle">3 · The failures</text>
+        <text class="a6dS" x="395" y="236" text-anchor="middle">what the user sees</text>
+        <text class="a6dI" x="542" y="68.5">The load is late. What does</text>
+        <text class="a6dI" x="542" y="83.5">the manager see at 6:10?</text>
+        <text class="a6dL" x="552" y="220" text-anchor="middle">Data engineer</text>
+        <text class="a6dI" x="728" y="68.5">Last night's count,</text>
+        <text class="a6dI" x="728" y="83.5">with its time on it.</text>
+        <text class="a6dL" x="738" y="220" text-anchor="middle">You</text>
+        <text class="a6dN" x="30" y="286">The review has worked when at least one line on your page has been crossed out and corrected.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - three sheets, then one person whose job is to find the gap</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Draw the page.</strong> Six minutes. Put your module's edge in the middle. Add at most three things in, three things it does and two things out. Circle every place where something is kept. Follow one real item through it.</p>
+        <div class="prompt-box good"><span class="label">★ Smart alerts, the drawing in words</span>In     Crates fit to sell (Analytics). Who is on shift (Access
+       control). Events (Logs).
+Does   Checks the rule. Picks the person. Sends one alert.
+Out    An alert on a phone. A record of what they did (to Logs).
+Kept   Rules and the record: here. Names and roles: not here.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write the contract for one input.</strong> Five minutes. Choose the input that would hurt most if it were wrong. Fill in six lines, and add how each promise is checked.</p>
+        <div class="prompt-box good"><span class="label">★ Smart alerts, what we take from Analytics</span>Name       crates_fit_to_sell, one row per store
+Meaning    Crates not past date and not damaged
+Fresh      Ready by 5:30 every day. Checked at 5:35.
+Quality    Every open store is present. No count below zero.
+Call       Analytics channel. Reply within 15 minutes, 5:00-8:00.
+Change     Notice 30 days before a change of meaning. Now 2.1.0.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write the contract for one output.</strong> Four minutes. Now you are the one who promises. Promise only what you can check.</p>
+        <div class="prompt-box good"><span class="label">★ Smart alerts, what we give to Logs</span>Name       alert_actions, one row per alert
+Meaning    What the person marked: ordered, checked, not needed
+Fresh      Within 5 minutes of the tap
+Quality    Every alert sent has a row, even with no action yet
+Call       Smart alerts channel, working hours
+Change     New action types are added, never renamed. Now 1.0.0.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write three failure lines and review them together.</strong> Seven minutes. Use late data, missing data and one more. Your data engineer asks "and then what?" until you reach something the user sees.</p>
+        <div class="prompt-box good"><span class="label">★ Smart alerts, three failure lines</span>If the count is late, the alert shows last night's count and its
+time, and asks the manager to check the shelf.
+If a store is missing, we say "no count today". We do not guess.
+If the module is down, an email says so within 15 minutes.</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A contract that promises nothing you can check</span>Data will be high quality and refreshed regularly. Please contact
+the team in case of any issues.</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 7</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Ask the owner of your input to sign the contract or change it. Keep the version you both accept.</li>
+      <li>Check one promise for five working days. Write down the time your input was really ready each day.</li>
+      <li>Ask a person who does not code to explain your drawing back to you. Change the part where they stop.</li>
+      <li>Ask two clients, or two teams, what they would need to be different in your module. Bring both lists to session 7.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and Module owner session 6 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">1 · Analytics changes "fit to sell" so that it leaves out reserved crates. Column names stay the same. How should the change be treated?</p>
+      <button class="qopt" type="button">A · As a patch, because no column was touched</button>
+      <button class="qopt" type="button">B · As a minor change, because it adds detail</button>
+      <button class="qopt" type="button">C · As no change, because nothing will show an error</button>
+      <button class="qopt" type="button">D · As a major change, with notice before it happens</button>
+      <p class="qwhy">Everyone who reads the number will now read it wrongly, and nothing warns them. A change of meaning breaks the promise even when the table looks the same.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">2 · The stock count has not arrived by 6:10. Which behaviour serves the shift manager best?</p>
+      <button class="qopt" type="button">A · Send nothing until the new count arrives</button>
+      <button class="qopt" type="button">B · Send last night's count, with its time, and ask them to check the shelf</button>
+      <button class="qopt" type="button">C · Send last night's count as normal, to avoid worry</button>
+      <button class="qopt" type="button">D · Send an error code, so that support can find the cause</button>
+      <p class="qwhy">The manager can still act if they know how old the number is. Silence looks like good news, an old number with no time on it misleads, and an error code helps only the team.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">3 · To go faster, a developer suggests copying the list of shift managers into Smart alerts. What is the best reply?</p>
+      <button class="qopt" type="button">A · Yes, speed matters most in a first version</button>
+      <button class="qopt" type="button">B · No, modules must never hold any copy of data</button>
+      <button class="qopt" type="button">C · Access control holds the true list. If we copy it, how does the copy stay correct?</button>
+      <button class="qopt" type="button">D · Ask the client to send us the list each month</button>
+      <p class="qwhy">A copy can be acceptable when it has a date and a way to refresh. The risk is a second list that nobody updates, so an alert reaches someone who has left.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Sections of a data contract</span><span class="note">Open Data Contract Standard, Bitol, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Major, minor, patch, and warning before removal</span><span class="note">semver.org 2.0.0, read at source. Written for software; using it for data is our extension</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Signed in and still seeing another client's data</span><span class="note">AWS SaaS Architecture Fundamentals, marked as a historical reference, read at source</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Smart alerts drawing, contract times and messages</span><span class="note">Constructed for teaching</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">The six-line contract and the failure lines</span><span class="note">Working practice, shorter than the full standard</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Module owner session 6 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Four questions</b><span>What comes in, what it does, what goes out, where things are kept.</span></div>
+      <div class="cheat-item"><b>Follow one item</b><span>Explain the page by walking one real alert through it.</span></div>
+      <div class="cheat-item"><b>Six promises</b><span>Name, meaning, freshness, quality, who to call, change.</span></div>
+      <div class="cheat-item"><b>Meaning changed</b><span>That is a major change, even if every column keeps its name.</span></div>
+      <div class="cheat-item"><b>No silence</b><span>Say what happened, what it means, and what to do now.</span></div>
+      <div class="cheat-item"><b>Outside check</b><span>A module that has stopped cannot tell anyone. Something else must.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>Your page describes one module for one client. Session 7 asks what happens when twelve clients want it to be different, and which parts of your page may change.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Module owner session 6 of 10 · learn-data-product-owner-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a5-the-journey-across-modules.html">← Prev: The journey across modules</a> &nbsp;·&nbsp; <a href="a7-generic-enough-flexible-enough.html">Next: Generic enough, flexible enough →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>
