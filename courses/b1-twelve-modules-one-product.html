@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Product owner session 1 of 10. How twelve modules become one product: what is core, what is optional, what depends on what, and which module stops everything when it stops.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Twelve modules, one product - learn data product owner with phoebe">
+<meta property="og:description" content="Product owner session 1 of 10. How twelve modules become one product: what is core, what is optional, what depends on what, and which module stops everything when it stops.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/courses/b1-twelve-modules-one-product.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Twelve modules, one product - learn data product owner with phoebe">
+<meta name="twitter:description" content="Product owner session 1 of 10. How twelve modules become one product: what is core, what is optional, what depends on what, and which module stops everything when it stops.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Product owner session 1 · Twelve modules, one product - learn data product owner with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-data-product-owner-with-phoebe</a> / Product owner session 1 of 10</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Ship It: Data Product Owner · Product owner session 1 of 10</div>
+    <h1>Twelve modules, <span class="accent">one product</span></h1>
+    <p class="sub">A module owner asks what is best for the module. A product owner asks what is best for the whole, and sometimes the two answers differ. Clients do not buy twelve modules. They buy one thing that works together. You leave with a map of how your modules depend on each other, and a build order you can defend.</p>
+    <div class="chip-row">
+      <span class="chip level">🟡 Intermediate</span>
+      <span class="chip audience">Module owners moving up</span>
+      <span class="chip audience">Product owners of a data platform</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Core, add-on, order</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: your dependency map</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>How the product owner track works</h2>
+    </div>
+    <p class="lede">Ten sessions that take you from one module to the whole product: the map, the blueprint, a new market, behaviour, the idea pool, the roadmap, packaging, training, the life cycle and a product board. The product is the full data platform at <strong>Lanternworks, a constructed software company</strong>: 12 modules, 12 clients, 1,040k a year. If you have not owned a module yet, begin with <a href="a1-from-analyst-to-owner.html">Module owner session 1</a>. Everything here builds on it.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A dependency map of your product: every module, what it needs first, whether it is core or add-on, and how many others stop if it stops. It becomes page one of your product pack, and the roadmap in session 6 depends on it.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers the product owner's view</span>
+      <h2>Good modules can still make a poor product</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Twelve owners can each do good work and still leave a client signing in three times, reading two different revenue numbers, and calling four people for help. Nobody did anything wrong. Nobody was looking at the gaps either.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 348" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: three separate modules, each with its own sign-in, its own revenue figure and its own help contact. The client in the middle meets every seam. Right: the same three modules on one shared layer of sign-in, definitions and support. The client meets one product.">
+        <defs>
+          <filter id="b1aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b1aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b1aH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b1aN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .b1aS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b1aSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="44" width="122" height="112" rx="10" fill="#FFFFFF"/>
+          <rect x="164" y="44" width="122" height="112" rx="10" fill="#FFFFFF"/>
+          <rect x="298" y="44" width="122" height="112" rx="10" fill="#FFFFFF"/>
+          <path d="M91 160 L91 182 L180 206" fill="none" marker-end="url(#b1aAr)"/>
+          <path d="M225 160 L225 206" fill="none" marker-end="url(#b1aAr)"/>
+          <path d="M359 160 L359 182 L290 206" fill="none" marker-end="url(#b1aAr)"/>
+          <g transform="translate(130 212) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FEF2F2"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FEF2F2"/></g>
+          <rect x="184" y="214" width="190" height="60" rx="10" fill="#FEF2F2" stroke="#991B1B"/>
+          <rect x="460" y="44" width="122" height="58" rx="10" fill="#F0F1FB"/>
+          <rect x="594" y="44" width="122" height="58" rx="10" fill="#F0F1FB"/>
+          <rect x="728" y="44" width="122" height="58" rx="10" fill="#F0F1FB"/>
+          <rect x="460" y="112" width="390" height="44" rx="10" fill="#8ED8C6"/>
+          <path d="M655 160 L655 206" marker-end="url(#b1aAr)"/>
+          <g transform="translate(560 212) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#8ED8C6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#8ED8C6"/></g>
+          <rect x="614" y="214" width="150" height="60" rx="10" fill="#E6F7F3"/>
+        </g>
+        <text class="b1aH" x="30" y="28">TWELVE GOOD MODULES</text>
+        <text class="b1aH" x="42" y="81.0">BI</text>
+        <text class="b1aS" x="42" y="97.0">own sign-in</text>
+        <text class="b1aS" x="42" y="112.0">revenue 9.8m</text>
+        <text class="b1aS" x="42" y="127.0">own help desk</text>
+        <text class="b1aH" x="176" y="81.0">Reporting</text>
+        <text class="b1aS" x="176" y="97.0">own sign-in</text>
+        <text class="b1aS" x="176" y="112.0">revenue 9.6m</text>
+        <text class="b1aS" x="176" y="127.0">own help desk</text>
+        <text class="b1aH" x="310" y="81.0">Smart alerts</text>
+        <text class="b1aS" x="310" y="97.0">own sign-in</text>
+        <text class="b1aS" x="310" y="112.0">revenue 9.7m</text>
+        <text class="b1aS" x="310" y="127.0">own help desk</text>
+        <text class="b1aH" x="196" y="240.0">The client</text>
+        <text class="b1aS" x="196" y="256.0">three answers, one question</text>
+        <text class="b1aH" x="460" y="28">ONE PRODUCT</text>
+        <text class="b1aH" x="521.0" y="76.5" text-anchor="middle">BI</text>
+        <text class="b1aH" x="655.0" y="76.5" text-anchor="middle">Reporting</text>
+        <text class="b1aH" x="789.0" y="76.5" text-anchor="middle">Smart alerts</text>
+        <text class="b1aH" x="655.0" y="137.5" text-anchor="middle">Shared: sign-in, definitions, help</text>
+        <text class="b1aH" x="626" y="240.0">The client</text>
+        <text class="b1aS" x="626" y="256.0">one answer</text>
+        <text class="b1aN" x="30" y="318">Constructed revenue figures. All three modules were "correct" by their own definition.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the client meets the seams before they meet the modules</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Three things only the product owner can fix<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>The gap</th><th>Why no module owner fixes it</th><th>What you do</th></tr></thead>
+          <tbody>
+            <tr><td>One question, two answers</td><td>Each number is right in its own module</td><td>Name one definition and one home for it</td></tr>
+            <tr><td>A journey that crosses modules</td><td>Each owner sees only their part</td><td>Own the handover between them</td></tr>
+            <tr><td>Two modules want the same people</td><td>Each has a good reason</td><td>Choose, and say why in public</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>What you stop doing<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The hardest change is letting go. If you still approve button labels in Smart alerts, its owner is not an owner, and nobody is looking after the product. Keep three things: the order of work across modules, the promises made to clients, and the parts everyone shares. Give away the rest.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>One product owner, even at this size<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The Scrum Guide describes the product owner as "one person, not a committee", accountable for the value of the product. With twelve modules the temptation is to run it by a group vote. Ask the group for facts and risks, then have one named person decide. Module owners may lose a decision. They should never be unsure who made it.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Fewer names to remember.</strong> At constructed Lanternworks, the Hotel chain had four contacts: BI, alerts, reports and access. Their complaint was short: "We bought one platform. Why do we know your organisation chart?" The first fix was one help address with one owner. No code changed.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers what needs what</span>
+      <h2>Draw what must exist first</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Before you argue about importance, draw dependency. An arrow from A to B means B cannot work until A does. It turns many opinions about order into one picture.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 408" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The twelve modules in five waves by what must exist first. Wave 0: Data infra. Wave 1: Pipelines, Access control, Logs. Wave 2: Analytics and LLM models. Wave 3: BI, Smart alerts, ML studio, Data app dev and AI app dev. Wave 4: Reporting. Access control is marked: eight other modules stop if it stops.">
+        <defs>
+          <filter id="b1bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b1bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b1bA { font: 700 11px Inter, sans-serif; fill: #2C3178; }
+          .b1bH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b1bN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b1bSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="156" width="130" height="50" rx="10" fill="#C9CCEE"/>
+          <rect x="200" y="76" width="130" height="50" rx="10" fill="#F0F1FB"/>
+          <rect x="200" y="156" width="130" height="50" rx="10" fill="#8ED8C6"/>
+          <rect x="200" y="236" width="130" height="50" rx="10" fill="#F0F1FB"/>
+          <rect x="370" y="106" width="130" height="50" rx="10" fill="#F0F1FB"/>
+          <rect x="370" y="236" width="130" height="50" rx="10" fill="#F0F1FB"/>
+          <rect x="540" y="44" width="130" height="46" rx="10" fill="#FFFFFF"/>
+          <rect x="540" y="102" width="130" height="46" rx="10" fill="#FFFFFF"/>
+          <rect x="540" y="160" width="130" height="46" rx="10" fill="#FFFFFF"/>
+          <rect x="540" y="218" width="130" height="46" rx="10" fill="#FFFFFF"/>
+          <rect x="540" y="276" width="130" height="46" rx="10" fill="#FFFFFF"/>
+          <rect x="720" y="44" width="130" height="46" rx="10" fill="#FFFFFF"/>
+          <path d="M162 172 L196 110" marker-end="url(#b1bAr)"/>
+          <path d="M164 181 L196 181" marker-end="url(#b1bAr)"/>
+          <path d="M162 192 L196 252" marker-end="url(#b1bAr)"/>
+          <path d="M334 104 L366 122" marker-end="url(#b1bAr)"/>
+          <path d="M334 172 L366 144" marker-end="url(#b1bAr)"/>
+          <path d="M334 190 L366 246" marker-end="url(#b1bAr)"/>
+          <path d="M334 264 L366 264" marker-end="url(#b1bAr)"/>
+          <path d="M504 116 L536 72" marker-end="url(#b1bAr)"/>
+          <path d="M504 128 L536 126" marker-end="url(#b1bAr)"/>
+          <path d="M504 140 L536 176" marker-end="url(#b1bAr)"/>
+          <path d="M504 150 L536 230" marker-end="url(#b1bAr)"/>
+          <path d="M504 268 L536 296" marker-end="url(#b1bAr)"/>
+          <path d="M674 67 L716 67" marker-end="url(#b1bAr)"/>
+        </g>
+        <text class="b1bA" x="95" y="28" text-anchor="middle">WAVE 0</text>
+        <text class="b1bA" x="265" y="28" text-anchor="middle">WAVE 1</text>
+        <text class="b1bA" x="435" y="28" text-anchor="middle">WAVE 2</text>
+        <text class="b1bA" x="605" y="28" text-anchor="middle">WAVE 3</text>
+        <text class="b1bA" x="785" y="28" text-anchor="middle">WAVE 4</text>
+        <text class="b1bH" x="95.0" y="184.5" text-anchor="middle">Data infra</text>
+        <text class="b1bH" x="265.0" y="104.5" text-anchor="middle">Pipelines</text>
+        <text class="b1bH" x="265.0" y="184.5" text-anchor="middle">Access control</text>
+        <text class="b1bH" x="265.0" y="264.5" text-anchor="middle">Logs</text>
+        <text class="b1bH" x="435.0" y="134.5" text-anchor="middle">Analytics</text>
+        <text class="b1bH" x="435.0" y="264.5" text-anchor="middle">LLM models</text>
+        <text class="b1bH" x="605.0" y="70.5" text-anchor="middle">BI</text>
+        <text class="b1bH" x="605.0" y="128.5" text-anchor="middle">Smart alerts</text>
+        <text class="b1bH" x="605.0" y="186.5" text-anchor="middle">ML studio</text>
+        <text class="b1bH" x="605.0" y="244.5" text-anchor="middle">Data app dev</text>
+        <text class="b1bH" x="605.0" y="302.5" text-anchor="middle">AI app dev</text>
+        <text class="b1bH" x="785.0" y="70.5" text-anchor="middle">Reporting</text>
+        <text class="b1bN" x="30" y="352">Also needed, not drawn: Logs for Smart alerts, and Access control for Data app dev.</text>
+        <text class="b1bN" x="30" y="376">Access control looks small on a price list. Eight other modules stop if it stops.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - five waves: nothing in a column can start before the columns to its left</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>How to find the arrows<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Ask each module owner one question: "If this other module disappeared tonight, would yours still work tomorrow?" A clear no is an arrow. "It would be worse" is not an arrow. It is a preference, and preferences belong in the roadmap.</p><table class="clean">
+          <thead><tr><th>Module</th><th>Others that stop if it stops</th></tr></thead>
+          <tbody>
+            <tr><td>Data infra</td><td>11</td></tr>
+            <tr><td>Access control</td><td>8</td></tr>
+            <tr><td>Pipelines</td><td>6</td></tr>
+            <tr><td>Analytics</td><td>5</td></tr>
+            <tr><td>Logs</td><td>3</td></tr>
+            <tr><td>LLM models, BI</td><td>1 each</td></tr>
+            <tr><td>The other five</td><td>0</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Dependency is not importance<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Reporting sits in the last wave because it needs BI, and BI needs Analytics. That says nothing about its value: eight of 12 clients use it. The map tells you what <em>can</em> come next. Value tells you what <em>should</em>. Session 6 puts the two together.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>When two modules need each other<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>If A needs B and B needs A, neither can go first. Usually one of them holds something that belongs in a shared place. Pull that part out, give it an owner, and the loop disappears. If you cannot, treat the pair as one module with one owner.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The quiet module.</strong> At constructed Lanternworks, Access control had one part-time owner, because nobody had ever asked to see a demo of it. The map changed the conversation. When eight other modules depend on something, it gets a full-time owner and an early warning, however dull it looks.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers core and add-on</span>
+      <h2>What everyone gets, and what they choose</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Some modules come with the product. Others are chosen. Draw the line badly and you either force clients to pay for things they ignore, or sell a product that does not work without extras.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clients using each module, of 12. Five modules are used by all 12 and form the core: Data infra, Pipelines, Access control, Logs and Analytics. Then BI 10, Smart alerts 8, Reporting 8, ML studio 4, Data app dev 3, LLM models 2 and AI app dev 1. The line between core and add-on is drawn after Analytics.">
+        <defs>
+          <filter id="b1cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b1cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b1cA { font: 700 11px Inter, sans-serif; fill: #2C3178; }
+          .b1cB { font: 800 12px Inter, sans-serif; fill: #12594A; }
+          .b1cH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b1cL { font: 600 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b1cN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b1cSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="214" y="46" width="408" height="24" rx="6" fill="#8ED8C6"/>
+          <rect x="214" y="94" width="340" height="24" rx="6" fill="#C9CCEE"/>
+          <rect x="214" y="128" width="272" height="24" rx="6" fill="#C9CCEE"/>
+          <rect x="214" y="162" width="272" height="24" rx="6" fill="#C9CCEE"/>
+          <rect x="214" y="196" width="136" height="24" rx="6" fill="#C9CCEE"/>
+          <rect x="214" y="230" width="102" height="24" rx="6" fill="#C9CCEE"/>
+          <rect x="214" y="264" width="68" height="24" rx="6" fill="#C9CCEE"/>
+          <rect x="214" y="298" width="34" height="24" rx="6" fill="#C9CCEE"/>
+          <path d="M30 82 L850 82" fill="none" stroke-dasharray="6 5"/>
+        </g>
+        <text class="b1cH" x="30" y="28">CLIENTS USING IT, OF 12</text>
+        <text class="b1cL" x="200" y="62" text-anchor="end">The five core modules</text>
+        <text class="b1cH" x="630" y="63">12</text>
+        <text class="b1cL" x="200" y="110" text-anchor="end">BI</text>
+        <text class="b1cH" x="562" y="111">10</text>
+        <text class="b1cL" x="200" y="144" text-anchor="end">Smart alerts</text>
+        <text class="b1cH" x="494" y="145">8</text>
+        <text class="b1cL" x="200" y="178" text-anchor="end">Reporting</text>
+        <text class="b1cH" x="494" y="179">8</text>
+        <text class="b1cL" x="200" y="212" text-anchor="end">ML studio</text>
+        <text class="b1cH" x="358" y="213">4</text>
+        <text class="b1cL" x="200" y="246" text-anchor="end">Data app dev</text>
+        <text class="b1cH" x="324" y="247">3</text>
+        <text class="b1cL" x="200" y="280" text-anchor="end">LLM models</text>
+        <text class="b1cH" x="290" y="281">2</text>
+        <text class="b1cL" x="200" y="314" text-anchor="end">AI app dev</text>
+        <text class="b1cH" x="256" y="315">1</text>
+        <text class="b1cB" x="850" y="70" text-anchor="end">core: always on</text>
+        <text class="b1cA" x="850" y="106" text-anchor="end">add-on: the client chooses</text>
+        <text class="b1cN" x="30" y="352">Core: Data infra, Pipelines, Access control, Logs, Analytics. Constructed client counts.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - five modules everyone uses, seven they choose</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Three tests for core<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <ul><li><strong>Nothing works without it.</strong> Data infra and Access control pass easily.</li><li><strong>Every client uses it.</strong> If one in three ignores it, it is an add-on.</li><li><strong>Making it optional would be unsafe or confusing.</strong> Nobody should be able to switch off Logs or Access control to save money.</li></ul><p>BI is the interesting one. Ten of 12 use it, and two do not. Lanternworks keeps it an add-on and puts it in almost every package. Session 7 covers packages.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Low use can mean new, not weak<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>AI app dev has one client. That could mean it is new, hard to start, or not wanted. The count cannot tell you which. Session 4 looks at behaviour, and session 9 decides its future. Today, only mark it as an add-on.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Sharing on purpose.</strong> Amazon's cloud guidance for software that serves many clients names two basic shapes: a silo, where clients "are provided dedicated resources", and a pool, where they "share resources". Many products mix the two. Core modules raise this question first, because everyone stands on them. Session 2 takes it up.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Map your product</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Use the platform you work on, or the twelve Lanternworks modules. You need sticky notes or a blank page. By the end, your map should survive one hard question from someone else's module owner.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four steps in a row: list the modules, ask what must exist first, sort them into waves, and mark core and the module with the most others depending on it. Under each step is what you have at the end: a list, arrows, columns, and two marks.">
+        <defs>
+          <filter id="b1dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="b1dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1A1D3A" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .b1dH { font: 800 12px Inter, sans-serif; fill: #1A1D3A; }
+          .b1dI { font: 400 11px Inter, sans-serif; fill: #1A1D3A; }
+          .b1dN { font: 400 12px Inter, sans-serif; fill: #565A7A; }
+          .b1dS { font: 400 11px Inter, sans-serif; fill: #565A7A; }
+        </style>
+        <g filter="url(#b1dSk)" fill="none" stroke="#1A1D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="40" width="190" height="72" rx="10" fill="#F0F1FB"/>
+          <path d="M224 76 L238 76" marker-end="url(#b1dAr)"/>
+          <rect x="242" y="40" width="190" height="72" rx="10" fill="#F0F1FB"/>
+          <path d="M436 76 L450 76" marker-end="url(#b1dAr)"/>
+          <rect x="454" y="40" width="190" height="72" rx="10" fill="#F0F1FB"/>
+          <path d="M648 76 L662 76" marker-end="url(#b1dAr)"/>
+          <rect x="666" y="40" width="184" height="72" rx="10" fill="#8ED8C6"/>
+          <path d="M125 118 L125 148" marker-end="url(#b1dAr)"/>
+          <path d="M337 118 L337 148" marker-end="url(#b1dAr)"/>
+          <path d="M549 118 L549 148" marker-end="url(#b1dAr)"/>
+          <path d="M758 118 L758 148" marker-end="url(#b1dAr)"/>
+          <path d="M95 152 L139 152 L155 168 L155 226 L95 226 Z" fill="#FFFFFF"/><path d="M139 152 L139 168 L155 168"/><path d="M107 182 L143 182" stroke="#565A7A" stroke-width="1.4"/><path d="M107 195 L129 195" stroke="#565A7A" stroke-width="1.4"/><path d="M107 208 L143 208" stroke="#565A7A" stroke-width="1.4"/>
+          <path d="M262 154 L412 154 Q422 154 422 164 L422 188 Q422 198 412 198 L290 198 L272 212 L274 198 L262 198 Q252 198 252 188 L252 164 Q252 154 262 154 Z" fill="#FFFFFF"/>
+          <rect x="454" y="154" width="190" height="60" rx="10" fill="#FFFFFF"/>
+          <rect x="666" y="154" width="184" height="60" rx="10" fill="#FFFFFF"/>
+        </g>
+        <text class="b1dH" x="42" y="72.0">1 · List</text>
+        <text class="b1dS" x="42" y="88.0">every module, one line each</text>
+        <text class="b1dH" x="254" y="72.0">2 · Arrows</text>
+        <text class="b1dS" x="254" y="88.0">what must exist first</text>
+        <text class="b1dH" x="466" y="72.0">3 · Waves</text>
+        <text class="b1dS" x="466" y="88.0">no arrow points backwards</text>
+        <text class="b1dH" x="678" y="72.0">4 · Marks</text>
+        <text class="b1dI" x="678" y="88.0">core, and the quiet risk</text>
+        <text class="b1dI" x="264" y="180.0">a clear no, each time</text>
+        <text class="b1dH" x="549.0" y="187.5" text-anchor="middle">columns, left to right</text>
+        <text class="b1dH" x="758.0" y="187.5" text-anchor="middle">two marks to defend</text>
+        <text class="b1dN" x="30" y="258">If an arrow points backwards, you have a loop. Pull out the shared part and give it an owner.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - list, arrows, waves, marks</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>List every module in one line each.</strong> Four minutes. Include the dull ones: sign-in, logs, billing. If two people describe a module differently, write both.</p>
+      </div>
+      <div class="step">
+        <p><strong>Draw the arrows.</strong> Six minutes. Ask the disappearing question for each pair that might matter. Count only a clear no.</p>
+        <div class="prompt-box good"><span class="label">★ Three Lanternworks arrows</span>Analytics      -&gt;  BI            No shared tables, no dashboards.
+BI             -&gt;  Reporting     Reports are scheduled dashboards.
+Access control -&gt;  LLM models    No model answers without knowing who asks.</div>
+      </div>
+      <div class="step">
+        <p><strong>Sort into waves and count.</strong> Six minutes. For each module, count everything to its right that would stop. Circle the highest number that surprises you.</p>
+        <div class="prompt-box good"><span class="label">★ The quiet risk</span>Access control: 8 others stop if it stops.
+Today: one part-time owner, no early warning.
+Ask: a full-time owner this quarter.</div>
+      </div>
+      <div class="step">
+        <p><strong>Mark core and add-on, then defend it.</strong> Six minutes. Swap maps with a partner. They remove one module from your core. Explain what breaks for a real client.</p>
+        <div class="prompt-box good"><span class="label">★ Page one of the product pack</span>Core      Data infra, Pipelines, Access control, Logs, Analytics
+Add-on    BI, Smart alerts, Reporting, ML studio, Data app dev,
+          LLM models, AI app dev
+Argued    BI: 10 of 12 use it. Add-on, in almost every package.</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A map that shows the organisation, not the product</span>Platform team -&gt; Data team -&gt; AI team -&gt; Front-end team</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 2</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Check three of your arrows with the owners of those modules. Correct what you got wrong.</li>
+      <li>Find one question that two of your modules answer differently. Write down both answers and who owns each.</li>
+      <li>Name the module with the most others depending on it. Write down who owns it and how you would know it had stopped.</li>
+      <li>Ask one client or internal user to list every sign-in, contact and document they need to use your product. Count them.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and Product owner session 1 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">1 · BI works better with Smart alerts switched on, but it runs without it. How do you draw that?</p>
+      <button class="qopt" type="button">A · No arrow. It is a preference, so it belongs in the roadmap</button>
+      <button class="qopt" type="button">B · An arrow from Smart alerts to BI</button>
+      <button class="qopt" type="button">C · An arrow both ways</button>
+      <button class="qopt" type="button">D · Merge the two modules</button>
+      <p class="qwhy">An arrow means "cannot work until". If you draw every preference, everything depends on everything and the map stops helping.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">2 · Access control earns nothing on its own and eight modules stop without it. What follows?</p>
+      <button class="qopt" type="button">A · It should be priced higher</button>
+      <button class="qopt" type="button">B · It should be an optional add-on</button>
+      <button class="qopt" type="button">C · It is core, and it needs a real owner and early warning</button>
+      <button class="qopt" type="button">D · It can wait, because clients never mention it</button>
+      <p class="qwhy">Clients do not mention it because it works. The number of modules that depend on it tells you what happens on the day it does not.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">3 · Two good module owners want the same engineer this month. What is the product owner's job?</p>
+      <button class="qopt" type="button">A · Let them settle it between themselves</button>
+      <button class="qopt" type="button">B · Split the engineer half and half</button>
+      <button class="qopt" type="button">C · Hold a vote of all twelve owners</button>
+      <button class="qopt" type="button">D · Choose, and explain the choice to both</button>
+      <p class="qwhy">Each owner is right about their own module, so they cannot settle it. Half an engineer each usually means both finish late. One person decides and says why.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">One accountable product owner</span><span class="note">Scrum Guide, November 2020, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Silo and pool</span><span class="note">AWS Well-Architected SaaS Lens, read at source</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Waves and the count of modules that stop</span><span class="note">Computed from the constructed dependency list</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Lanternworks, its modules, clients and figures</span><span class="note">Constructed for teaching</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">The disappearing question and the three core tests</span><span class="note">Working practice, not an industry standard</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Product owner session 1 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>The product owner's job</b><span>The order across modules, the promises, and the shared parts.</span></div>
+      <div class="cheat-item"><b>An arrow</b><span>B cannot work until A does. "Better with" is not an arrow.</span></div>
+      <div class="cheat-item"><b>Waves</b><span>What can come next. Value decides what should.</span></div>
+      <div class="cheat-item"><b>The quiet risk</b><span>The module most others depend on. Give it an owner.</span></div>
+      <div class="cheat-item"><b>Core</b><span>Nothing works without it, everyone uses it, unsafe to switch off.</span></div>
+      <div class="cheat-item"><b>A loop</b><span>Pull out the shared part, or make the pair one module.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>You know which modules everyone stands on. Session 2 designs those shared parts properly: keeping clients apart, sign-in, access, logs and measuring what each client uses.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Product owner session 1 of 10 · learn-data-product-owner-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="../index.html">← Course home</a> &nbsp;·&nbsp; <a href="b2-the-platform-blueprint.html">Next: The platform blueprint →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

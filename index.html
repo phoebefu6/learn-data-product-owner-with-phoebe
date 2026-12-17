@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Twenty hands-on sessions that take data analysts and data scientists from owning one module to owning a whole data product: ideas, evidence, stories, journeys, architecture, reusable design, roadmap, launch, training and life cycle. Free, by Phoebe Fu.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Learn Ship It: Data Product Owner with Phoebe">
+<meta property="og:description" content="From analyst to module owner to product owner. Pick one of twelve modules and take it from idea to running product.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Learn Ship It: Data Product Owner with Phoebe">
+<meta name="twitter:description" content="Pick one of twelve modules and take it from idea to running product. Then learn to run all twelve as one.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-data-product-owner-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Learn Ship It: Data Product Owner with Phoebe</title>
+<link rel="stylesheet" href="assets/style.css?v=1">
+<style>
+
+  .stats-row { display: flex; gap: 2.4rem; margin-top: 1.5rem; flex-wrap: wrap; }
+  .stat b { display: block; font-size: 2.1rem; font-weight: 800; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: .72rem; opacity: 1; text-transform: uppercase; letter-spacing: .09em; font-weight: 600; }
+
+  .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .course-card {
+    border: 1px solid var(--hairline);
+    border-top: 4px solid var(--diff, var(--indigo));
+    border-radius: var(--radius);
+    padding: 1.2rem 1.3rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    text-decoration: none;
+    color: var(--ink);
+    background: #fff;
+    transition: box-shadow .15s ease, border-color .15s ease, transform .15s ease;
+    position: relative;
+  }
+  .course-card:hover { border-color: var(--indigo-soft); border-top-color: var(--diff, var(--indigo)); box-shadow: 0 8px 28px rgba(var(--shadow-rgb),.16); transform: translateY(-3px); }
+  .course-card .cicon { font-size: 1.7rem; line-height: 1; }
+  .course-card .cnum { font-size: .72rem; font-weight: 700; color: var(--indigo-deep); text-transform: uppercase; letter-spacing: .1em; }
+  .course-card h3 { font-size: 1.05rem; font-weight: 800; line-height: 1.3; }
+  .course-card p { font-size: .85rem; color: var(--muted); flex: 1; }
+  .course-card .meta { display: flex; gap: .4rem; flex-wrap: wrap; }
+
+  .diff-legend { display: flex; gap: 1rem; margin-top: 1.6rem; font-size: .74rem; color: var(--muted); font-weight: 600; flex-wrap: wrap; }
+  .diff-legend i { display: inline-block; width: .85rem; height: .35rem; border-radius: 999px; margin-right: .35rem; vertical-align: middle; }
+
+  .paths { margin-top: 2.6rem; }
+  .paths h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: .3rem; }
+  .paths .plede { color: var(--muted); font-size: .92rem; margin-bottom: .8rem; }
+  .path { display: flex; gap: .55rem; align-items: center; padding: .75rem 0; border-bottom: .5px solid var(--hairline); flex-wrap: wrap; }
+  .path:last-child { border-bottom: none; }
+  .path b { min-width: 15.5rem; font-size: .9rem; }
+  .path .pstep { background: var(--indigo-50); color: var(--indigo-deep); border-radius: 999px; padding: .16rem .68rem; font-weight: 700; font-size: .8rem; text-decoration: none; transition: all .12s ease; }
+  .path .pstep:hover { background: var(--indigo-deep); color: #fff; }
+  .path .parr { color: var(--muted); font-weight: 700; }
+
+  .mm-section { margin-top: 1.6rem; }
+  .mm-section h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: .2rem; }
+  .mm-section .mm-lede { color: var(--muted); font-size: .92rem; margin-bottom: .4rem; }
+  .mm-wrap { border: 1px solid var(--hairline); border-radius: var(--radius); background: linear-gradient(180deg, #fff, var(--indigo-50)); padding: .6rem; overflow-x: auto; }
+  .mm-svg { width: 100%; height: auto; display: block; max-width: 60rem; margin: 0 auto; min-width: 34rem; }
+  .mm-link { cursor: pointer; text-decoration: none; }
+  .mm-node rect { transition: opacity .15s ease, filter .15s ease; }
+  .mm-node text { pointer-events: none; }
+  .mm-link:hover .mm-node rect { filter: brightness(1.06); }
+  .mm-edge { transition: opacity .15s ease; }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Learn with Phoebe · Let's Ship It End to End</div>
+    <h1>Ship It: <span class="accent">Data Product Owner</span></h1>
+    <p class="sub">For data analysts and data scientists ready to own something. Pick one of twelve modules of a data platform and take it from a first idea to a running product that many different companies can use. Then step up and learn to run all twelve as one product: the market, the roadmap, the launch, the training, and the hard no. No code needed. Every session ends with a document you can use at work.</p>
+    <div class="stats-row">
+      <div class="stat"><b data-count="20">20</b><span>sessions, two tracks</span></div>
+      <div class="stat"><b data-count="12">12</b><span>modules to choose from</span></div>
+      <div class="stat"><b data-count="20">20</b><span>documents you keep</span></div>
+      <div class="stat"><b data-count="2">2</b><span>review gates</span></div>
+      <div class="stat"><b data-count="45">45</b><span>min per session</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>Module owner track 🧱 <span style="font-size:.85rem;font-weight:600;color:var(--muted)">· ten sessions, one module</span></h2>
+      <p class="plede">Choose one module in session 1 and keep it. You find the idea, prove the need, write the stories, draw the design, make it fit many clients, and run it. Gate 1 is a review of your module.</p>
+    </div>
+
+    <div class="course-grid">
+      <a class="course-card" href="courses/a1-from-analyst-to-owner.html" style="--diff:#34D399">
+        <span class="cicon">🪪</span>
+        <span class="cnum">Module owner session 1</span>
+        <h3>From analyst to owner</h3>
+        <p>What changes when you answer for a result over time, and the one-page charter that says so.</p>
+        <span class="meta"><span class="pill amber">▶ Start here</span></span>
+      </a>
+      <a class="course-card" href="courses/a2-the-module-idea-pool.html" style="--diff:#34D399">
+        <span class="cicon">💡</span>
+        <span class="cnum">Module owner session 2</span>
+        <h3>The module idea pool</h3>
+        <p>Where ideas come from, how to write them so they can be compared, and scoring ten without trusting the score too much.</p>
+      </a>
+      <a class="course-card" href="courses/a3-users-and-evidence.html" style="--diff:#FBBF24">
+        <span class="cicon">🔎</span>
+        <span class="cnum">Module owner session 3</span>
+        <h3>Users and evidence</h3>
+        <p>Five interviews and one usage table: what people say, what they do, and one problem statement that uses both.</p>
+      </a>
+      <a class="course-card" href="courses/a4-stories-and-acceptance.html" style="--diff:#FBBF24">
+        <span class="cicon">📝</span>
+        <span class="cnum">Module owner session 4</span>
+        <h3>Stories and acceptance criteria</h3>
+        <p>Stories from several roles on one map, a first slice that works end to end, and what done means.</p>
+      </a>
+      <a class="course-card" href="courses/a5-the-journey-across-modules.html" style="--diff:#FBBF24">
+        <span class="cicon">🧭</span>
+        <span class="cnum">Module owner session 5</span>
+        <h3>The journey across modules</h3>
+        <p>Follow one person through your module and the ones beside it. Most of the trouble sits at the handovers.</p>
+      </a>
+      <a class="course-card" href="courses/a6-the-module-on-one-page.html" style="--diff:#FB923C">
+        <span class="cicon">📐</span>
+        <span class="cnum">Module owner session 6</span>
+        <h3>The module on one page</h3>
+        <p>The edge, what comes in, what goes out, and the promise between them, readable by an engineer and a client.</p>
+      </a>
+      <a class="course-card" href="courses/a7-generic-enough-flexible-enough.html" style="--diff:#FB923C">
+        <span class="cicon">🎛️</span>
+        <span class="cnum">Module owner session 7</span>
+        <h3>Generic enough, flexible enough</h3>
+        <p>Fixed, setting, add-on or decline. Test your choices on 12 clients and 6 you have not met.</p>
+        <span class="meta"><span class="pill amber">the main exercise</span></span>
+      </a>
+      <a class="course-card" href="courses/a8-three-screens-that-work.html" style="--diff:#FB923C">
+        <span class="cicon">🖥️</span>
+        <span class="cnum">Module owner session 8</span>
+        <h3>Three screens that work</h3>
+        <p>Three screens, each with its empty, loading, error and no-permission versions, tested with real people.</p>
+      </a>
+      <a class="course-card" href="courses/a9-the-module-life-cycle.html" style="--diff:#FB923C">
+        <span class="cicon">🔁</span>
+        <span class="cnum">Module owner session 9</span>
+        <h3>The module life cycle</h3>
+        <p>Discovery, alpha, beta, release, retire: what each stage must prove, and who can say stop.</p>
+      </a>
+      <a class="course-card" href="courses/a10-run-the-module.html" style="--diff:#F87171">
+        <span class="cicon">📈</span>
+        <span class="cnum">Module owner session 10</span>
+        <h3>Run the module</h3>
+        <p>A weekly look at use, trust and support, then Gate 1: present your module to a review panel.</p>
+        <span class="meta"><span class="pill amber">Gate 1</span></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>Product owner track 🧩 <span style="font-size:.85rem;font-weight:600;color:var(--muted)">· ten sessions, the whole product</span></h2>
+      <p class="plede">Now the question changes from "what is best for my module" to "what is best for the product". Gate 2 is a product board, where you defend a roadmap and one no to a big client.</p>
+    </div>
+
+    <div class="course-grid">
+      <a class="course-card" href="courses/b1-twelve-modules-one-product.html" style="--diff:#FBBF24">
+        <span class="cicon">🧩</span>
+        <span class="cnum">Product owner session 1</span>
+        <h3>Twelve modules, one product</h3>
+        <p>What is core, what is optional, what must exist first, and which quiet module stops eight others.</p>
+        <span class="meta"><span class="pill amber">▶ Start here</span></span>
+      </a>
+      <a class="course-card" href="courses/b2-the-platform-blueprint.html" style="--diff:#FB923C">
+        <span class="cicon">🏗️</span>
+        <span class="cnum">Product owner session 2</span>
+        <h3>The platform blueprint</h3>
+        <p>The parts every module shares: keeping clients apart, sign-in, access, logs and measuring use.</p>
+      </a>
+      <a class="course-card" href="courses/b3-research-a-new-market.html" style="--diff:#FBBF24">
+        <span class="cicon">🌏</span>
+        <span class="cnum">Product owner session 3</span>
+        <h3>Research a new market</h3>
+        <p>Competitors, buyers and local gaps, ending in a one-page memo: enter, wait or decline.</p>
+      </a>
+      <a class="course-card" href="courses/b4-behaviour-across-modules.html" style="--diff:#FB923C">
+        <span class="cicon">👣</span>
+        <span class="cnum">Product owner session 4</span>
+        <h3>Behaviour across modules</h3>
+        <p>What accounts do across twelve modules, and how much twelve accounts can really tell you.</p>
+      </a>
+      <a class="course-card" href="courses/b5-the-product-idea-pool.html" style="--diff:#FBBF24">
+        <span class="cicon">🗃️</span>
+        <span class="cnum">Product owner session 5</span>
+        <h3>The product idea pool</h3>
+        <p>Twelve ideas, some from clients and some your own, compared fairly, including the one from the biggest client.</p>
+      </a>
+      <a class="course-card" href="courses/b6-the-roadmap.html" style="--diff:#FB923C">
+        <span class="cicon">🗺️</span>
+        <span class="cnum">Product owner session 6</span>
+        <h3>The roadmap under real capacity</h3>
+        <p>48 weeks of people, 115 weeks of ideas. Four ways to choose, and the plain-looking item that unlocks two others.</p>
+      </a>
+      <a class="course-card" href="courses/b7-package-price-and-launch.html" style="--diff:#FBBF24">
+        <span class="cicon">📣</span>
+        <span class="cnum">Product owner session 7</span>
+        <h3>Package, price and launch</h3>
+        <p>Put modules into packages, choose what you charge by, and write the launch page before the launch.</p>
+      </a>
+      <a class="course-card" href="courses/b8-train-the-customer.html" style="--diff:#FBBF24">
+        <span class="cicon">🎓</span>
+        <span class="cnum">Product owner session 8</span>
+        <h3>Train the customer</h3>
+        <p>Training for admins, users and champions, and how to tell whether anyone works differently afterwards.</p>
+      </a>
+      <a class="course-card" href="courses/b9-launch-grow-hold-retire.html" style="--diff:#FB923C">
+        <span class="cicon">🌗</span>
+        <span class="cnum">Product owner session 9</span>
+        <h3>Launch, grow, hold, retire</h3>
+        <p>A decision for every module every year, what old modules cost, and how to retire one kindly.</p>
+      </a>
+      <a class="course-card" href="courses/b10-the-product-board.html" style="--diff:#F87171">
+        <span class="cicon">🏁</span>
+        <span class="cnum">Product owner session 10</span>
+        <h3>The product board</h3>
+        <p>Gate 2: put the pack together, defend the roadmap, and defend one no to a big client.</p>
+        <span class="meta"><span class="pill amber">Gate 2</span></span>
+      </a>
+    </div>
+
+    <div class="diff-legend">
+      <span><i style="background:#34D399"></i>start here</span>
+      <span><i style="background:#FBBF24"></i>foundations</span>
+      <span><i style="background:#FB923C"></i>hands-on</span>
+      <span><i style="background:#F87171"></i>review gate</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="paths">
+      <h2>Choose your path 🗺️</h2>
+      <p class="plede">M is the module owner track, P is the product owner track. Two sessions a week takes about ten weeks.</p>
+      <div class="path"><b>📊 I am an analyst or data scientist</b>
+        <a class="pstep" href="courses/a1-from-analyst-to-owner.html">M1</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/a2-the-module-idea-pool.html">M2</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/a3-users-and-evidence.html">M3</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/a4-stories-and-acceptance.html">M4</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/a5-the-journey-across-modules.html">M5</a>
+        <span style="font-size:.82rem;color:var(--muted)">then straight on to M10 and Gate 1</span>
+      </div>
+      <div class="path"><b>🧱 I already own a module</b>
+        <a class="pstep" href="courses/a6-the-module-on-one-page.html">M6</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/a7-generic-enough-flexible-enough.html">M7</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/a9-the-module-life-cycle.html">M9</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/a10-run-the-module.html">M10</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/b1-twelve-modules-one-product.html">P1</a>
+        <span style="font-size:.82rem;color:var(--muted)">fill the gaps, pass Gate 1, move up</span>
+      </div>
+      <div class="path"><b>🧩 I run the whole product</b>
+        <a class="pstep" href="courses/b1-twelve-modules-one-product.html">P1</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/b3-research-a-new-market.html">P3</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/b5-the-product-idea-pool.html">P5</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/b6-the-roadmap.html">P6</a>
+        <span class="parr">→</span>
+        <a class="pstep" href="courses/b10-the-product-board.html">P10</a>
+        <span style="font-size:.82rem;color:var(--muted)">map, market, pool, roadmap, board</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>Your passport 🎫</h2>
+      <p class="plede">Clear all three quiz questions in a session and it gets stamped. Twenty stamps across both tracks, and they live in this browser only.</p>
+    </div>
+    <div class="pp-strip"></div>
+  </section>
+
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>What is real here 🧾</h2>
+      <p class="plede">The example company is made up, so the numbers can be shown in full. Here is what you can and cannot quote.</p>
+    </div>
+    <table class="clean">
+      <tr><th>What you will see</th><th>Status</th></tr>
+      <tr><td>Lanternworks, its clients, its modules and their costs</td><td>Constructed for teaching, and labelled on every page. Use your own numbers for real decisions</td></tr>
+      <tr><td>Results of the module fit bench</td><td>Calculated in your browser from your choices, and matched by a separate check</td></tr>
+      <tr><td>Quotes and rules from other people</td><td>Read at the original source in December 2026, with the source named in each session</td></tr>
+      <tr><td>Module owner as a job title</td><td>A working name. Companies use different titles for the same job</td></tr>
+    </table>
+  </section>
+
+  <section class="section mm-section">
+    <h2>The knowledge map 🧠</h2>
+    <p class="mm-lede">Both tracks at a glance - hover a session to spotlight its concepts, click any node to jump in.</p>
+    <div class="mm-wrap"><div id="mindmap"></div></div>
+  </section>
+
+  <footer class="pagefoot">
+    <span>learn-data-product-owner-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span>Pairs with <a href="https://phoebefu6.github.io/learn-product-thinking-with-phoebe/">Product Thinking ↗</a> and <a href="https://phoebefu6.github.io/learn-data-product-with-phoebe/">Data Products ↗</a></span>
+  </footer>
+
+</main>
+
+<script>
+window.MINDMAP_DATA = {
+  "title": "Data Product\nOwner",
+  "centerColor": "#2C3178",
+  "sessions": [
+    {
+      "label": "Analyst to owner",
+      "href": "courses/a1-from-analyst-to-owner.html",
+      "color": "#34D399",
+      "concepts": [
+        {
+          "label": "Outcome, not output",
+          "href": "courses/a1-from-analyst-to-owner.html"
+        },
+        {
+          "label": "The edge of a module",
+          "href": "courses/a1-from-analyst-to-owner.html"
+        },
+        {
+          "label": "Decision rights",
+          "href": "courses/a1-from-analyst-to-owner.html"
+        }
+      ]
+    },
+    {
+      "label": "Idea pool",
+      "href": "courses/a2-the-module-idea-pool.html",
+      "color": "#34D399",
+      "concepts": [
+        {
+          "label": "Five idea sources",
+          "href": "courses/a2-the-module-idea-pool.html"
+        },
+        {
+          "label": "Reach to effort",
+          "href": "courses/a2-the-module-idea-pool.html"
+        },
+        {
+          "label": "When to ignore it",
+          "href": "courses/a2-the-module-idea-pool.html"
+        }
+      ]
+    },
+    {
+      "label": "Evidence",
+      "href": "courses/a3-users-and-evidence.html",
+      "color": "#FBBF24",
+      "concepts": [
+        {
+          "label": "What people do",
+          "href": "courses/a3-users-and-evidence.html"
+        },
+        {
+          "label": "Five interviews",
+          "href": "courses/a3-users-and-evidence.html"
+        },
+        {
+          "label": "Problem statement",
+          "href": "courses/a3-users-and-evidence.html"
+        }
+      ]
+    },
+    {
+      "label": "Stories",
+      "href": "courses/a4-stories-and-acceptance.html",
+      "color": "#FBBF24",
+      "concepts": [
+        {
+          "label": "Story map",
+          "href": "courses/a4-stories-and-acceptance.html"
+        },
+        {
+          "label": "The first slice",
+          "href": "courses/a4-stories-and-acceptance.html"
+        },
+        {
+          "label": "It is done when",
+          "href": "courses/a4-stories-and-acceptance.html"
+        }
+      ]
+    },
+    {
+      "label": "Journey",
+      "href": "courses/a5-the-journey-across-modules.html",
+      "color": "#FBBF24",
+      "concepts": [
+        {
+          "label": "One person, one goal",
+          "href": "courses/a5-the-journey-across-modules.html"
+        },
+        {
+          "label": "Handovers",
+          "href": "courses/a5-the-journey-across-modules.html"
+        },
+        {
+          "label": "Moments to fix",
+          "href": "courses/a5-the-journey-across-modules.html"
+        }
+      ]
+    },
+    {
+      "label": "One page",
+      "href": "courses/a6-the-module-on-one-page.html",
+      "color": "#FB923C",
+      "concepts": [
+        {
+          "label": "Inputs and outputs",
+          "href": "courses/a6-the-module-on-one-page.html"
+        },
+        {
+          "label": "The contract",
+          "href": "courses/a6-the-module-on-one-page.html"
+        },
+        {
+          "label": "When it fails",
+          "href": "courses/a6-the-module-on-one-page.html"
+        }
+      ]
+    },
+    {
+      "label": "Fit bench",
+      "href": "courses/a7-generic-enough-flexible-enough.html",
+      "color": "#FB923C",
+      "concepts": [
+        {
+          "label": "Four answers",
+          "href": "courses/a7-generic-enough-flexible-enough.html"
+        },
+        {
+          "label": "Settings multiply",
+          "href": "courses/a7-generic-enough-flexible-enough.html"
+        },
+        {
+          "label": "Overfitting clients",
+          "href": "courses/a7-generic-enough-flexible-enough.html"
+        }
+      ]
+    },
+    {
+      "label": "Three screens",
+      "href": "courses/a8-three-screens-that-work.html",
+      "color": "#FB923C",
+      "concepts": [
+        {
+          "label": "One job per screen",
+          "href": "courses/a8-three-screens-that-work.html"
+        },
+        {
+          "label": "The other states",
+          "href": "courses/a8-three-screens-that-work.html"
+        },
+        {
+          "label": "Test with five",
+          "href": "courses/a8-three-screens-that-work.html"
+        }
+      ]
+    },
+    {
+      "label": "Life cycle",
+      "href": "courses/a9-the-module-life-cycle.html",
+      "color": "#FB923C",
+      "concepts": [
+        {
+          "label": "Five stages",
+          "href": "courses/a9-the-module-life-cycle.html"
+        },
+        {
+          "label": "Gates",
+          "href": "courses/a9-the-module-life-cycle.html"
+        },
+        {
+          "label": "Version numbers",
+          "href": "courses/a9-the-module-life-cycle.html"
+        }
+      ]
+    },
+    {
+      "label": "Run it",
+      "href": "courses/a10-run-the-module.html",
+      "color": "#F87171",
+      "concepts": [
+        {
+          "label": "The scorecard",
+          "href": "courses/a10-run-the-module.html"
+        },
+        {
+          "label": "Actionable alerts",
+          "href": "courses/a10-run-the-module.html"
+        },
+        {
+          "label": "Gate 1 review",
+          "href": "courses/a10-run-the-module.html"
+        }
+      ]
+    },
+    {
+      "label": "One product",
+      "href": "courses/b1-twelve-modules-one-product.html",
+      "color": "#FBBF24",
+      "concepts": [
+        {
+          "label": "The gaps",
+          "href": "courses/b1-twelve-modules-one-product.html"
+        },
+        {
+          "label": "Waves",
+          "href": "courses/b1-twelve-modules-one-product.html"
+        },
+        {
+          "label": "Core and add-on",
+          "href": "courses/b1-twelve-modules-one-product.html"
+        }
+      ]
+    },
+    {
+      "label": "Blueprint",
+      "href": "courses/b2-the-platform-blueprint.html",
+      "color": "#FB923C",
+      "concepts": [
+        {
+          "label": "Keeping clients apart",
+          "href": "courses/b2-the-platform-blueprint.html"
+        },
+        {
+          "label": "Roles",
+          "href": "courses/b2-the-platform-blueprint.html"
+        },
+        {
+          "label": "Measuring use",
+          "href": "courses/b2-the-platform-blueprint.html"
+        }
+      ]
+    },
+    {
+      "label": "New market",
+      "href": "courses/b3-research-a-new-market.html",
+      "color": "#FBBF24",
+      "concepts": [
+        {
+          "label": "Who else is there",
+          "href": "courses/b3-research-a-new-market.html"
+        },
+        {
+          "label": "Buyers and users",
+          "href": "courses/b3-research-a-new-market.html"
+        },
+        {
+          "label": "Enter, wait, decline",
+          "href": "courses/b3-research-a-new-market.html"
+        }
+      ]
+    },
+    {
+      "label": "Behaviour",
+      "href": "courses/b4-behaviour-across-modules.html",
+      "color": "#FB923C",
+      "concepts": [
+        {
+          "label": "Accounts, not users",
+          "href": "courses/b4-behaviour-across-modules.html"
+        },
+        {
+          "label": "First value",
+          "href": "courses/b4-behaviour-across-modules.html"
+        },
+        {
+          "label": "Small numbers",
+          "href": "courses/b4-behaviour-across-modules.html"
+        }
+      ]
+    },
+    {
+      "label": "Product ideas",
+      "href": "courses/b5-the-product-idea-pool.html",
+      "color": "#FBBF24",
+      "concepts": [
+        {
+          "label": "Requests and choices",
+          "href": "courses/b5-the-product-idea-pool.html"
+        },
+        {
+          "label": "Cost of one client",
+          "href": "courses/b5-the-product-idea-pool.html"
+        },
+        {
+          "label": "Reasons in public",
+          "href": "courses/b5-the-product-idea-pool.html"
+        }
+      ]
+    },
+    {
+      "label": "Roadmap",
+      "href": "courses/b6-the-roadmap.html",
+      "color": "#FB923C",
+      "concepts": [
+        {
+          "label": "Real capacity",
+          "href": "courses/b6-the-roadmap.html"
+        },
+        {
+          "label": "Unlocking work",
+          "href": "courses/b6-the-roadmap.html"
+        },
+        {
+          "label": "Now, next, later",
+          "href": "courses/b6-the-roadmap.html"
+        }
+      ]
+    },
+    {
+      "label": "Launch",
+      "href": "courses/b7-package-price-and-launch.html",
+      "color": "#FBBF24",
+      "concepts": [
+        {
+          "label": "Packages",
+          "href": "courses/b7-package-price-and-launch.html"
+        },
+        {
+          "label": "What you charge by",
+          "href": "courses/b7-package-price-and-launch.html"
+        },
+        {
+          "label": "Launch kit",
+          "href": "courses/b7-package-price-and-launch.html"
+        }
+      ]
+    },
+    {
+      "label": "Training",
+      "href": "courses/b8-train-the-customer.html",
+      "color": "#FBBF24",
+      "concepts": [
+        {
+          "label": "Three learners",
+          "href": "courses/b8-train-the-customer.html"
+        },
+        {
+          "label": "Four kinds of help",
+          "href": "courses/b8-train-the-customer.html"
+        },
+        {
+          "label": "Changed behaviour",
+          "href": "courses/b8-train-the-customer.html"
+        }
+      ]
+    },
+    {
+      "label": "Grow or retire",
+      "href": "courses/b9-launch-grow-hold-retire.html",
+      "color": "#FB923C",
+      "concepts": [
+        {
+          "label": "Four decisions",
+          "href": "courses/b9-launch-grow-hold-retire.html"
+        },
+        {
+          "label": "Cost per client",
+          "href": "courses/b9-launch-grow-hold-retire.html"
+        },
+        {
+          "label": "Retire kindly",
+          "href": "courses/b9-launch-grow-hold-retire.html"
+        }
+      ]
+    },
+    {
+      "label": "Product board",
+      "href": "courses/b10-the-product-board.html",
+      "color": "#F87171",
+      "concepts": [
+        {
+          "label": "The product pack",
+          "href": "courses/b10-the-product-board.html"
+        },
+        {
+          "label": "Hard questions",
+          "href": "courses/b10-the-product-board.html"
+        },
+        {
+          "label": "Gate 2 review",
+          "href": "courses/b10-the-product-board.html"
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="assets/mindmap.js?v=1"></script>
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>

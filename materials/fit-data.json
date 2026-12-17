@@ -1,0 +1,443 @@
+{
+ "needs": [
+  {
+   "id": "login",
+   "label": "How people sign in",
+   "default": "single sign-on"
+  },
+  {
+   "id": "region",
+   "label": "Where data must stay",
+   "default": "Singapore"
+  },
+  {
+   "id": "language",
+   "label": "Screen language",
+   "default": "English"
+  },
+  {
+   "id": "source",
+   "label": "Where the data comes from",
+   "default": "cloud warehouse"
+  },
+  {
+   "id": "channel",
+   "label": "Where alerts go",
+   "default": "team chat"
+  },
+  {
+   "id": "roles",
+   "label": "Who may do what",
+   "default": "three standard roles"
+  },
+  {
+   "id": "approval",
+   "label": "Sign-off before an alert goes live",
+   "default": "one approver"
+  },
+  {
+   "id": "retention",
+   "label": "How long history is kept",
+   "default": "1 year"
+  },
+  {
+   "id": "branding",
+   "label": "Client's own look",
+   "default": "logo and colour"
+  },
+  {
+   "id": "logic",
+   "label": "What counts as unusual",
+   "default": "fixed limit"
+  }
+ ],
+ "known": [
+  {
+   "id": "Grocer",
+   "worth": 60,
+   "v": {
+    "login": "email and password",
+    "region": "Singapore",
+    "language": "English",
+    "source": "cloud warehouse",
+    "channel": "team chat",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "1 year",
+    "branding": "none",
+    "logic": "percent change"
+   }
+  },
+  {
+   "id": "Bank",
+   "worth": 240,
+   "v": {
+    "login": "single sign-on",
+    "region": "Singapore",
+    "language": "English",
+    "source": "operational database",
+    "channel": "team chat",
+    "roles": "custom roles",
+    "approval": "two approvers",
+    "retention": "7 years",
+    "branding": "full custom theme",
+    "logic": "client's own model"
+   }
+  },
+  {
+   "id": "Clinic group",
+   "worth": 70,
+   "v": {
+    "login": "single sign-on",
+    "region": "Singapore",
+    "language": "English",
+    "source": "operational database",
+    "channel": "email",
+    "roles": "three standard roles",
+    "approval": "one approver",
+    "retention": "7 years",
+    "branding": "none",
+    "logic": "fixed limit"
+   }
+  },
+  {
+   "id": "Haulier",
+   "worth": 45,
+   "v": {
+    "login": "email and password",
+    "region": "Singapore",
+    "language": "English",
+    "source": "ERP files",
+    "channel": "text message",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "90 days",
+    "branding": "none",
+    "logic": "fixed limit"
+   }
+  },
+  {
+   "id": "Hotel chain",
+   "worth": 65,
+   "v": {
+    "login": "single sign-on",
+    "region": "EU",
+    "language": "English",
+    "source": "cloud warehouse",
+    "channel": "email",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "1 year",
+    "branding": "none",
+    "logic": "seasonal pattern"
+   }
+  },
+  {
+   "id": "Fashion retailer",
+   "worth": 55,
+   "v": {
+    "login": "email and password",
+    "region": "EU",
+    "language": "English",
+    "source": "cloud warehouse",
+    "channel": "team chat",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "1 year",
+    "branding": "logo and colour",
+    "logic": "percent change"
+   }
+  },
+  {
+   "id": "Energy firm",
+   "worth": 90,
+   "v": {
+    "login": "single sign-on",
+    "region": "Australia",
+    "language": "English",
+    "source": "event stream",
+    "channel": "webhook",
+    "roles": "three standard roles",
+    "approval": "one approver",
+    "retention": "1 year",
+    "branding": "none",
+    "logic": "seasonal pattern"
+   }
+  },
+  {
+   "id": "Insurer",
+   "worth": 110,
+   "v": {
+    "login": "single sign-on",
+    "region": "EU",
+    "language": "English",
+    "source": "lakehouse",
+    "channel": "email",
+    "roles": "custom roles",
+    "approval": "one approver",
+    "retention": "7 years",
+    "branding": "none",
+    "logic": "percent change"
+   }
+  },
+  {
+   "id": "Telecom",
+   "worth": 95,
+   "v": {
+    "login": "single sign-on",
+    "region": "Singapore",
+    "language": "Thai",
+    "source": "lakehouse",
+    "channel": "webhook",
+    "roles": "three standard roles",
+    "approval": "one approver",
+    "retention": "90 days",
+    "branding": "none",
+    "logic": "seasonal pattern"
+   }
+  },
+  {
+   "id": "School network",
+   "worth": 30,
+   "v": {
+    "login": "email and password",
+    "region": "Australia",
+    "language": "English",
+    "source": "spreadsheets",
+    "channel": "email",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "1 year",
+    "branding": "none",
+    "logic": "fixed limit"
+   }
+  },
+  {
+   "id": "Airline",
+   "worth": 100,
+   "v": {
+    "login": "single sign-on",
+    "region": "US",
+    "language": "English",
+    "source": "cloud warehouse",
+    "channel": "team chat",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "90 days",
+    "branding": "none",
+    "logic": "percent change"
+   }
+  },
+  {
+   "id": "Manufacturer",
+   "worth": 80,
+   "v": {
+    "login": "single sign-on",
+    "region": "US",
+    "language": "English",
+    "source": "ERP files",
+    "channel": "team chat",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "1 year",
+    "branding": "none",
+    "logic": "fixed limit"
+   }
+  }
+ ],
+ "next": [
+  {
+   "id": "Pharmacy chain",
+   "v": {
+    "login": "single sign-on",
+    "region": "Singapore",
+    "language": "English",
+    "source": "cloud warehouse",
+    "channel": "team chat",
+    "roles": "three standard roles",
+    "approval": "one approver",
+    "retention": "1 year",
+    "branding": "none",
+    "logic": "percent change"
+   }
+  },
+  {
+   "id": "Property firm",
+   "v": {
+    "login": "email and password",
+    "region": "Singapore",
+    "language": "English",
+    "source": "CRM export",
+    "channel": "email",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "90 days",
+    "branding": "none",
+    "logic": "fixed limit"
+   }
+  },
+  {
+   "id": "Port operator",
+   "v": {
+    "login": "single sign-on",
+    "region": "EU",
+    "language": "English",
+    "source": "sensor feed",
+    "channel": "team chat",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "1 year",
+    "branding": "none",
+    "logic": "seasonal pattern"
+   }
+  },
+  {
+   "id": "Food delivery",
+   "v": {
+    "login": "single sign-on",
+    "region": "US",
+    "language": "English",
+    "source": "event stream",
+    "channel": "on-call pager",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "90 days",
+    "branding": "none",
+    "logic": "percent change"
+   }
+  },
+  {
+   "id": "University",
+   "v": {
+    "login": "single sign-on",
+    "region": "Australia",
+    "language": "English",
+    "source": "lakehouse",
+    "channel": "email",
+    "roles": "three standard roles",
+    "approval": "none",
+    "retention": "1 year",
+    "branding": "none",
+    "logic": "fixed limit"
+   }
+  },
+  {
+   "id": "Public agency",
+   "v": {
+    "login": "smart card",
+    "region": "Singapore",
+    "language": "English",
+    "source": "mainframe extract",
+    "channel": "email",
+    "roles": "custom roles",
+    "approval": "two approvers",
+    "retention": "7 years",
+    "branding": "none",
+    "logic": "fixed limit"
+   }
+  }
+ ],
+ "costs": {
+  "base_build": 6,
+  "base_upkeep": 2,
+  "fixed_build": 1,
+  "fixed_upkeep": 0.25,
+  "setting_build": 1,
+  "setting_build_per_value": 0.75,
+  "setting_upkeep_per_value": 0.25,
+  "addon_build": 5,
+  "addon_upkeep": 1.5,
+  "branch_build": 3,
+  "branch_upkeep": 2,
+  "base_live": 1,
+  "addon_live": 3,
+  "branch_live": 4,
+  "nightly": 1200,
+  "cap_build": 34,
+  "cap_upkeep": 9,
+  "cap_live": 4
+ },
+ "rungs": [
+  {
+   "id": "r0",
+   "name": "Everything fixed",
+   "design": {
+    "login": "fixed",
+    "region": "fixed",
+    "language": "fixed",
+    "source": "fixed",
+    "channel": "fixed",
+    "roles": "fixed",
+    "approval": "fixed",
+    "retention": "fixed",
+    "branding": "fixed",
+    "logic": "fixed"
+   }
+  },
+  {
+   "id": "r1",
+   "name": "Yes to everyone, in custom code",
+   "design": {
+    "login": "fixed",
+    "region": "fixed",
+    "language": "fixed",
+    "source": "fixed",
+    "channel": "fixed",
+    "roles": "fixed",
+    "approval": "fixed",
+    "retention": "fixed",
+    "branding": "fixed",
+    "logic": "fixed"
+   },
+   "yes": true
+  },
+  {
+   "id": "r2",
+   "name": "Everything is a setting",
+   "design": {
+    "login": "setting",
+    "region": "setting",
+    "language": "setting",
+    "source": "setting",
+    "channel": "setting",
+    "roles": "setting",
+    "approval": "setting",
+    "retention": "setting",
+    "branding": "setting",
+    "logic": "setting"
+   }
+  },
+  {
+   "id": "r3",
+   "name": "Everything is an add-on",
+   "design": {
+    "login": "addon",
+    "region": "addon",
+    "language": "addon",
+    "source": "addon",
+    "channel": "addon",
+    "roles": "addon",
+    "approval": "addon",
+    "retention": "addon",
+    "branding": "addon",
+    "logic": "addon"
+   }
+  },
+  {
+   "id": "r4",
+   "name": "Sorted need by need",
+   "design": {
+    "login": "setting",
+    "region": "setting",
+    "language": "fixed",
+    "source": "addon",
+    "channel": "setting",
+    "roles": "fixed",
+    "approval": "setting",
+    "retention": "setting",
+    "branding": "decline",
+    "logic": "setting"
+   }
+  }
+ ]
+}

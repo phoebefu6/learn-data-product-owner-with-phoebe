@@ -1,0 +1,626 @@
+{
+ "a2_ideas": [
+  {
+   "idea": "Say what to do next in the alert",
+   "reach": 400,
+   "impact": 2,
+   "confidence": 0.8,
+   "effort": 1,
+   "rice": 640.0
+  },
+  {
+   "idea": "Mute until a date",
+   "reach": 250,
+   "impact": 1,
+   "confidence": 0.8,
+   "effort": 0.5,
+   "rice": 400.0
+  },
+  {
+   "idea": "Group repeat alerts into one",
+   "reach": 400,
+   "impact": 2,
+   "confidence": 0.8,
+   "effort": 2,
+   "rice": 320.0
+  },
+  {
+   "idea": "Choose the channel per alert",
+   "reach": 300,
+   "impact": 1,
+   "confidence": 1.0,
+   "effort": 1,
+   "rice": 300.0
+  },
+  {
+   "idea": "Weekly alert digest",
+   "reach": 300,
+   "impact": 0.5,
+   "confidence": 0.8,
+   "effort": 1,
+   "rice": 120.0
+  },
+  {
+   "idea": "Sign-off before an alert goes live",
+   "reach": 60,
+   "impact": 2,
+   "confidence": 0.8,
+   "effort": 1,
+   "rice": 96.0
+  },
+  {
+   "idea": "Alert on seasonal patterns",
+   "reach": 180,
+   "impact": 2,
+   "confidence": 0.5,
+   "effort": 3,
+   "rice": 60.0
+  },
+  {
+   "idea": "Plain-language alert setup",
+   "reach": 120,
+   "impact": 3,
+   "confidence": 0.5,
+   "effort": 4,
+   "rice": 45.0
+  },
+  {
+   "idea": "Phone app for alerts",
+   "reach": 350,
+   "impact": 1,
+   "confidence": 0.5,
+   "effort": 6,
+   "rice": 29.2
+  },
+  {
+   "idea": "Custom sound per client",
+   "reach": 40,
+   "impact": 0.25,
+   "confidence": 0.5,
+   "effort": 1,
+   "rice": 5.0
+  }
+ ],
+ "a3_before": {
+  "sent": 4200,
+  "opened": 1302,
+  "acted": 378,
+  "opened_pct": 31.0,
+  "acted_pct": 9.0
+ },
+ "a10_after": {
+  "sent": 1850,
+  "opened": 1073,
+  "acted": 407,
+  "opened_pct": 58.0,
+  "acted_pct": 22.0
+ },
+ "b1_edges": [
+  [
+   "Data infra",
+   "Pipelines"
+  ],
+  [
+   "Data infra",
+   "Access control"
+  ],
+  [
+   "Data infra",
+   "Logs"
+  ],
+  [
+   "Pipelines",
+   "Analytics"
+  ],
+  [
+   "Access control",
+   "Analytics"
+  ],
+  [
+   "Analytics",
+   "BI"
+  ],
+  [
+   "BI",
+   "Reporting"
+  ],
+  [
+   "Analytics",
+   "Smart alerts"
+  ],
+  [
+   "Logs",
+   "Smart alerts"
+  ],
+  [
+   "Analytics",
+   "ML studio"
+  ],
+  [
+   "Access control",
+   "LLM models"
+  ],
+  [
+   "Logs",
+   "LLM models"
+  ],
+  [
+   "LLM models",
+   "AI app dev"
+  ],
+  [
+   "Analytics",
+   "Data app dev"
+  ],
+  [
+   "Access control",
+   "Data app dev"
+  ]
+ ],
+ "b1_waves": {
+  "0": [
+   "Data infra"
+  ],
+  "1": [
+   "Pipelines",
+   "Access control",
+   "Logs"
+  ],
+  "2": [
+   "Analytics",
+   "LLM models"
+  ],
+  "3": [
+   "BI",
+   "Smart alerts",
+   "ML studio",
+   "Data app dev",
+   "AI app dev"
+  ],
+  "4": [
+   "Reporting"
+  ]
+ },
+ "b1_downstream": {
+  "Data infra": 11,
+  "Pipelines": 6,
+  "Access control": 8,
+  "Logs": 3,
+  "Analytics": 5,
+  "LLM models": 1,
+  "BI": 1,
+  "Smart alerts": 0,
+  "ML studio": 0,
+  "Data app dev": 0,
+  "Reporting": 0,
+  "AI app dev": 0
+ },
+ "b4_clients": [
+  {
+   "client": "Grocer",
+   "worth": 60,
+   "modules": 8,
+   "renewed": true,
+   "uses": [
+    "Analytics",
+    "BI",
+    "Reporting",
+    "Smart alerts"
+   ]
+  },
+  {
+   "client": "Bank",
+   "worth": 240,
+   "modules": 9,
+   "renewed": true,
+   "uses": [
+    "Analytics",
+    "BI",
+    "Reporting",
+    "ML studio",
+    "LLM models"
+   ]
+  },
+  {
+   "client": "Clinic group",
+   "worth": 70,
+   "modules": 7,
+   "renewed": true,
+   "uses": [
+    "Analytics",
+    "BI",
+    "Smart alerts"
+   ]
+  },
+  {
+   "client": "Haulier",
+   "worth": 45,
+   "modules": 6,
+   "renewed": false,
+   "uses": [
+    "Analytics",
+    "Smart alerts"
+   ]
+  },
+  {
+   "client": "Hotel chain",
+   "worth": 65,
+   "modules": 8,
+   "renewed": true,
+   "uses": [
+    "Analytics",
+    "BI",
+    "Reporting",
+    "Smart alerts"
+   ]
+  },
+  {
+   "client": "Fashion retailer",
+   "worth": 55,
+   "modules": 6,
+   "renewed": true,
+   "uses": [
+    "Analytics",
+    "BI"
+   ]
+  },
+  {
+   "client": "Energy firm",
+   "worth": 90,
+   "modules": 10,
+   "renewed": true,
+   "uses": [
+    "Analytics",
+    "BI",
+    "Reporting",
+    "Smart alerts",
+    "ML studio",
+    "Data app dev"
+   ]
+  },
+  {
+   "client": "Insurer",
+   "worth": 110,
+   "modules": 10,
+   "renewed": true,
+   "uses": [
+    "Analytics",
+    "BI",
+    "Reporting",
+    "ML studio",
+    "LLM models",
+    "AI app dev"
+   ]
+  },
+  {
+   "client": "Telecom",
+   "worth": 95,
+   "modules": 8,
+   "renewed": false,
+   "uses": [
+    "Analytics",
+    "BI",
+    "Reporting",
+    "Data app dev"
+   ]
+  },
+  {
+   "client": "School network",
+   "worth": 30,
+   "modules": 6,
+   "renewed": false,
+   "uses": [
+    "Analytics",
+    "Smart alerts"
+   ]
+  },
+  {
+   "client": "Airline",
+   "worth": 100,
+   "modules": 10,
+   "renewed": true,
+   "uses": [
+    "Analytics",
+    "BI",
+    "Reporting",
+    "Smart alerts",
+    "ML studio",
+    "Data app dev"
+   ]
+  },
+  {
+   "client": "Manufacturer",
+   "worth": 80,
+   "modules": 8,
+   "renewed": true,
+   "uses": [
+    "Analytics",
+    "BI",
+    "Reporting",
+    "Smart alerts"
+   ]
+  }
+ ],
+ "b4_module_clients": {
+  "Data infra": 12,
+  "Pipelines": 12,
+  "Access control": 12,
+  "Logs": 12,
+  "Analytics": 12,
+  "LLM models": 2,
+  "BI": 10,
+  "Smart alerts": 8,
+  "ML studio": 4,
+  "Data app dev": 3,
+  "Reporting": 8,
+  "AI app dev": 1
+ },
+ "b4_depth": {
+  "deep": 9,
+  "deep_renewed": 8,
+  "shallow": 3,
+  "shallow_renewed": 1,
+  "worth": 1040
+ },
+ "b3_markets": [
+  {
+   "market": "Hospital groups, current countries",
+   "buyers": 140,
+   "price_k": 70,
+   "share": 0.05,
+   "clients": 7.0,
+   "revenue_k": 490
+  },
+  {
+   "market": "Retailers in Japan",
+   "buyers": 900,
+   "price_k": 60,
+   "share": 0.01,
+   "clients": 9.0,
+   "revenue_k": 540
+  },
+  {
+   "market": "Public agencies, Singapore",
+   "buyers": 60,
+   "price_k": 120,
+   "share": 0.05,
+   "clients": 3.0,
+   "revenue_k": 360
+  }
+ ],
+ "b5_pool": [
+  {
+   "idea": "Custom roles",
+   "value": 8,
+   "weeks": 12,
+   "clients": 2,
+   "worth_k": 350,
+   "needs": null
+  },
+  {
+   "idea": "Client theme for the Bank",
+   "value": 2,
+   "weeks": 8,
+   "clients": 1,
+   "worth_k": 240,
+   "needs": null
+  },
+  {
+   "idea": "Usage metering",
+   "value": 7,
+   "weeks": 10,
+   "clients": 12,
+   "worth_k": 1040,
+   "needs": null
+  },
+  {
+   "idea": "Japanese screens",
+   "value": 3,
+   "weeks": 9,
+   "clients": 0,
+   "worth_k": 0,
+   "needs": null
+  },
+  {
+   "idea": "Alert digest",
+   "value": 4,
+   "weeks": 4,
+   "clients": 8,
+   "worth_k": 540,
+   "needs": null
+  },
+  {
+   "idea": "Report scheduler",
+   "value": 6,
+   "weeks": 8,
+   "clients": 8,
+   "worth_k": 840,
+   "needs": null
+  },
+  {
+   "idea": "Model registry",
+   "value": 5,
+   "weeks": 10,
+   "clients": 4,
+   "worth_k": 540,
+   "needs": null
+  },
+  {
+   "idea": "LLM spend limits",
+   "value": 6,
+   "weeks": 6,
+   "clients": 2,
+   "worth_k": 350,
+   "needs": "Usage metering"
+  },
+  {
+   "idea": "Admin audit export",
+   "value": 7,
+   "weeks": 6,
+   "clients": 12,
+   "worth_k": 1040,
+   "needs": null
+  },
+  {
+   "idea": "Self-serve setup",
+   "value": 9,
+   "weeks": 14,
+   "clients": 12,
+   "worth_k": 1040,
+   "needs": null
+  },
+  {
+   "idea": "Pay-by-use plan",
+   "value": 8,
+   "weeks": 8,
+   "clients": 12,
+   "worth_k": 1040,
+   "needs": "Usage metering"
+  },
+  {
+   "idea": "Phone app",
+   "value": 4,
+   "weeks": 20,
+   "clients": 8,
+   "worth_k": 540,
+   "needs": null
+  }
+ ],
+ "b6": {
+  "capacity": 48,
+  "total_weeks": 115,
+  "feasible": 742,
+  "best": {
+   "items": [
+    "Usage metering",
+    "Alert digest",
+    "LLM spend limits",
+    "Admin audit export",
+    "Self-serve setup",
+    "Pay-by-use plan"
+   ],
+   "value": 41,
+   "weeks": 48
+  },
+  "loudest": {
+   "items": [
+    "Client theme for the Bank",
+    "Phone app",
+    "Custom roles",
+    "Alert digest"
+   ],
+   "value": 18,
+   "weeks": 44
+  },
+  "by_value": {
+   "items": [
+    "Self-serve setup",
+    "Custom roles",
+    "Usage metering",
+    "Admin audit export",
+    "LLM spend limits"
+   ],
+   "value": 37,
+   "weeks": 48
+  },
+  "by_ratio": {
+   "items": [
+    "Admin audit export",
+    "Alert digest",
+    "Report scheduler",
+    "Usage metering",
+    "Custom roles",
+    "Client theme for the Bank"
+   ],
+   "value": 34,
+   "weeks": 48
+  }
+ },
+ "b9": [
+  {
+   "module": "Data infra",
+   "clients": 12,
+   "upkeep": 20,
+   "per_client": 1.67,
+   "decision": "Hold"
+  },
+  {
+   "module": "Pipelines",
+   "clients": 12,
+   "upkeep": 18,
+   "per_client": 1.5,
+   "decision": "Hold"
+  },
+  {
+   "module": "Access control",
+   "clients": 12,
+   "upkeep": 10,
+   "per_client": 0.83,
+   "decision": "Grow"
+  },
+  {
+   "module": "Logs",
+   "clients": 12,
+   "upkeep": 8,
+   "per_client": 0.67,
+   "decision": "Hold"
+  },
+  {
+   "module": "Analytics",
+   "clients": 12,
+   "upkeep": 12,
+   "per_client": 1.0,
+   "decision": "Grow"
+  },
+  {
+   "module": "LLM models",
+   "clients": 2,
+   "upkeep": 14,
+   "per_client": 7.0,
+   "decision": "Launch"
+  },
+  {
+   "module": "BI",
+   "clients": 10,
+   "upkeep": 10,
+   "per_client": 1.0,
+   "decision": "Hold"
+  },
+  {
+   "module": "Smart alerts",
+   "clients": 8,
+   "upkeep": 8.75,
+   "per_client": 1.09,
+   "decision": "Grow"
+  },
+  {
+   "module": "ML studio",
+   "clients": 4,
+   "upkeep": 16,
+   "per_client": 4.0,
+   "decision": "Grow"
+  },
+  {
+   "module": "Data app dev",
+   "clients": 3,
+   "upkeep": 12,
+   "per_client": 4.0,
+   "decision": "Launch"
+  },
+  {
+   "module": "Reporting",
+   "clients": 8,
+   "upkeep": 14,
+   "per_client": 1.75,
+   "decision": "Retire as a separate module, move into BI"
+  },
+  {
+   "module": "AI app dev",
+   "clients": 1,
+   "upkeep": 15,
+   "per_client": 15.0,
+   "decision": "Launch"
+  }
+ ],
+ "b9_total_upkeep": 157.75
+}
